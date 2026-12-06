@@ -1,0 +1,615 @@
+// Campus Connect - BMSCE Placement & Professional Networking Platform
+// Prisma Schema (Development: SQLite with identical schema mapping to PostgreSQL)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String          @id @default(uuid())
+  email          String          @unique
+  passwordHash   String
+  role           String          @default("STUDENT") // STUDENT, SENIOR_ALUMNI, PLACEMENT_COORDINATOR, ADMINISTRATOR
+  collegeId      String?         @unique // BMSCE USN e.g. 1BM21CS101
+  isActive       Boolean         @default(true)
+  isEmailVerified Boolean        @default(false)
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  profile        StudentProfile?
+  posts          Post[]
+  comments       Comment[]
+  likes          Like[]
+  savedPosts     SavedPost[]
+  sentConnections Connection[]   @relation("Requester")
+  receivedConnections Connection[] @relation("Receiver")
+  sentMessages   Message[]       @relation("SentMessages")
+  receivedMessages Message[]     @relation("ReceivedMessages")
+  roadmapProgress StudentRoadmapProgress[]
+  verifiedPlacements PlacementRecord[] @relation("Verifier")
+  imports        PlacementImport[]
+  auditLogs      AuditLog[]
+  reportsFiled   Report[]        @relation("Reporter")
+  notifications  Notification[]
+  jobPostings    JobPosting[]
+  jobApplications JobApplication[]
+  sentMentorshipRequests MentorshipRequest[] @relation("MenteeRequests")
+  receivedMentorshipRequests MentorshipRequest[] @relation("MentorRequests")
+  passwordResetTokens PasswordResetToken[]
+  givenEndorsements SkillEndorsement[] @relation("EndorserRelation")
+}
+
+model StudentProfile {
+  id              String   @id @default(uuid())
+  userId          String   @unique
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  fullName        String
+  department      String   // CSE, ISE, ECE, EEE, MECH, CIVIL, AI_ML, DATA_SCIENCE
+  currentSemester Int      @default(1) // 1 to 8
+  graduationYear  Int
+  profilePhoto    String?  // Avatar URL or base64 / path
+  headline        String?  // e.g. "Pre-final year CSE @ BMSCE | Full Stack & Cloud Enthusiast"
+  bio             String?  // Professional introduction
+  skills          String   @default("[]") // JSON string array of skills
+  areasOfInterest String   @default("[]") // JSON string array
+  githubUrl       String?
+  linkedinUrl     String?
+  portfolioUrl    String?
+  twitterUrl      String?
+  cgpa            Float?
+  isPublicProfile Boolean  @default(true)
+  privacyMode     String   @default("COLLEGE_ONLY") // COLLEGE_ONLY | PUBLIC
+  showCgpa        Boolean  @default(false)
+  showPlacementDetails Boolean @default(true)
+  // Open Status Flags
+  openToWork      Boolean  @default(false)
+  openToMentor    Boolean  @default(false)
+  isHiring        Boolean  @default(false)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Relations to rich profile sections
+  projects        ProfileProject[]
+  experiences     ProfileExperience[]
+  certifications  ProfileCertification[]
+  achievements    ProfileAchievement[]
+  publications    ProfilePublication[]
+  skillEndorsements SkillEndorsement[] @relation("ProfileEndorsements")
+}
+
+// Profile Projects (with GitHub/demo links)
+model ProfileProject {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  title         String
+  description   String
+  techStack     String   @default("[]") // JSON array
+  githubUrl     String?
+  demoUrl       String?
+  imageUrl      String?
+  startDate     String?  // "2024-01"
+  endDate       String?  // "2024-06" or null if ongoing
+  isOngoing     Boolean  @default(false)
+  orderIndex    Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+// Profile Experience (jobs, internships)
+model ProfileExperience {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  type          String   @default("INTERNSHIP") // INTERNSHIP | FULL_TIME | PART_TIME | FREELANCE | VOLUNTEER
+  title         String
+  companyName   String
+  location      String?
+  startDate     String   // "2024-05"
+  endDate       String?  // null if current
+  isCurrent     Boolean  @default(false)
+  description   String?
+  skills        String   @default("[]") // JSON array
+  orderIndex    Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+// Profile Certifications
+model ProfileCertification {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  name          String
+  issuingOrg    String
+  issueDate     String?  // "2024-03"
+  expiryDate    String?  // null if no expiry
+  credentialId  String?
+  credentialUrl String?
+  orderIndex    Int      @default(0)
+  createdAt     DateTime @default(now())
+}
+
+// Profile Achievements (awards, hackathons, ranks)
+model ProfileAchievement {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  title         String
+  issuer        String?
+  date          String?  // "2024-08"
+  description   String?
+  url           String?
+  orderIndex    Int      @default(0)
+  createdAt     DateTime @default(now())
+}
+
+// Profile Publications (papers, blogs, articles)
+model ProfilePublication {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  title         String
+  publisher     String?
+  publicationDate String? // "2024-11"
+  url           String?
+  doi           String?
+  description   String?
+  authors       String?  // comma-separated
+  orderIndex    Int      @default(0)
+  createdAt     DateTime @default(now())
+}
+
+// Skill Endorsements
+model SkillEndorsement {
+  id            String   @id @default(uuid())
+  profileId     String
+  profile       StudentProfile @relation("ProfileEndorsements", fields: [profileId], references: [id], onDelete: Cascade)
+  endorserId    String
+  endorser      User     @relation("EndorserRelation", fields: [endorserId], references: [id], onDelete: Cascade)
+  skill         String
+  endorserRole  String   // STUDENT | SENIOR_ALUMNI | PLACEMENT_COORDINATOR | ADMINISTRATOR
+  createdAt     DateTime @default(now())
+
+  @@unique([profileId, endorserId, skill])
+}
+
+model Department {
+  id          String   @id @default(uuid())
+  code        String   @unique // CSE, ISE, ECE, etc.
+  name        String   // Computer Science and Engineering
+  description String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+}
+
+model Post {
+  id                    String      @id @default(uuid())
+  authorId              String
+  author                User        @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  title                 String
+  content               String
+  postType              String      @default("GENERAL") // PLACEMENT_EXPERIENCE, INTERNSHIP_EXPERIENCE, PROJECT_SHOWCASE, CODING_MILESTONE, ACADEMIC_NOTES, CAREER_ADVICE, GENERAL
+  companyName           String?
+  jobRole               String?
+  recruitmentYear       Int?
+  isVerifiedPlacementPost Boolean   @default(false) // Must not be set true automatically!
+  mediaUrls             String      @default("[]") // JSON string array
+  likesCount            Int         @default(0)
+  commentsCount         Int         @default(0)
+  createdAt             DateTime    @default(now())
+  updatedAt             DateTime    @updatedAt
+
+  comments              Comment[]
+  likes                 Like[]
+  savedBy               SavedPost[]
+  reports               Report[]
+}
+
+model Comment {
+  id        String   @id @default(uuid())
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  authorId  String
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  content   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Like {
+  id        String   @id @default(uuid())
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([postId, userId])
+}
+
+model SavedPost {
+  id        String   @id @default(uuid())
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([postId, userId])
+}
+
+model Connection {
+  id          String   @id @default(uuid())
+  requesterId String
+  requester   User     @relation("Requester", fields: [requesterId], references: [id], onDelete: Cascade)
+  receiverId  String
+  receiver    User     @relation("Receiver", fields: [receiverId], references: [id], onDelete: Cascade)
+  status      String   @default("PENDING") // PENDING, ACCEPTED, REJECTED
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([requesterId, receiverId])
+}
+
+model Company {
+  id                        String   @id @default(uuid())
+  name                      String   @unique
+  slug                      String   @unique
+  categories                String   @default("[]") // JSON string array: ["Product-Based", "Fintech"]
+  industry                  String   // e.g. "Software & Cloud", "Financial Services"
+  website                   String?
+  description               String
+  logoUrl                   String?
+  headquarters              String?
+  isRecruitingAtBmsceConfirmed Boolean @default(false) // Strictly verified BMSCE recruitment confirmation
+  relevantJobRoles          String   @default("[]") // JSON array of roles
+  requiredSkills            String   @default("[]") // JSON array of skills
+  interviewStages           String   @default("[]") // JSON array of confirmed/reliable interview rounds
+  preparationResources      String   @default("[]") // JSON array of links/tips
+  offersInternship          Boolean  @default(true)
+  offersFullTime            Boolean  @default(true)
+  createdAt                 DateTime @default(now())
+  updatedAt                 DateTime @updatedAt
+
+  placements                PlacementRecord[]
+}
+
+model CompanyCategory {
+  id          String   @id @default(uuid())
+  name        String   @unique // Product-Based, Service-Based, Startups, Fintech, AI & ML, Data & Analytics, Cloud & Infrastructure
+  slug        String   @unique
+  description String?
+  orderIndex  Int      @default(0)
+  createdAt   DateTime @default(now())
+}
+
+model JobRole {
+  id                    String   @id @default(uuid())
+  title                 String   @unique
+  slug                  String   @unique
+  category              String   // Software Engineering, Data and AI, Infrastructure and Security, Other
+  description           String
+  requiredSkills        String   @default("[]") // JSON array
+  learningSequence      String   @default("[]") // JSON array: DSA, CS Core, etc.
+  dsaTopics             String   @default("[]") // JSON array
+  coreCsTopics          String   @default("[]") // JSON array: OS, DBMS, Networks, OOP
+  systemDesignTopics    String   @default("[]") // JSON array
+  projectSuggestions    String   @default("[]") // JSON array
+  interviewStages       String   @default("[]") // JSON array
+  averageExperienceLevel String  @default("Entry Level (Campus)")
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+}
+
+model Roadmap {
+  id          String            @id @default(uuid())
+  title       String            // e.g. "Core Engineering Semester Roadmap (Sem 1-8)"
+  trackSlug   String            @unique // core-bmsce, sde, data-analytics, ml-ai, fullstack, cloud-devops
+  description String
+  isDefault   Boolean           @default(false)
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  semesters   RoadmapSemester[]
+}
+
+model RoadmapSemester {
+  id             String         @id @default(uuid())
+  roadmapId      String
+  roadmap        Roadmap        @relation(fields: [roadmapId], references: [id], onDelete: Cascade)
+  semesterNumber Int            // 1 through 8
+  title          String         // e.g. "Semester 5: Advanced Algorithms, Full-Stack & Core CS"
+  description    String
+  focusGoal      String         // e.g. "Internship drive prep & system design foundation"
+  orderIndex     Int            @default(0)
+
+  topics         RoadmapTopic[]
+
+  @@unique([roadmapId, semesterNumber])
+}
+
+model RoadmapTopic {
+  id                 String         @id @default(uuid())
+  semesterId         String
+  semester           RoadmapSemester @relation(fields: [semesterId], references: [id], onDelete: Cascade)
+  category           String         // ACADEMIC, PROGRAMMING, DEVELOPMENT, CAREER_PREP, ADVANCED
+  title              String
+  description        String
+  resources          String         @default("[]") // JSON array of resource objects {title, url, type}
+  projectSuggestions String         @default("[]") // JSON array
+  prerequisites      String         @default("[]") // JSON array
+  estimatedHours     Int            @default(20)
+  orderIndex         Int            @default(0)
+  createdAt          DateTime       @default(now())
+
+  studentProgress    StudentRoadmapProgress[]
+}
+
+model StudentRoadmapProgress {
+  id          String       @id @default(uuid())
+  userId      String
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicId     String
+  topic       RoadmapTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  completed   Boolean      @default(false)
+  completedAt DateTime?
+  notes       String?
+  updatedAt   DateTime     @updatedAt
+
+  @@unique([userId, topicId])
+}
+
+model PlacementRecord {
+  id                         String   @id @default(uuid())
+  companyId                  String?
+  company                    Company? @relation(fields: [companyId], references: [id], onDelete: SetNull)
+  companyName                String   // e.g. "BluePeak Systems"
+  recruitmentYear            Int      // 2023, 2024, 2025, 2026
+  academicYear               String   // e.g. "2025-2026"
+  companyCategory            String   // Product-Based, Service-Based, Startups, Fintech, AI & ML, Data & Analytics, Cloud & Infrastructure
+  jobRole                    String   // SDE, Data Analyst, ML Engineer, etc.
+  employmentType             String   // Full-Time, Internship, Internship + PPO
+  eligibleDepartments        String   @default("[]") // JSON array e.g. ["CSE", "ISE"]
+  eligibleGraduationYears    String   @default("[]") // JSON array e.g. [2026]
+  minimumEligibilityCriteria String?  // e.g. "CGPA >= 7.5, no active backlogs"
+  requiredSkills             String   @default("[]") // JSON array
+  selectionProcess           String   @default("[]") // JSON array: ["Online Assessment", "Technical 1", "HR"]
+  numberSelected             Int?     // ONLY if verified
+  isSalaryAvailable          Boolean  @default(false)
+  currency                   String   @default("INR")
+  annualCtc                  Float?   // Total Annual CTC
+  fixedCompensation          Float?   // Fixed base salary
+  variableCompensation       Float?   // Bonus/variable
+  compensationPeriod         String   @default("ANNUAL") // ANNUAL, MONTHLY (for stipend)
+  compensationNotes          String?  // Distinction between CTC, base, perks, vesting
+  internshipStipend          Float?   // Monthly stipend if internship
+  location                   String?  // e.g. "Bengaluru", "Hyderabad", "Remote"
+  bondPeriodYears            Float?   // e.g. 0, 1.5, 2
+  offerType                  String?  // "On-Campus", "Off-Campus", "PPO", "Internship"
+  minCgpa                    Float?   // e.g. 7.5
+
+  dataSource                 String   // e.g. "Synthetic sample generated for application testing" OR "Official BMSCE Placement Cell Import"
+  verificationStatus         String   @default("DEMO") // DEMO, PENDING_VERIFICATION, VERIFIED, REJECTED, ARCHIVED
+  dateLastVerified           DateTime?
+  verifiedByUserId           String?
+  verifiedBy                 User?    @relation("Verifier", fields: [verifiedByUserId], references: [id], onDelete: SetNull)
+  importBatchId              String?
+  importBatch                PlacementImport? @relation(fields: [importBatchId], references: [id], onDelete: SetNull)
+  auditNotes                 String?
+  createdAt                  DateTime @default(now())
+  updatedAt                  DateTime @updatedAt
+}
+
+model PlacementImport {
+  id               String            @id @default(uuid())
+  filename         String
+  fileType         String            // CSV or JSON
+  totalRows        Int               @default(0)
+  importedCount    Int               @default(0)
+  duplicateCount   Int               @default(0)
+  rejectedCount    Int               @default(0)
+  errorsSummary    String            @default("[]") // JSON array of error objects
+  importedByUserId String
+  importedByUser   User              @relation(fields: [importedByUserId], references: [id], onDelete: Cascade)
+  createdAt        DateTime          @default(now())
+
+  records          PlacementRecord[]
+}
+
+model LearningResource {
+  id                        String   @id @default(uuid())
+  title                     String
+  category                  String   // DSA, Web Development, Machine Learning, Cloud & DevOps, Core CS, System Design
+  track                     String   // Software Engineering, Data & AI, Cloud & Infrastructure
+  semesterNumber            Int?     // Optional semester association
+  url                       String
+  resourceType              String   // ARTICLE, VIDEO, COURSE, NOTES, PYQ, BOOK, GITHUB_REPO
+  description               String
+  tags                      String   @default("[]") // JSON array
+  isOfficialCollegeResource Boolean  @default(false)
+  createdAt                 DateTime @default(now())
+}
+
+model Report {
+  id             String   @id @default(uuid())
+  reporterId     String
+  reporter       User     @relation("Reporter", fields: [reporterId], references: [id], onDelete: Cascade)
+  reportedPostId String?
+  reportedPost   Post?    @relation(fields: [reportedPostId], references: [id], onDelete: Cascade)
+  reason         String
+  details        String?
+  status         String   @default("PENDING") // PENDING, RESOLVED, DISMISSED
+  adminNotes     String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model AuditLog {
+  id         String   @id @default(uuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action     String   // DATA_IMPORT, RECORD_EDIT, VERIFICATION_CHANGE, RECORD_DELETE, RECORD_ARCHIVE, USER_ROLE_CHANGE
+  entityType String   // PlacementRecord, Post, User, Roadmap
+  entityId   String?
+  details    String   // JSON string of change details or diff
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+}
+
+model CollegeConfig {
+  id                   String   @id @default("bmsce-config")
+  collegeName          String   @default("BMS College of Engineering (BMSCE), Bengaluru")
+  collegeShortName     String   @default("BMSCE")
+  allowedEmailDomains  String   @default("[\"bmsce.ac.in\"]") // Configurable allowlist
+  strictDomainCheck    Boolean  @default(true)
+  allowDemoDataMode    Boolean  @default(true)
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+}
+
+model Message {
+  id         String   @id @default(uuid())
+  senderId   String
+  sender     User     @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  receiverId String
+  receiver   User     @relation("ReceivedMessages", fields: [receiverId], references: [id], onDelete: Cascade)
+  content    String
+  isRead     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      String   // REPORT_RESOLVED, CONNECTION_ACCEPTED, CONNECTION_REQUEST, POST_LIKE, POST_COMMENT, PLACEMENT_UPDATE
+  message   String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model RealCompanyReference {
+  id                       String   @id @default(uuid())
+  realCompanyId            String   @unique
+  name                     String
+  primaryCategoryId        String?
+  primaryCategoryName      String?
+  industry                 String?
+  headquarters             String?
+  website                  String?
+  isRealEntity             Boolean  @default(true)
+  bmsceRecruitmentVerified Boolean  @default(false)
+  dataSource               String?
+  notes                    String?
+  createdAt                DateTime @default(now())
+}
+
+model AppSetting {
+  id          String   @id @default(uuid())
+  key         String   @unique
+  value       String
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model OtpVerification {
+  id        String   @id @default(uuid())
+  email     String
+  otp       String
+  purpose   String   @default("SIGNUP") // SIGNUP, PASSWORD_RESET
+  expiresAt DateTime
+  isUsed    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([email, purpose])
+}
+
+model PasswordResetToken {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  token     String   @unique
+  expiresAt DateTime
+  isUsed    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model JobPosting {
+  id               String           @id @default(uuid())
+  title            String
+  companyName      String
+  jobRole          String
+  batchEligible    String           @default("2024, 2025, 2026")
+  employmentType   String           @default("Full-Time") // Full-Time, Internship, Referral, PPO
+  location         String           @default("Bengaluru")
+  ctcOrStipend     String?          // e.g. "18 - 24 LPA" or "₹60,000 / month"
+  description      String
+  requirements     String           @default("[]") // JSON string array of skills/requirements
+  referralLink     String?
+  deadline         DateTime?
+  postedById       String
+  postedBy         User             @relation(fields: [postedById], references: [id], onDelete: Cascade)
+  applicantsCount  Int              @default(0)
+  isActive         Boolean          @default(true)
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+
+  applications     JobApplication[]
+}
+
+model JobApplication {
+  id           String      @id @default(uuid())
+  jobId        String
+  job          JobPosting  @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  applicantId  String
+  applicant    User        @relation(fields: [applicantId], references: [id], onDelete: Cascade)
+  resumeUrl    String?
+  referralNote String?
+  cgpa         Float?
+  status       String      @default("PENDING") // PENDING, UNDER_REVIEW, REFERRED, REJECTED
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+
+  @@unique([jobId, applicantId])
+}
+
+model MentorshipRequest {
+  id            String    @id @default(uuid())
+  menteeId      String
+  mentee        User      @relation("MenteeRequests", fields: [menteeId], references: [id], onDelete: Cascade)
+  mentorId      String
+  mentor        User      @relation("MentorRequests", fields: [mentorId], references: [id], onDelete: Cascade)
+  type          String    @default("MOCK_INTERVIEW") // MOCK_INTERVIEW, RESUME_REVIEW, CAREER_GUIDANCE
+  targetCompany String?
+  targetRole    String?
+  preferredDate DateTime?
+  status        String    @default("PENDING") // PENDING, ACCEPTED, DECLINED, COMPLETED
+  meetingLink   String?
+  feedbackNotes String?
+  rating        Int?      // 1 to 5
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model InterviewQuestion {
+  id                String   @id @default(uuid())
+  companyName       String
+  jobRole           String
+  roundName         String   // Online Assessment, Technical Round 1, Technical Round 2, System Design, HR
+  topic             String   // DSA, DBMS, OS, Networks, Web Tech, System Design, Behavioral
+  difficulty        String   // Easy, Medium, Hard
+  questionTitle     String
+  questionDetails   String
+  suggestedApproach String?
+  peerAuthorName    String?  @default("BMSCE Alum")
+  isVerified        Boolean  @default(false)
+  upvotes           Int      @default(0)
+  createdAt         DateTime @default(now())
+}

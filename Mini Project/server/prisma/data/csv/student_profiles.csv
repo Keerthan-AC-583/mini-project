@@ -1,0 +1,56 @@
+﻿profile_id,user_id,department_id,current_semester,graduation_year,career_track,bio,skills,interests,github_url,linkedin_url,photo_url,show_email,show_skills,show_github,show_linkedin
+SP001,U008,D08,,2021,Data Analytics,[DEMO PROFILE] Synthetic alumni profile for testing.,Machine Learning|Node.js|C++|Linux,Robotics|Cloud Computing,,,,False,True,False,False
+SP002,U009,D03,,2022,Machine Learning and AI,[DEMO PROFILE] Synthetic alumni profile for testing.,Machine Learning|Node.js|Docker|C,Competitive Programming|Mobile Apps,,,,False,True,False,False
+SP003,U010,D05,,2023,Full-Stack Development,[DEMO PROFILE] Synthetic alumni profile for testing.,C|Java|Machine Learning|Python,Robotics|Cybersecurity,,,,False,True,False,False
+SP004,U011,D08,,2024,Cloud and DevOps,[DEMO PROFILE] Synthetic alumni profile for testing.,C++|Docker|C|Python,Embedded Systems|Competitive Programming,,,,False,True,False,False
+SP005,U012,D01,,2025,Cybersecurity,[DEMO PROFILE] Synthetic alumni profile for testing.,Python|JavaScript|C++|Linux,Mobile Apps|Open Source,,,,False,True,False,False
+SP006,U013,D08,,2020,Mobile App Development,[DEMO PROFILE] Synthetic alumni profile for testing.,Docker|JavaScript|Machine Learning|C++,Data Visualization|Mobile Apps,,,,False,True,False,False
+SP007,U014,D01,,2021,Embedded Systems and IoT,[DEMO PROFILE] Synthetic alumni profile for testing.,C++|Java|Node.js|React,Cybersecurity|Embedded Systems,,,,False,True,False,False
+SP008,U015,D02,,2022,Data Engineering,[DEMO PROFILE] Synthetic alumni profile for testing.,Linux|React|SQL|JavaScript,Embedded Systems|Data Visualization,,,,False,True,False,False
+SP009,U016,D01,,2023,Software Testing and QA,[DEMO PROFILE] Synthetic alumni profile for testing.,Java|Docker|Linux|Git,Competitive Programming|Data Visualization,,,,False,True,False,False
+SP010,U017,D07,,2024,Software Development,[DEMO PROFILE] Synthetic alumni profile for testing.,Java|Python|C++|JavaScript,Cloud Computing|Web Development,,,,False,True,False,False
+SP011,U018,D08,,2025,Data Analytics,[DEMO PROFILE] Synthetic alumni profile for testing.,Git|Linux|C++|Java,Robotics|Cloud Computing,,,,False,True,False,False
+SP012,U019,D11,,2020,Machine Learning and AI,[DEMO PROFILE] Synthetic alumni profile for testing.,React|SQL|Java|Linux,Open Source|Web Development,,,,False,True,False,False
+SP013,U020,D07,,2021,Full-Stack Development,[DEMO PROFILE] Synthetic alumni profile for testing.,Java|C|JavaScript|Linux,Web Development|Robotics,,,,False,True,False,False
+SP014,U021,D08,,2022,Cloud and DevOps,[DEMO PROFILE] Synthetic alumni profile for testing.,Node.js|C|Machine Learning|JavaScript,Mobile Apps|Embedded Systems,,,,False,True,False,False
+SP015,U022,D04,,2023,Cybersecurity,[DEMO PROFILE] Synthetic alumni profile for testing.,Linux|C|Git|Docker,Competitive Programming|Cybersecurity,,,,False,True,False,False
+SP016,U023,D06,1,2030,Software Development,[DEMO PROFILE] Synthetic student profile for testing.,Git|JavaScript|Python,Data Visualization|Robotics,,,,False,True,False,True
+SP017,U024,D11,2,2030,Data Analytics,[DEMO PROFILE] Synthetic student profile for testing.,C|Git|Docker,Robotics|Competitive Programming,,,,False,True,True,True
+SP018,U025,D02,3,2029,Machine Learning and AI,[DEMO PROFILE] Synthetic student profile for testing.,React|Python|Docker,Open Source|Data Visualization,,,,False,True,True,True
+SP019,U026,D03,4,2029,Full-Stack Development,[DEMO PROFILE] Synthetic student profile for testing.,JavaScript|Docker|Linux,Web Development|Open Source,,,,False,True,True,True
+SP020,U027,D08,5,2028,Cloud and DevOps,[DEMO PROFILE] Synthetic student profile for testing.,Docker|Node.js|Linux,Machine Learning|Cybersecurity,,,,False,True,True,True
+SP021,U028,D01,6,2028,Cybersecurity,[DEMO PROFILE] Synthetic student profile for testing.,Docker|JavaScript|C++,Machine Learning|Embedded Systems,,,,False,True,True,False
+SP022,U029,D18,7,2027,Mobile App Development,[DEMO PROFILE] Synthetic student profile for testing.,Node.js|Docker|Java,Cybersecurity|Web Development,,,,False,True,True,True
+SP023,U030,D05,8,2027,Embedded Systems and IoT,[DEMO PROFILE] Synthetic student profile for testing.,React|JavaScript|Git,Data Visualization|Cybersecurity,,,,False,True,False,False
+SP024,U031,D02,1,2030,Data Engineering,[DEMO PROFILE] Synthetic student profile for testing.,Machine Learning|C|Java,Machine Learning|Cloud Computing,,,,False,True,True,False
+SP025,U032,D15,2,2030,Software Testing and QA,[DEMO PROFILE] Synthetic student profile for testing.,Docker|Linux|Java,Data Visualization|Cloud Computing,,,,False,True,False,True
+SP026,U033,D02,3,2029,Software Development,[DEMO PROFILE] Synthetic student profile for testing.,Python|Java|React,Cybersecurity|Mobile Apps,,,,False,True,True,True
+SP027,U034,D02,4,2029,Data Analytics,[DEMO PROFILE] Synthetic student profile for testing.,SQL|Machine Learning|Docker,Machine Learning|Competitive Programming,,,,False,True,True,False
+SP028,U035,D12,5,2028,Machine Learning and AI,[DEMO PROFILE] Synthetic student profile for testing.,SQL|C++|Machine Learning,Robotics|Machine Learning,,,,False,True,False,False
+SP029,U036,D17,6,2028,Full-Stack Development,[DEMO PROFILE] Synthetic student profile for testing.,Node.js|SQL|React,Web Development|Robotics,,,,False,True,False,True
+SP030,U037,D01,7,2027,Cloud and DevOps,[DEMO PROFILE] Synthetic student profile for testing.,Linux|React|SQL,Machine Learning|Competitive Programming,,,,False,True,True,False
+SP031,U038,D09,8,2027,Cybersecurity,[DEMO PROFILE] Synthetic student profile for testing.,Linux|Python|C,Open Source|Robotics,,,,False,True,True,True
+SP032,U039,D14,1,2030,Mobile App Development,[DEMO PROFILE] Synthetic student profile for testing.,Java|Git|Python,Mobile Apps|Web Development,,,,False,True,False,True
+SP033,U040,D03,2,2030,Embedded Systems and IoT,[DEMO PROFILE] Synthetic student profile for testing.,Python|Docker|Java,Competitive Programming|Robotics,,,,False,True,False,False
+SP034,U041,D06,3,2029,Data Engineering,[DEMO PROFILE] Synthetic student profile for testing.,Git|SQL|Linux,Robotics|Mobile Apps,,,,False,True,True,False
+SP035,U042,D11,4,2029,Software Testing and QA,[DEMO PROFILE] Synthetic student profile for testing.,Java|Machine Learning|C++,Web Development|Data Visualization,,,,False,True,False,True
+SP036,U043,D01,5,2028,Software Development,[DEMO PROFILE] Synthetic student profile for testing.,Linux|Java|Node.js,Robotics|Mobile Apps,,,,False,True,True,True
+SP037,U044,D03,6,2028,Data Analytics,[DEMO PROFILE] Synthetic student profile for testing.,React|C|Docker,Cloud Computing|Embedded Systems,,,,False,True,True,False
+SP038,U045,D08,7,2027,Machine Learning and AI,[DEMO PROFILE] Synthetic student profile for testing.,C++|Node.js|Linux,Cloud Computing|Open Source,,,,False,True,True,True
+SP039,U046,D03,8,2027,Full-Stack Development,[DEMO PROFILE] Synthetic student profile for testing.,Git|JavaScript|C++,Cybersecurity|Cloud Computing,,,,False,True,False,True
+SP040,U047,D18,1,2030,Cloud and DevOps,[DEMO PROFILE] Synthetic student profile for testing.,C|Linux|Node.js,Open Source|Web Development,,,,False,True,False,False
+SP041,U048,D05,2,2030,Cybersecurity,[DEMO PROFILE] Synthetic student profile for testing.,React|C|Java,Mobile Apps|Robotics,,,,False,True,True,True
+SP042,U049,D02,3,2029,Mobile App Development,[DEMO PROFILE] Synthetic student profile for testing.,Git|C++|Machine Learning,Mobile Apps|Open Source,,,,False,True,False,False
+SP043,U050,D15,4,2029,Embedded Systems and IoT,[DEMO PROFILE] Synthetic student profile for testing.,Docker|Node.js|SQL,Competitive Programming|Web Development,,,,False,True,True,False
+SP044,U051,D02,5,2028,Data Engineering,[DEMO PROFILE] Synthetic student profile for testing.,C++|React|Docker,Open Source|Data Visualization,,,,False,True,False,False
+SP045,U052,D03,6,2028,Software Testing and QA,[DEMO PROFILE] Synthetic student profile for testing.,C|Git|Node.js,Cloud Computing|Web Development,,,,False,True,False,True
+SP046,U053,D12,7,2027,Software Development,[DEMO PROFILE] Synthetic student profile for testing.,C|Python|Java,Mobile Apps|Competitive Programming,,,,False,True,False,False
+SP047,U054,D17,8,2027,Data Analytics,[DEMO PROFILE] Synthetic student profile for testing.,SQL|Java|JavaScript,Cloud Computing|Mobile Apps,,,,False,True,True,False
+SP048,U055,D02,1,2030,Machine Learning and AI,[DEMO PROFILE] Synthetic student profile for testing.,Machine Learning|Python|C,Cloud Computing|Data Visualization,,,,False,True,False,False
+SP049,U056,D09,2,2030,Full-Stack Development,[DEMO PROFILE] Synthetic student profile for testing.,Machine Learning|Linux|Docker,Machine Learning|Cybersecurity,,,,False,True,False,False
+SP050,U057,D14,3,2029,Cloud and DevOps,[DEMO PROFILE] Synthetic student profile for testing.,JavaScript|Java|Git,Cybersecurity|Machine Learning,,,,False,True,True,True
+SP051,U058,D01,4,2029,Cybersecurity,[DEMO PROFILE] Synthetic student profile for testing.,Git|Machine Learning|Docker,Embedded Systems|Open Source,,,,False,True,True,False
+SP052,U059,D06,5,2028,Mobile App Development,[DEMO PROFILE] Synthetic student profile for testing.,JavaScript|Java|C++,Cloud Computing|Robotics,,,,False,True,False,False
+SP053,U060,D11,6,2028,Embedded Systems and IoT,[DEMO PROFILE] Synthetic student profile for testing.,React|Machine Learning|SQL,Data Visualization|Web Development,,,,False,True,True,True
+SP054,U061,D02,7,2027,Data Engineering,[DEMO PROFILE] Synthetic student profile for testing.,SQL|Machine Learning|Git,Data Visualization|Mobile Apps,,,,False,True,False,True
+SP055,U062,D03,8,2027,Software Testing and QA,[DEMO PROFILE] Synthetic student profile for testing.,Java|Git|Python,Machine Learning|Embedded Systems,,,,False,True,True,False

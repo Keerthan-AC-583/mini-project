@@ -1,0 +1,51 @@
+﻿category_id,name,description,is_default,created_at
+CC01,Product-Based Companies,Companies that build and sell their own software products or platforms.,True,2026-11-06T09:00:00Z
+CC02,Service-Based Companies,IT services and consulting companies delivering projects for clients.,True,2026-11-06T09:00:00Z
+CC03,Startups,Early- and growth-stage companies.,True,2026-11-06T09:00:00Z
+CC04,Fintech Companies,"Payments, lending, banking and financial technology.",True,2026-11-06T09:00:00Z
+CC05,AI and Machine Learning Companies,Companies focused on AI/ML products and research.,True,2026-11-06T09:00:00Z
+CC06,Data and Analytics Companies,"Analytics, BI and data engineering firms.",True,2026-11-06T09:00:00Z
+CC07,Cloud and Infrastructure Companies,"Cloud, DevOps and infrastructure providers.",True,2026-11-06T09:00:00Z
+CC08,Healthtech,[DEMO] Administrator-configurable category: Healthtech.,False,2026-11-06T09:00:00Z
+CC09,EdTech,[DEMO] Administrator-configurable category: EdTech.,False,2026-11-06T09:00:00Z
+CC10,E-commerce and Retail Technology,[DEMO] Administrator-configurable category: E-commerce and Retail Technology.,False,2026-11-06T09:00:00Z
+CC11,Gaming and Entertainment,[DEMO] Administrator-configurable category: Gaming and Entertainment.,False,2026-11-06T09:00:00Z
+CC12,Automotive and Mobility Technology,[DEMO] Administrator-configurable category: Automotive and Mobility Technology.,False,2026-11-06T09:00:00Z
+CC13,Telecommunications,[DEMO] Administrator-configurable category: Telecommunications.,False,2026-11-06T09:00:00Z
+CC14,Semiconductor and VLSI,[DEMO] Administrator-configurable category: Semiconductor and VLSI.,False,2026-11-06T09:00:00Z
+CC15,Embedded Systems and IoT,[DEMO] Administrator-configurable category: Embedded Systems and IoT.,False,2026-11-06T09:00:00Z
+CC16,Cybersecurity Companies,[DEMO] Administrator-configurable category: Cybersecurity Companies.,False,2026-11-06T09:00:00Z
+CC17,Robotics and Automation,[DEMO] Administrator-configurable category: Robotics and Automation.,False,2026-11-06T09:00:00Z
+CC18,Aerospace and Defence Technology,[DEMO] Administrator-configurable category: Aerospace and Defence Technology.,False,2026-11-06T09:00:00Z
+CC19,Space Technology,[DEMO] Administrator-configurable category: Space Technology.,False,2026-11-06T09:00:00Z
+CC20,Energy and Cleantech,[DEMO] Administrator-configurable category: Energy and Cleantech.,False,2026-11-06T09:00:00Z
+CC21,Logistics and Supply Chain Technology,[DEMO] Administrator-configurable category: Logistics and Supply Chain Technology.,False,2026-11-06T09:00:00Z
+CC22,Travel and Hospitality Technology,[DEMO] Administrator-configurable category: Travel and Hospitality Technology.,False,2026-11-06T09:00:00Z
+CC23,Media and Streaming,[DEMO] Administrator-configurable category: Media and Streaming.,False,2026-11-06T09:00:00Z
+CC24,Social and Consumer Apps,[DEMO] Administrator-configurable category: Social and Consumer Apps.,False,2026-11-06T09:00:00Z
+CC25,Enterprise SaaS,[DEMO] Administrator-configurable category: Enterprise SaaS.,False,2026-11-06T09:00:00Z
+CC26,ERP and Business Applications,[DEMO] Administrator-configurable category: ERP and Business Applications.,False,2026-11-06T09:00:00Z
+CC27,Consulting and Advisory,[DEMO] Administrator-configurable category: Consulting and Advisory.,False,2026-11-06T09:00:00Z
+CC28,Banking and Insurance Technology,[DEMO] Administrator-configurable category: Banking and Insurance Technology.,False,2026-11-06T09:00:00Z
+CC29,Insurtech,[DEMO] Administrator-configurable category: Insurtech.,False,2026-11-06T09:00:00Z
+CC30,Govtech and Public Sector Technology,[DEMO] Administrator-configurable category: Govtech and Public Sector Technology.,False,2026-11-06T09:00:00Z
+CC31,Agritech,[DEMO] Administrator-configurable category: Agritech.,False,2026-11-06T09:00:00Z
+CC32,Biotech and Life Sciences IT,[DEMO] Administrator-configurable category: Biotech and Life Sciences IT.,False,2026-11-06T09:00:00Z
+CC33,Telemedicine,[DEMO] Administrator-configurable category: Telemedicine.,False,2026-11-06T09:00:00Z
+CC34,HR Tech,[DEMO] Administrator-configurable category: HR Tech.,False,2026-11-06T09:00:00Z
+CC35,Real Estate Technology,[DEMO] Administrator-configurable category: Real Estate Technology.,False,2026-11-06T09:00:00Z
+CC36,Adtech and Marketing Technology,[DEMO] Administrator-configurable category: Adtech and Marketing Technology.,False,2026-11-06T09:00:00Z
+CC37,Mobile App Studios,[DEMO] Administrator-configurable category: Mobile App Studios.,False,2026-11-06T09:00:00Z
+CC38,Open Source and Developer Tools,[DEMO] Administrator-configurable category: Open Source and Developer Tools.,False,2026-11-06T09:00:00Z
+CC39,Blockchain and Web3,[DEMO] Administrator-configurable category: Blockchain and Web3.,False,2026-11-06T09:00:00Z
+CC40,AR/VR and Metaverse,[DEMO] Administrator-configurable category: AR/VR and Metaverse.,False,2026-11-06T09:00:00Z
+CC41,Smart Manufacturing (Industry 4.0),[DEMO] Administrator-configurable category: Smart Manufacturing (Industry 4.0).,False,2026-11-06T09:00:00Z
+CC42,EV and Battery Technology,[DEMO] Administrator-configurable category: EV and Battery Technology.,False,2026-11-06T09:00:00Z
+CC43,Networking Equipment,[DEMO] Administrator-configurable category: Networking Equipment.,False,2026-11-06T09:00:00Z
+CC44,Data Center and Hosting,[DEMO] Administrator-configurable category: Data Center and Hosting.,False,2026-11-06T09:00:00Z
+CC45,Research Labs and R&D Centres,[DEMO] Administrator-configurable category: Research Labs and R&D Centres.,False,2026-11-06T09:00:00Z
+CC46,Hardware and Electronics Manufacturing,[DEMO] Administrator-configurable category: Hardware and Electronics Manufacturing.,False,2026-11-06T09:00:00Z
+CC47,Product Design and Engineering Services,[DEMO] Administrator-configurable category: Product Design and Engineering Services.,False,2026-11-06T09:00:00Z
+CC48,Legal Tech,[DEMO] Administrator-configurable category: Legal Tech.,False,2026-11-06T09:00:00Z
+CC49,Sports Technology,[DEMO] Administrator-configurable category: Sports Technology.,False,2026-11-06T09:00:00Z
+CC50,Climate and Sustainability Technology,[DEMO] Administrator-configurable category: Climate and Sustainability Technology.,False,2026-11-06T09:00:00Z

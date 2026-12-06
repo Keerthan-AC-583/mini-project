@@ -1,0 +1,241 @@
+﻿record_id,skill_name
+PR0001,Aptitude
+PR0001,Object-Oriented Programming
+PR0001,SQL
+PR0001,Programming Fundamentals
+PR0001,Communication
+PR0002,Java
+PR0002,Communication
+PR0002,SQL
+PR0002,Data Structures Basics
+PR0002,Object-Oriented Programming
+PR0003,CI/CD Basics
+PR0003,Selenium
+PR0003,Java
+PR0003,SQL
+PR0003,Test Automation
+PR0004,Python
+PR0004,LLM APIs
+PR0004,PyTorch
+PR0004,Deep Learning
+PR0005,PyTorch
+PR0005,scikit-learn
+PR0005,Statistics
+PR0005,Machine Learning
+PR0006,SQL
+PR0006,Statistics
+PR0006,Data Visualization
+PR0007,Node.js
+PR0007,REST APIs
+PR0007,Java
+PR0008,JavaScript
+PR0008,React
+PR0008,TypeScript
+PR0008,HTML
+PR0008,CSS
+PR0009,CI/CD Basics
+PR0009,Selenium
+PR0009,Test Automation
+PR0009,Java
+PR0010,Data Structures and Algorithms
+PR0010,SQL
+PR0010,Problem Solving
+PR0010,System Design Basics
+PR0011,TypeScript
+PR0011,React
+PR0011,JavaScript
+PR0012,Data Structures Basics
+PR0012,Communication
+PR0012,Java
+PR0013,CI/CD Basics
+PR0013,Java
+PR0013,SQL
+PR0013,Selenium
+PR0013,Test Automation
+PR0014,Java
+PR0014,Python
+PR0014,SQL
+PR0014,Data Structures and Algorithms
+PR0015,Communication
+PR0015,Troubleshooting
+PR0015,Networking
+PR0015,SQL
+PR0015,Linux
+PR0016,Data Structures and Algorithms
+PR0016,Java
+PR0016,System Design Basics
+PR0016,SQL
+PR0017,PyTorch
+PR0017,Prompt Engineering
+PR0017,Python
+PR0017,Deep Learning
+PR0017,LLM APIs
+PR0018,Test Automation
+PR0018,Java
+PR0018,CI/CD Basics
+PR0019,Data Structures and Algorithms
+PR0019,System Design Basics
+PR0019,SQL
+PR0019,Java
+PR0019,Problem Solving
+PR0020,Statistics
+PR0020,Data Visualization
+PR0020,SQL
+PR0020,Python
+PR0020,Machine Learning
+PR0021,Machine Learning
+PR0021,PyTorch
+PR0021,Statistics
+PR0021,Python
+PR0022,Problem Solving
+PR0022,System Design Basics
+PR0022,SQL
+PR0022,Java
+PR0023,Object-Oriented Programming
+PR0023,Python
+PR0023,Data Structures and Algorithms
+PR0023,SQL
+PR0023,Java
+PR0024,Power BI
+PR0024,Data Modeling
+PR0024,Tableau
+PR0024,SQL
+PR0024,Excel
+PR0025,SQL
+PR0025,Git
+PR0025,REST APIs
+PR0025,Node.js
+PR0026,Kubernetes
+PR0026,Docker
+PR0026,Linux
+PR0026,Git
+PR0027,Java
+PR0027,System Design Basics
+PR0027,Problem Solving
+PR0028,Problem Solving
+PR0028,Data Structures and Algorithms
+PR0028,Java
+PR0028,SQL
+PR0029,SQL
+PR0029,Problem Solving
+PR0029,System Design Basics
+PR0029,Data Structures and Algorithms
+PR0030,Java
+PR0030,Problem Solving
+PR0030,SQL
+PR0030,System Design Basics
+PR0031,Java
+PR0031,Python
+PR0031,SQL
+PR0031,Object-Oriented Programming
+PR0031,Data Structures and Algorithms
+PR0032,SQL
+PR0032,Java
+PR0032,Databases
+PR0032,REST APIs
+PR0032,Node.js
+PR0033,Python
+PR0033,SQL
+PR0033,Excel
+PR0033,Power BI
+PR0033,Statistics
+PR0034,CI/CD
+PR0034,Linux
+PR0034,Git
+PR0035,Communication
+PR0035,Data Structures Basics
+PR0035,SQL
+PR0036,SQL
+PR0036,Java
+PR0036,Data Structures and Algorithms
+PR0037,Mobile UI Design
+PR0037,Flutter
+PR0037,Kotlin
+PR0037,Git
+PR0038,Linux
+PR0038,SIEM Basics
+PR0038,Python
+PR0038,Networking
+PR0039,TypeScript
+PR0039,CSS
+PR0039,React
+PR0039,JavaScript
+PR0040,Problem Solving
+PR0040,Java
+PR0040,System Design Basics
+PR0041,SIEM Basics
+PR0041,Security Fundamentals
+PR0041,Python
+PR0042,ETL
+PR0042,Python
+PR0042,Cloud Basics
+PR0043,Linux
+PR0043,AWS
+PR0043,Terraform
+PR0044,SQL
+PR0044,System Design Basics
+PR0044,Problem Solving
+PR0045,Python
+PR0045,Statistics
+PR0045,SQL
+PR0045,Power BI
+PR0045,Excel
+PR0046,Python
+PR0046,Networking
+PR0046,Linux
+PR0047,Data Structures and Algorithms
+PR0047,System Design Basics
+PR0047,Problem Solving
+PR0047,SQL
+PR0048,SQL
+PR0048,Java
+PR0048,Data Structures and Algorithms
+PR0049,Linux
+PR0049,Networking
+PR0049,Monitoring
+PR0050,REST APIs
+PR0050,SQL
+PR0050,Node.js
+PR0050,Databases
+PR0050,Java
+PR0051,SQL
+PR0051,Data Modeling
+PR0051,Excel
+PR0051,Power BI
+PR0052,CI/CD
+PR0052,Docker
+PR0052,Git
+PR0052,Kubernetes
+PR0053,Java
+PR0053,Test Automation
+PR0053,CI/CD Basics
+PR0053,Selenium
+PR0053,SQL
+PR0054,System Design Basics
+PR0054,SQL
+PR0054,Data Structures and Algorithms
+PR0055,Deep Learning
+PR0055,LLM APIs
+PR0055,PyTorch
+PR0055,Python
+PR0055,Prompt Engineering
+PR0056,SQL
+PR0056,Statistics
+PR0056,Python
+PR0057,SQL
+PR0057,Git
+PR0057,React
+PR0057,REST APIs
+PR0058,TypeScript
+PR0058,JavaScript
+PR0058,React
+PR0059,LLM APIs
+PR0059,Python
+PR0059,Prompt Engineering
+PR0059,PyTorch
+PR0059,Deep Learning
+PR0060,Linux
+PR0060,Incident Response
+PR0060,Python
+PR0060,Networking
+PR0060,Monitoring

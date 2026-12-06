@@ -1,0 +1,61 @@
+﻿post_id,author_id,post_type,content,image_url,company_id,role_id,recruitment_year,verification_label,is_demo,created_at,updated_at
+P001,U031,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C016,JR13,2026,UNVERIFIED_USER_SUBMITTED,True,2026-09-08T09:00:00Z,2026-09-08T09:00:00Z
+P002,U045,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C031,JR13,2024,UNVERIFIED_USER_SUBMITTED,True,2026-09-09T09:00:00Z,2026-09-09T09:00:00Z
+P003,U046,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-09-10T09:00:00Z,2026-09-10T09:00:00Z
+P004,U008,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-09-11T09:00:00Z,2026-09-11T09:00:00Z
+P005,U061,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-09-12T09:00:00Z,2026-09-12T09:00:00Z
+P006,U038,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-09-13T09:00:00Z,2026-09-13T09:00:00Z
+P007,U024,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-09-14T09:00:00Z,2026-09-14T09:00:00Z
+P008,U043,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-09-15T09:00:00Z,2026-09-15T09:00:00Z
+P009,U053,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C015,JR01,2025,UNVERIFIED_USER_SUBMITTED,True,2026-09-16T09:00:00Z,2026-09-16T09:00:00Z
+P010,U038,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C035,JR05,2025,UNVERIFIED_USER_SUBMITTED,True,2026-09-17T09:00:00Z,2026-09-17T09:00:00Z
+P011,U048,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-09-18T09:00:00Z,2026-09-18T09:00:00Z
+P012,U017,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-09-19T09:00:00Z,2026-09-19T09:00:00Z
+P013,U022,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-09-20T09:00:00Z,2026-09-20T09:00:00Z
+P014,U048,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-09-21T09:00:00Z,2026-09-21T09:00:00Z
+P015,U017,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-09-22T09:00:00Z,2026-09-22T09:00:00Z
+P016,U041,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-09-23T09:00:00Z,2026-09-23T09:00:00Z
+P017,U050,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C025,JR17,2024,UNVERIFIED_USER_SUBMITTED,True,2026-09-24T09:00:00Z,2026-09-24T09:00:00Z
+P018,U027,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C011,JR03,2024,UNVERIFIED_USER_SUBMITTED,True,2026-09-25T09:00:00Z,2026-09-25T09:00:00Z
+P019,U060,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-09-26T09:00:00Z,2026-09-26T09:00:00Z
+P020,U025,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-09-27T09:00:00Z,2026-09-27T09:00:00Z
+P021,U038,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-09-28T09:00:00Z,2026-09-28T09:00:00Z
+P022,U046,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-09-29T09:00:00Z,2026-09-29T09:00:00Z
+P023,U054,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-09-30T09:00:00Z,2026-09-30T09:00:00Z
+P024,U032,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-10-01T09:00:00Z,2026-10-01T09:00:00Z
+P025,U033,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C046,JR15,2026,UNVERIFIED_USER_SUBMITTED,True,2026-10-02T09:00:00Z,2026-10-02T09:00:00Z
+P026,U016,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C052,JR13,2025,UNVERIFIED_USER_SUBMITTED,True,2026-10-03T09:00:00Z,2026-10-03T09:00:00Z
+P027,U014,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-10-04T09:00:00Z,2026-10-04T09:00:00Z
+P028,U010,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-10-05T09:00:00Z,2026-10-05T09:00:00Z
+P029,U016,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-10-06T09:00:00Z,2026-10-06T09:00:00Z
+P030,U039,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-10-07T09:00:00Z,2026-10-07T09:00:00Z
+P031,U021,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-10-08T09:00:00Z,2026-10-08T09:00:00Z
+P032,U024,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-10-09T09:00:00Z,2026-10-09T09:00:00Z
+P033,U057,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C044,JR13,2026,UNVERIFIED_USER_SUBMITTED,True,2026-10-10T09:00:00Z,2026-10-10T09:00:00Z
+P034,U034,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C055,JR19,2026,UNVERIFIED_USER_SUBMITTED,True,2026-10-11T09:00:00Z,2026-10-11T09:00:00Z
+P035,U061,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-10-12T09:00:00Z,2026-10-12T09:00:00Z
+P036,U032,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-10-13T09:00:00Z,2026-10-13T09:00:00Z
+P037,U044,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-10-14T09:00:00Z,2026-10-14T09:00:00Z
+P038,U030,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-10-15T09:00:00Z,2026-10-15T09:00:00Z
+P039,U042,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-10-16T09:00:00Z,2026-10-16T09:00:00Z
+P040,U045,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-10-17T09:00:00Z,2026-10-17T09:00:00Z
+P041,U029,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C027,JR07,2026,UNVERIFIED_USER_SUBMITTED,True,2026-10-18T09:00:00Z,2026-10-18T09:00:00Z
+P042,U062,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C059,JR10,2025,UNVERIFIED_USER_SUBMITTED,True,2026-10-19T09:00:00Z,2026-10-19T09:00:00Z
+P043,U046,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-10-20T09:00:00Z,2026-10-20T09:00:00Z
+P044,U050,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-10-21T09:00:00Z,2026-10-21T09:00:00Z
+P045,U052,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-10-22T09:00:00Z,2026-10-22T09:00:00Z
+P046,U018,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-10-23T09:00:00Z,2026-10-23T09:00:00Z
+P047,U052,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-10-24T09:00:00Z,2026-10-24T09:00:00Z
+P048,U028,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-10-25T09:00:00Z,2026-10-25T09:00:00Z
+P049,U044,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C035,JR05,2024,UNVERIFIED_USER_SUBMITTED,True,2026-10-26T09:00:00Z,2026-10-26T09:00:00Z
+P050,U021,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C046,JR16,2026,UNVERIFIED_USER_SUBMITTED,True,2026-10-27T09:00:00Z,2026-10-27T09:00:00Z
+P051,U061,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-10-28T09:00:00Z,2026-10-28T09:00:00Z
+P052,U044,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-10-29T09:00:00Z,2026-10-29T09:00:00Z
+P053,U025,CODING_MILESTONE,[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.,,,,,,True,2026-10-30T09:00:00Z,2026-10-30T09:00:00Z
+P054,U026,LEARNING_RESOURCE,[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.,,,,,,True,2026-10-31T09:00:00Z,2026-10-31T09:00:00Z
+P055,U015,ACADEMIC_NOTES,[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.,,,,,,True,2026-11-01T09:00:00Z,2026-11-01T09:00:00Z
+P056,U012,CAREER_ADVICE,[DEMO POST] Sample career advice text for UI testing. Not a real student's account.,,,,,,True,2026-11-02T09:00:00Z,2026-11-02T09:00:00Z
+P057,U038,PLACEMENT_EXPERIENCE,[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.,,C031,JR13,2024,UNVERIFIED_USER_SUBMITTED,True,2026-11-03T09:00:00Z,2026-11-03T09:00:00Z
+P058,U034,INTERNSHIP_EXPERIENCE,[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.,,C023,JR15,2024,UNVERIFIED_USER_SUBMITTED,True,2026-11-04T09:00:00Z,2026-11-04T09:00:00Z
+P059,U009,PROJECT,[DEMO POST] Sample project text for UI testing. Not a real student's account.,,,,,,True,2026-11-05T09:00:00Z,2026-11-05T09:00:00Z
+P060,U026,ACHIEVEMENT,[DEMO POST] Sample achievement text for UI testing. Not a real student's account.,,,,,,True,2026-11-06T09:00:00Z,2026-11-06T09:00:00Z

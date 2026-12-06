@@ -1,0 +1,8288 @@
+[
+  {
+    "userId": "U023",
+    "topicId": "RM02-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0001"
+  },
+  {
+    "userId": "U023",
+    "topicId": "RM02-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0002"
+  },
+  {
+    "userId": "U023",
+    "topicId": "RM02-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0003"
+  },
+  {
+    "userId": "U023",
+    "topicId": "RM02-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0004"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0005"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0006"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0007"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0008"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0009"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0010"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0011"
+  },
+  {
+    "userId": "U024",
+    "topicId": "RM08-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0012"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0013"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0014"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0015"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0016"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0017"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0018"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0019"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0020"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0021"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0022"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0023"
+  },
+  {
+    "userId": "U025",
+    "topicId": "RM11-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0024"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0025"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0026"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0027"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0028"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0029"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0030"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0031"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0032"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0033"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0034"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0035"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0036"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S4-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0037"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0038"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S4-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0039"
+  },
+  {
+    "userId": "U026",
+    "topicId": "RM17-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0040"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0041"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0042"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0043"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0044"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0045"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0046"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0047"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0048"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0049"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0050"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0051"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0052"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0053"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0054"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0055"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0056"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0057"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0058"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S5-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0059"
+  },
+  {
+    "userId": "U027",
+    "topicId": "RM23-S5-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0060"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0061"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0062"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0063"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0064"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0065"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0066"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0067"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0068"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0069"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0070"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0071"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0072"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0073"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0074"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0075"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0076"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0077"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0078"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0079"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0080"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S6-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0081"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0082"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S6-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0083"
+  },
+  {
+    "userId": "U028",
+    "topicId": "RM26-S6-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0084"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0085"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0086"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0087"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0088"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0089"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0090"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0091"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0092"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0093"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0094"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0095"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0096"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0097"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0098"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0099"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0100"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0101"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0102"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0103"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0104"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S6-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0105"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0106"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0107"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0108"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S7-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0109"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S7-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0110"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0111"
+  },
+  {
+    "userId": "U029",
+    "topicId": "RM34-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0112"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0113"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0114"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0115"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0116"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0117"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0118"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0119"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0120"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0121"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0122"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0123"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0124"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0125"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0126"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0127"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0128"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0129"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0130"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0131"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0132"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0133"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S6-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0134"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0135"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0136"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0137"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0138"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0139"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0140"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S8-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0141"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S8-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0142"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S8-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0143"
+  },
+  {
+    "userId": "U030",
+    "topicId": "RM36-S8-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0144"
+  },
+  {
+    "userId": "U031",
+    "topicId": "RM41-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0145"
+  },
+  {
+    "userId": "U031",
+    "topicId": "RM41-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0146"
+  },
+  {
+    "userId": "U031",
+    "topicId": "RM41-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0147"
+  },
+  {
+    "userId": "U031",
+    "topicId": "RM41-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0148"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0149"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0150"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0151"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0152"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0153"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0154"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0155"
+  },
+  {
+    "userId": "U032",
+    "topicId": "RM49-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0156"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0157"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0158"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0159"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0160"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0161"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0162"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0163"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0164"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0165"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0166"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0167"
+  },
+  {
+    "userId": "U033",
+    "topicId": "RM01-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0168"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0169"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0170"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0171"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0172"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0173"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0174"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0175"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0176"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0177"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0178"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0179"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0180"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0181"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S4-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0182"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S4-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0183"
+  },
+  {
+    "userId": "U034",
+    "topicId": "RM06-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0184"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0185"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0186"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0187"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0188"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0189"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0190"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0191"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0192"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0193"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0194"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0195"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0196"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0197"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0198"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0199"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0200"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S5-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0201"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0202"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0203"
+  },
+  {
+    "userId": "U035",
+    "topicId": "RM13-S5-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0204"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0205"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0206"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0207"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0208"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0209"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0210"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0211"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0212"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0213"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0214"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0215"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0216"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0217"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0218"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0219"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0220"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S5-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0221"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0222"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0223"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0224"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0225"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S6-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0226"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S6-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0227"
+  },
+  {
+    "userId": "U036",
+    "topicId": "RM19-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0228"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0229"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0230"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0231"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0232"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0233"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0234"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0235"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0236"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0237"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0238"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0239"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0240"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0241"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0242"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0243"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0244"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0245"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0246"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0247"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0248"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0249"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0250"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0251"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0252"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S7-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0253"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0254"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S7-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0255"
+  },
+  {
+    "userId": "U037",
+    "topicId": "RM21-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0256"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0257"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0258"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0259"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0260"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0261"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0262"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0263"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0264"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0265"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0266"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0267"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0268"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0269"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0270"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0271"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0272"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0273"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0274"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S5-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0275"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0276"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0277"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0278"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0279"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0280"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0281"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0282"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0283"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0284"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S8-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0285"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S8-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0286"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S8-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0287"
+  },
+  {
+    "userId": "U038",
+    "topicId": "RM29-S8-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0288"
+  },
+  {
+    "userId": "U039",
+    "topicId": "RM34-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0289"
+  },
+  {
+    "userId": "U039",
+    "topicId": "RM34-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0290"
+  },
+  {
+    "userId": "U039",
+    "topicId": "RM34-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0291"
+  },
+  {
+    "userId": "U039",
+    "topicId": "RM34-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0292"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0293"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0294"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0295"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0296"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0297"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0298"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0299"
+  },
+  {
+    "userId": "U040",
+    "topicId": "RM37-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0300"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0301"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0302"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0303"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0304"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0305"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0306"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0307"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0308"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0309"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0310"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S3-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0311"
+  },
+  {
+    "userId": "U041",
+    "topicId": "RM42-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0312"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0313"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0314"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0315"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0316"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0317"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0318"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0319"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0320"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0321"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0322"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0323"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0324"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S4-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0325"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S4-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0326"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0327"
+  },
+  {
+    "userId": "U042",
+    "topicId": "RM48-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0328"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0329"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0330"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0331"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0332"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0333"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0334"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0335"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0336"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0337"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0338"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0339"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0340"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0341"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0342"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0343"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0344"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S5-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0345"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0346"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S5-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0347"
+  },
+  {
+    "userId": "U043",
+    "topicId": "RM01-S5-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0348"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0349"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0350"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0351"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0352"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0353"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0354"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0355"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0356"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0357"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0358"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0359"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0360"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S4-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0361"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S4-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0362"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0363"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0364"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0365"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0366"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0367"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0368"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S6-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0369"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S6-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0370"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S6-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0371"
+  },
+  {
+    "userId": "U044",
+    "topicId": "RM07-S6-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0372"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0373"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0374"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0375"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0376"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0377"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0378"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0379"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0380"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0381"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0382"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0383"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0384"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0385"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0386"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0387"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0388"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0389"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0390"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0391"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0392"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0393"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0394"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0395"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0396"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S7-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0397"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S7-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0398"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S7-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0399"
+  },
+  {
+    "userId": "U045",
+    "topicId": "RM13-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0400"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0401"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0402"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0403"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0404"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0405"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0406"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0407"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0408"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0409"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0410"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0411"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0412"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0413"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0414"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0415"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0416"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0417"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0418"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0419"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S5-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0420"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0421"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0422"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S6-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0423"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0424"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0425"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0426"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0427"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0428"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S8-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0429"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S8-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0430"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S8-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0431"
+  },
+  {
+    "userId": "U046",
+    "topicId": "RM17-S8-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0432"
+  },
+  {
+    "userId": "U047",
+    "topicId": "RM24-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0433"
+  },
+  {
+    "userId": "U047",
+    "topicId": "RM24-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0434"
+  },
+  {
+    "userId": "U047",
+    "topicId": "RM24-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0435"
+  },
+  {
+    "userId": "U047",
+    "topicId": "RM24-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0436"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0437"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0438"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0439"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0440"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0441"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0442"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0443"
+  },
+  {
+    "userId": "U048",
+    "topicId": "RM26-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0444"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0445"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0446"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0447"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0448"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0449"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0450"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0451"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0452"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0453"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0454"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S3-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0455"
+  },
+  {
+    "userId": "U049",
+    "topicId": "RM31-S3-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0456"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0457"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0458"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0459"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0460"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0461"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0462"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0463"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0464"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0465"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0466"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0467"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0468"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0469"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S4-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0470"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S4-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0471"
+  },
+  {
+    "userId": "U050",
+    "topicId": "RM39-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0472"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0473"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0474"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0475"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0476"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0477"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0478"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0479"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0480"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0481"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0482"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S3-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0483"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0484"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0485"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S4-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0486"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0487"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0488"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0489"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S5-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0490"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S5-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0491"
+  },
+  {
+    "userId": "U051",
+    "topicId": "RM41-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0492"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0493"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0494"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0495"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0496"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0497"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0498"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0499"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0500"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0501"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0502"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0503"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0504"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0505"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0506"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0507"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0508"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0509"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0510"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0511"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S5-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0512"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0513"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S6-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0514"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S6-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0515"
+  },
+  {
+    "userId": "U052",
+    "topicId": "RM47-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0516"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0517"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0518"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0519"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0520"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0521"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0522"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0523"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0524"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0525"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S3-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0526"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0527"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0528"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0529"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0530"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S4-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0531"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0532"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0533"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0534"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0535"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0536"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S6-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0537"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0538"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0539"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S6-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0540"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0541"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S7-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0542"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S7-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0543"
+  },
+  {
+    "userId": "U053",
+    "topicId": "RM03-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0544"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0545"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0546"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0547"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0548"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0549"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0550"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0551"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0552"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0553"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0554"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0555"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0556"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S4-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0557"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0558"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S4-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0559"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0560"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S5-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0561"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0562"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0563"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0564"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0565"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0566"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0567"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S6-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0568"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0569"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0570"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0571"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S7-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0572"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S8-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0573"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S8-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0574"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S8-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0575"
+  },
+  {
+    "userId": "U054",
+    "topicId": "RM09-S8-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0576"
+  },
+  {
+    "userId": "U055",
+    "topicId": "RM11-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0577"
+  },
+  {
+    "userId": "U055",
+    "topicId": "RM11-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0578"
+  },
+  {
+    "userId": "U055",
+    "topicId": "RM11-S1-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0579"
+  },
+  {
+    "userId": "U055",
+    "topicId": "RM11-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0580"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0581"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0582"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0583"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0584"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0585"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0586"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0587"
+  },
+  {
+    "userId": "U056",
+    "topicId": "RM19-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0588"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0589"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0590"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0591"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0592"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0593"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0594"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0595"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0596"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0597"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0598"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S3-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0599"
+  },
+  {
+    "userId": "U057",
+    "topicId": "RM24-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0600"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0601"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S1-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0602"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0603"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0604"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S2-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0605"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0606"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0607"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S2-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0608"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S3-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0609"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0610"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0611"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0612"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S4-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0613"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0614"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0615"
+  },
+  {
+    "userId": "U058",
+    "topicId": "RM26-S4-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0616"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S1-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0617"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0618"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0619"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0620"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0621"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0622"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0623"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0624"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0625"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0626"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0627"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0628"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0629"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0630"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0631"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0632"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0633"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0634"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S5-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0635"
+  },
+  {
+    "userId": "U059",
+    "topicId": "RM32-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0636"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0637"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0638"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0639"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0640"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0641"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0642"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S2-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0643"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0644"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0645"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0646"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0647"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0648"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0649"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0650"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0651"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0652"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0653"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0654"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0655"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0656"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0657"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S6-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0658"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0659"
+  },
+  {
+    "userId": "U060",
+    "topicId": "RM38-S6-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0660"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0661"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0662"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0663"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S1-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0664"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0665"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S2-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0666"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0667"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0668"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0669"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0670"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0671"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0672"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0673"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0674"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0675"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0676"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0677"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0678"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0679"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0680"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0681"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0682"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0683"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0684"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S7-T1",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0685"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S7-T2",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0686"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0687"
+  },
+  {
+    "userId": "U061",
+    "topicId": "RM41-S7-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0688"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S1-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0689"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S1-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0690"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S1-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0691"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S1-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0692"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S2-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0693"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S2-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0694"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S2-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0695"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S2-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0696"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S3-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0697"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S3-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0698"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S3-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0699"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S3-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0700"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S4-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0701"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S4-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0702"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S4-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0703"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S4-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0704"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S5-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0705"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S5-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0706"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S5-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-09-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0707"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S5-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0708"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S6-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0709"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S6-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-08-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0710"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S6-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0711"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S6-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-07-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0712"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S7-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-06-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0713"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S7-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0714"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S7-T3",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0715"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S7-T4",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0716"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S8-T1",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0717"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S8-T2",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0718"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S8-T3",
+    "completed": false,
+    "completedAt": null,
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0719"
+  },
+  {
+    "userId": "U062",
+    "topicId": "RM47-S8-T4",
+    "completed": true,
+    "completedAt": {
+      "$date": "2026-04-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PG0720"
+  }
+]

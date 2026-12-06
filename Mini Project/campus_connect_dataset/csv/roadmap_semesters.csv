@@ -1,0 +1,401 @@
+﻿roadmap_semester_id,roadmap_id,semester,goal,project_suggestion
+RM01-S1,RM01,1,Build programming fundamentals and a study routine.,
+RM01-S2,RM01,2,Become comfortable with OOP and version control.,
+RM01-S3,RM01,3,Master core data structures and start DSA practice.,
+RM01-S4,RM01,4,Strengthen algorithms and database fundamentals.,Software Development: build a mini project
+RM01-S5,RM01,5,Start internship preparation and core CS subjects.,
+RM01-S6,RM01,6,Complete a solid project and begin mock interviews.,Software Development: build a mini project
+RM01-S7,RM01,7,"Be placement-ready: projects, resume and interviews.",Software Development: build a mini project
+RM01-S8,RM01,8,Finish capstone and evaluate career options.,Software Development: build a mini project
+RM02-S1,RM02,1,Build programming fundamentals and a study routine.,
+RM02-S2,RM02,2,Become comfortable with OOP and version control.,
+RM02-S3,RM02,3,Master core data structures and start DSA practice.,
+RM02-S4,RM02,4,Strengthen algorithms and database fundamentals.,Software Development: build a mini project
+RM02-S5,RM02,5,Start internship preparation and core CS subjects.,
+RM02-S6,RM02,6,Complete a solid project and begin mock interviews.,Software Development: build a mini project
+RM02-S7,RM02,7,"Be placement-ready: projects, resume and interviews.",Software Development: build a mini project
+RM02-S8,RM02,8,Finish capstone and evaluate career options.,Software Development: build a mini project
+RM03-S1,RM03,1,Build programming fundamentals and a study routine.,
+RM03-S2,RM03,2,Become comfortable with OOP and version control.,
+RM03-S3,RM03,3,Master core data structures and start DSA practice.,
+RM03-S4,RM03,4,Strengthen algorithms and database fundamentals.,Software Development: build a mini project
+RM03-S5,RM03,5,Start internship preparation and core CS subjects.,
+RM03-S6,RM03,6,Complete a solid project and begin mock interviews.,Software Development: build a mini project
+RM03-S7,RM03,7,"Be placement-ready: projects, resume and interviews.",Software Development: build a mini project
+RM03-S8,RM03,8,Finish capstone and evaluate career options.,Software Development: build a mini project
+RM04-S1,RM04,1,Build programming fundamentals and a study routine.,
+RM04-S2,RM04,2,Become comfortable with OOP and version control.,
+RM04-S3,RM04,3,Master core data structures and start DSA practice.,
+RM04-S4,RM04,4,Strengthen algorithms and database fundamentals.,Software Development: build a mini project
+RM04-S5,RM04,5,Start internship preparation and core CS subjects.,
+RM04-S6,RM04,6,Complete a solid project and begin mock interviews.,Software Development: build a mini project
+RM04-S7,RM04,7,"Be placement-ready: projects, resume and interviews.",Software Development: build a mini project
+RM04-S8,RM04,8,Finish capstone and evaluate career options.,Software Development: build a mini project
+RM05-S1,RM05,1,Build programming fundamentals and a study routine.,
+RM05-S2,RM05,2,Become comfortable with OOP and version control.,
+RM05-S3,RM05,3,Master core data structures and start DSA practice.,
+RM05-S4,RM05,4,Strengthen algorithms and database fundamentals.,Software Development: build a mini project
+RM05-S5,RM05,5,Start internship preparation and core CS subjects.,
+RM05-S6,RM05,6,Complete a solid project and begin mock interviews.,Software Development: build a mini project
+RM05-S7,RM05,7,"Be placement-ready: projects, resume and interviews.",Software Development: build a mini project
+RM05-S8,RM05,8,Finish capstone and evaluate career options.,Software Development: build a mini project
+RM06-S1,RM06,1,Build programming fundamentals and a study routine.,
+RM06-S2,RM06,2,Become comfortable with OOP and version control.,
+RM06-S3,RM06,3,Master core data structures and start DSA practice.,
+RM06-S4,RM06,4,Strengthen algorithms and database fundamentals.,Data Analytics: build a mini project
+RM06-S5,RM06,5,Start internship preparation and core CS subjects.,
+RM06-S6,RM06,6,Complete a solid project and begin mock interviews.,Data Analytics: build a mini project
+RM06-S7,RM06,7,"Be placement-ready: projects, resume and interviews.",Data Analytics: build a mini project
+RM06-S8,RM06,8,Finish capstone and evaluate career options.,Data Analytics: build a mini project
+RM07-S1,RM07,1,Build programming fundamentals and a study routine.,
+RM07-S2,RM07,2,Become comfortable with OOP and version control.,
+RM07-S3,RM07,3,Master core data structures and start DSA practice.,
+RM07-S4,RM07,4,Strengthen algorithms and database fundamentals.,Data Analytics: build a mini project
+RM07-S5,RM07,5,Start internship preparation and core CS subjects.,
+RM07-S6,RM07,6,Complete a solid project and begin mock interviews.,Data Analytics: build a mini project
+RM07-S7,RM07,7,"Be placement-ready: projects, resume and interviews.",Data Analytics: build a mini project
+RM07-S8,RM07,8,Finish capstone and evaluate career options.,Data Analytics: build a mini project
+RM08-S1,RM08,1,Build programming fundamentals and a study routine.,
+RM08-S2,RM08,2,Become comfortable with OOP and version control.,
+RM08-S3,RM08,3,Master core data structures and start DSA practice.,
+RM08-S4,RM08,4,Strengthen algorithms and database fundamentals.,Data Analytics: build a mini project
+RM08-S5,RM08,5,Start internship preparation and core CS subjects.,
+RM08-S6,RM08,6,Complete a solid project and begin mock interviews.,Data Analytics: build a mini project
+RM08-S7,RM08,7,"Be placement-ready: projects, resume and interviews.",Data Analytics: build a mini project
+RM08-S8,RM08,8,Finish capstone and evaluate career options.,Data Analytics: build a mini project
+RM09-S1,RM09,1,Build programming fundamentals and a study routine.,
+RM09-S2,RM09,2,Become comfortable with OOP and version control.,
+RM09-S3,RM09,3,Master core data structures and start DSA practice.,
+RM09-S4,RM09,4,Strengthen algorithms and database fundamentals.,Data Analytics: build a mini project
+RM09-S5,RM09,5,Start internship preparation and core CS subjects.,
+RM09-S6,RM09,6,Complete a solid project and begin mock interviews.,Data Analytics: build a mini project
+RM09-S7,RM09,7,"Be placement-ready: projects, resume and interviews.",Data Analytics: build a mini project
+RM09-S8,RM09,8,Finish capstone and evaluate career options.,Data Analytics: build a mini project
+RM10-S1,RM10,1,Build programming fundamentals and a study routine.,
+RM10-S2,RM10,2,Become comfortable with OOP and version control.,
+RM10-S3,RM10,3,Master core data structures and start DSA practice.,
+RM10-S4,RM10,4,Strengthen algorithms and database fundamentals.,Data Analytics: build a mini project
+RM10-S5,RM10,5,Start internship preparation and core CS subjects.,
+RM10-S6,RM10,6,Complete a solid project and begin mock interviews.,Data Analytics: build a mini project
+RM10-S7,RM10,7,"Be placement-ready: projects, resume and interviews.",Data Analytics: build a mini project
+RM10-S8,RM10,8,Finish capstone and evaluate career options.,Data Analytics: build a mini project
+RM11-S1,RM11,1,Build programming fundamentals and a study routine.,
+RM11-S2,RM11,2,Become comfortable with OOP and version control.,
+RM11-S3,RM11,3,Master core data structures and start DSA practice.,
+RM11-S4,RM11,4,Strengthen algorithms and database fundamentals.,Machine Learning and AI: build a mini project
+RM11-S5,RM11,5,Start internship preparation and core CS subjects.,
+RM11-S6,RM11,6,Complete a solid project and begin mock interviews.,Machine Learning and AI: build a mini project
+RM11-S7,RM11,7,"Be placement-ready: projects, resume and interviews.",Machine Learning and AI: build a mini project
+RM11-S8,RM11,8,Finish capstone and evaluate career options.,Machine Learning and AI: build a mini project
+RM12-S1,RM12,1,Build programming fundamentals and a study routine.,
+RM12-S2,RM12,2,Become comfortable with OOP and version control.,
+RM12-S3,RM12,3,Master core data structures and start DSA practice.,
+RM12-S4,RM12,4,Strengthen algorithms and database fundamentals.,Machine Learning and AI: build a mini project
+RM12-S5,RM12,5,Start internship preparation and core CS subjects.,
+RM12-S6,RM12,6,Complete a solid project and begin mock interviews.,Machine Learning and AI: build a mini project
+RM12-S7,RM12,7,"Be placement-ready: projects, resume and interviews.",Machine Learning and AI: build a mini project
+RM12-S8,RM12,8,Finish capstone and evaluate career options.,Machine Learning and AI: build a mini project
+RM13-S1,RM13,1,Build programming fundamentals and a study routine.,
+RM13-S2,RM13,2,Become comfortable with OOP and version control.,
+RM13-S3,RM13,3,Master core data structures and start DSA practice.,
+RM13-S4,RM13,4,Strengthen algorithms and database fundamentals.,Machine Learning and AI: build a mini project
+RM13-S5,RM13,5,Start internship preparation and core CS subjects.,
+RM13-S6,RM13,6,Complete a solid project and begin mock interviews.,Machine Learning and AI: build a mini project
+RM13-S7,RM13,7,"Be placement-ready: projects, resume and interviews.",Machine Learning and AI: build a mini project
+RM13-S8,RM13,8,Finish capstone and evaluate career options.,Machine Learning and AI: build a mini project
+RM14-S1,RM14,1,Build programming fundamentals and a study routine.,
+RM14-S2,RM14,2,Become comfortable with OOP and version control.,
+RM14-S3,RM14,3,Master core data structures and start DSA practice.,
+RM14-S4,RM14,4,Strengthen algorithms and database fundamentals.,Machine Learning and AI: build a mini project
+RM14-S5,RM14,5,Start internship preparation and core CS subjects.,
+RM14-S6,RM14,6,Complete a solid project and begin mock interviews.,Machine Learning and AI: build a mini project
+RM14-S7,RM14,7,"Be placement-ready: projects, resume and interviews.",Machine Learning and AI: build a mini project
+RM14-S8,RM14,8,Finish capstone and evaluate career options.,Machine Learning and AI: build a mini project
+RM15-S1,RM15,1,Build programming fundamentals and a study routine.,
+RM15-S2,RM15,2,Become comfortable with OOP and version control.,
+RM15-S3,RM15,3,Master core data structures and start DSA practice.,
+RM15-S4,RM15,4,Strengthen algorithms and database fundamentals.,Machine Learning and AI: build a mini project
+RM15-S5,RM15,5,Start internship preparation and core CS subjects.,
+RM15-S6,RM15,6,Complete a solid project and begin mock interviews.,Machine Learning and AI: build a mini project
+RM15-S7,RM15,7,"Be placement-ready: projects, resume and interviews.",Machine Learning and AI: build a mini project
+RM15-S8,RM15,8,Finish capstone and evaluate career options.,Machine Learning and AI: build a mini project
+RM16-S1,RM16,1,Build programming fundamentals and a study routine.,
+RM16-S2,RM16,2,Become comfortable with OOP and version control.,
+RM16-S3,RM16,3,Master core data structures and start DSA practice.,
+RM16-S4,RM16,4,Strengthen algorithms and database fundamentals.,Full-Stack Development: build a mini project
+RM16-S5,RM16,5,Start internship preparation and core CS subjects.,
+RM16-S6,RM16,6,Complete a solid project and begin mock interviews.,Full-Stack Development: build a mini project
+RM16-S7,RM16,7,"Be placement-ready: projects, resume and interviews.",Full-Stack Development: build a mini project
+RM16-S8,RM16,8,Finish capstone and evaluate career options.,Full-Stack Development: build a mini project
+RM17-S1,RM17,1,Build programming fundamentals and a study routine.,
+RM17-S2,RM17,2,Become comfortable with OOP and version control.,
+RM17-S3,RM17,3,Master core data structures and start DSA practice.,
+RM17-S4,RM17,4,Strengthen algorithms and database fundamentals.,Full-Stack Development: build a mini project
+RM17-S5,RM17,5,Start internship preparation and core CS subjects.,
+RM17-S6,RM17,6,Complete a solid project and begin mock interviews.,Full-Stack Development: build a mini project
+RM17-S7,RM17,7,"Be placement-ready: projects, resume and interviews.",Full-Stack Development: build a mini project
+RM17-S8,RM17,8,Finish capstone and evaluate career options.,Full-Stack Development: build a mini project
+RM18-S1,RM18,1,Build programming fundamentals and a study routine.,
+RM18-S2,RM18,2,Become comfortable with OOP and version control.,
+RM18-S3,RM18,3,Master core data structures and start DSA practice.,
+RM18-S4,RM18,4,Strengthen algorithms and database fundamentals.,Full-Stack Development: build a mini project
+RM18-S5,RM18,5,Start internship preparation and core CS subjects.,
+RM18-S6,RM18,6,Complete a solid project and begin mock interviews.,Full-Stack Development: build a mini project
+RM18-S7,RM18,7,"Be placement-ready: projects, resume and interviews.",Full-Stack Development: build a mini project
+RM18-S8,RM18,8,Finish capstone and evaluate career options.,Full-Stack Development: build a mini project
+RM19-S1,RM19,1,Build programming fundamentals and a study routine.,
+RM19-S2,RM19,2,Become comfortable with OOP and version control.,
+RM19-S3,RM19,3,Master core data structures and start DSA practice.,
+RM19-S4,RM19,4,Strengthen algorithms and database fundamentals.,Full-Stack Development: build a mini project
+RM19-S5,RM19,5,Start internship preparation and core CS subjects.,
+RM19-S6,RM19,6,Complete a solid project and begin mock interviews.,Full-Stack Development: build a mini project
+RM19-S7,RM19,7,"Be placement-ready: projects, resume and interviews.",Full-Stack Development: build a mini project
+RM19-S8,RM19,8,Finish capstone and evaluate career options.,Full-Stack Development: build a mini project
+RM20-S1,RM20,1,Build programming fundamentals and a study routine.,
+RM20-S2,RM20,2,Become comfortable with OOP and version control.,
+RM20-S3,RM20,3,Master core data structures and start DSA practice.,
+RM20-S4,RM20,4,Strengthen algorithms and database fundamentals.,Full-Stack Development: build a mini project
+RM20-S5,RM20,5,Start internship preparation and core CS subjects.,
+RM20-S6,RM20,6,Complete a solid project and begin mock interviews.,Full-Stack Development: build a mini project
+RM20-S7,RM20,7,"Be placement-ready: projects, resume and interviews.",Full-Stack Development: build a mini project
+RM20-S8,RM20,8,Finish capstone and evaluate career options.,Full-Stack Development: build a mini project
+RM21-S1,RM21,1,Build programming fundamentals and a study routine.,
+RM21-S2,RM21,2,Become comfortable with OOP and version control.,
+RM21-S3,RM21,3,Master core data structures and start DSA practice.,
+RM21-S4,RM21,4,Strengthen algorithms and database fundamentals.,Cloud and DevOps: build a mini project
+RM21-S5,RM21,5,Start internship preparation and core CS subjects.,
+RM21-S6,RM21,6,Complete a solid project and begin mock interviews.,Cloud and DevOps: build a mini project
+RM21-S7,RM21,7,"Be placement-ready: projects, resume and interviews.",Cloud and DevOps: build a mini project
+RM21-S8,RM21,8,Finish capstone and evaluate career options.,Cloud and DevOps: build a mini project
+RM22-S1,RM22,1,Build programming fundamentals and a study routine.,
+RM22-S2,RM22,2,Become comfortable with OOP and version control.,
+RM22-S3,RM22,3,Master core data structures and start DSA practice.,
+RM22-S4,RM22,4,Strengthen algorithms and database fundamentals.,Cloud and DevOps: build a mini project
+RM22-S5,RM22,5,Start internship preparation and core CS subjects.,
+RM22-S6,RM22,6,Complete a solid project and begin mock interviews.,Cloud and DevOps: build a mini project
+RM22-S7,RM22,7,"Be placement-ready: projects, resume and interviews.",Cloud and DevOps: build a mini project
+RM22-S8,RM22,8,Finish capstone and evaluate career options.,Cloud and DevOps: build a mini project
+RM23-S1,RM23,1,Build programming fundamentals and a study routine.,
+RM23-S2,RM23,2,Become comfortable with OOP and version control.,
+RM23-S3,RM23,3,Master core data structures and start DSA practice.,
+RM23-S4,RM23,4,Strengthen algorithms and database fundamentals.,Cloud and DevOps: build a mini project
+RM23-S5,RM23,5,Start internship preparation and core CS subjects.,
+RM23-S6,RM23,6,Complete a solid project and begin mock interviews.,Cloud and DevOps: build a mini project
+RM23-S7,RM23,7,"Be placement-ready: projects, resume and interviews.",Cloud and DevOps: build a mini project
+RM23-S8,RM23,8,Finish capstone and evaluate career options.,Cloud and DevOps: build a mini project
+RM24-S1,RM24,1,Build programming fundamentals and a study routine.,
+RM24-S2,RM24,2,Become comfortable with OOP and version control.,
+RM24-S3,RM24,3,Master core data structures and start DSA practice.,
+RM24-S4,RM24,4,Strengthen algorithms and database fundamentals.,Cloud and DevOps: build a mini project
+RM24-S5,RM24,5,Start internship preparation and core CS subjects.,
+RM24-S6,RM24,6,Complete a solid project and begin mock interviews.,Cloud and DevOps: build a mini project
+RM24-S7,RM24,7,"Be placement-ready: projects, resume and interviews.",Cloud and DevOps: build a mini project
+RM24-S8,RM24,8,Finish capstone and evaluate career options.,Cloud and DevOps: build a mini project
+RM25-S1,RM25,1,Build programming fundamentals and a study routine.,
+RM25-S2,RM25,2,Become comfortable with OOP and version control.,
+RM25-S3,RM25,3,Master core data structures and start DSA practice.,
+RM25-S4,RM25,4,Strengthen algorithms and database fundamentals.,Cloud and DevOps: build a mini project
+RM25-S5,RM25,5,Start internship preparation and core CS subjects.,
+RM25-S6,RM25,6,Complete a solid project and begin mock interviews.,Cloud and DevOps: build a mini project
+RM25-S7,RM25,7,"Be placement-ready: projects, resume and interviews.",Cloud and DevOps: build a mini project
+RM25-S8,RM25,8,Finish capstone and evaluate career options.,Cloud and DevOps: build a mini project
+RM26-S1,RM26,1,Build programming fundamentals and a study routine.,
+RM26-S2,RM26,2,Become comfortable with OOP and version control.,
+RM26-S3,RM26,3,Master core data structures and start DSA practice.,
+RM26-S4,RM26,4,Strengthen algorithms and database fundamentals.,Cybersecurity: build a mini project
+RM26-S5,RM26,5,Start internship preparation and core CS subjects.,
+RM26-S6,RM26,6,Complete a solid project and begin mock interviews.,Cybersecurity: build a mini project
+RM26-S7,RM26,7,"Be placement-ready: projects, resume and interviews.",Cybersecurity: build a mini project
+RM26-S8,RM26,8,Finish capstone and evaluate career options.,Cybersecurity: build a mini project
+RM27-S1,RM27,1,Build programming fundamentals and a study routine.,
+RM27-S2,RM27,2,Become comfortable with OOP and version control.,
+RM27-S3,RM27,3,Master core data structures and start DSA practice.,
+RM27-S4,RM27,4,Strengthen algorithms and database fundamentals.,Cybersecurity: build a mini project
+RM27-S5,RM27,5,Start internship preparation and core CS subjects.,
+RM27-S6,RM27,6,Complete a solid project and begin mock interviews.,Cybersecurity: build a mini project
+RM27-S7,RM27,7,"Be placement-ready: projects, resume and interviews.",Cybersecurity: build a mini project
+RM27-S8,RM27,8,Finish capstone and evaluate career options.,Cybersecurity: build a mini project
+RM28-S1,RM28,1,Build programming fundamentals and a study routine.,
+RM28-S2,RM28,2,Become comfortable with OOP and version control.,
+RM28-S3,RM28,3,Master core data structures and start DSA practice.,
+RM28-S4,RM28,4,Strengthen algorithms and database fundamentals.,Cybersecurity: build a mini project
+RM28-S5,RM28,5,Start internship preparation and core CS subjects.,
+RM28-S6,RM28,6,Complete a solid project and begin mock interviews.,Cybersecurity: build a mini project
+RM28-S7,RM28,7,"Be placement-ready: projects, resume and interviews.",Cybersecurity: build a mini project
+RM28-S8,RM28,8,Finish capstone and evaluate career options.,Cybersecurity: build a mini project
+RM29-S1,RM29,1,Build programming fundamentals and a study routine.,
+RM29-S2,RM29,2,Become comfortable with OOP and version control.,
+RM29-S3,RM29,3,Master core data structures and start DSA practice.,
+RM29-S4,RM29,4,Strengthen algorithms and database fundamentals.,Cybersecurity: build a mini project
+RM29-S5,RM29,5,Start internship preparation and core CS subjects.,
+RM29-S6,RM29,6,Complete a solid project and begin mock interviews.,Cybersecurity: build a mini project
+RM29-S7,RM29,7,"Be placement-ready: projects, resume and interviews.",Cybersecurity: build a mini project
+RM29-S8,RM29,8,Finish capstone and evaluate career options.,Cybersecurity: build a mini project
+RM30-S1,RM30,1,Build programming fundamentals and a study routine.,
+RM30-S2,RM30,2,Become comfortable with OOP and version control.,
+RM30-S3,RM30,3,Master core data structures and start DSA practice.,
+RM30-S4,RM30,4,Strengthen algorithms and database fundamentals.,Cybersecurity: build a mini project
+RM30-S5,RM30,5,Start internship preparation and core CS subjects.,
+RM30-S6,RM30,6,Complete a solid project and begin mock interviews.,Cybersecurity: build a mini project
+RM30-S7,RM30,7,"Be placement-ready: projects, resume and interviews.",Cybersecurity: build a mini project
+RM30-S8,RM30,8,Finish capstone and evaluate career options.,Cybersecurity: build a mini project
+RM31-S1,RM31,1,Build programming fundamentals and a study routine.,
+RM31-S2,RM31,2,Become comfortable with OOP and version control.,
+RM31-S3,RM31,3,Master core data structures and start DSA practice.,
+RM31-S4,RM31,4,Strengthen algorithms and database fundamentals.,Mobile App Development: build a mini project
+RM31-S5,RM31,5,Start internship preparation and core CS subjects.,
+RM31-S6,RM31,6,Complete a solid project and begin mock interviews.,Mobile App Development: build a mini project
+RM31-S7,RM31,7,"Be placement-ready: projects, resume and interviews.",Mobile App Development: build a mini project
+RM31-S8,RM31,8,Finish capstone and evaluate career options.,Mobile App Development: build a mini project
+RM32-S1,RM32,1,Build programming fundamentals and a study routine.,
+RM32-S2,RM32,2,Become comfortable with OOP and version control.,
+RM32-S3,RM32,3,Master core data structures and start DSA practice.,
+RM32-S4,RM32,4,Strengthen algorithms and database fundamentals.,Mobile App Development: build a mini project
+RM32-S5,RM32,5,Start internship preparation and core CS subjects.,
+RM32-S6,RM32,6,Complete a solid project and begin mock interviews.,Mobile App Development: build a mini project
+RM32-S7,RM32,7,"Be placement-ready: projects, resume and interviews.",Mobile App Development: build a mini project
+RM32-S8,RM32,8,Finish capstone and evaluate career options.,Mobile App Development: build a mini project
+RM33-S1,RM33,1,Build programming fundamentals and a study routine.,
+RM33-S2,RM33,2,Become comfortable with OOP and version control.,
+RM33-S3,RM33,3,Master core data structures and start DSA practice.,
+RM33-S4,RM33,4,Strengthen algorithms and database fundamentals.,Mobile App Development: build a mini project
+RM33-S5,RM33,5,Start internship preparation and core CS subjects.,
+RM33-S6,RM33,6,Complete a solid project and begin mock interviews.,Mobile App Development: build a mini project
+RM33-S7,RM33,7,"Be placement-ready: projects, resume and interviews.",Mobile App Development: build a mini project
+RM33-S8,RM33,8,Finish capstone and evaluate career options.,Mobile App Development: build a mini project
+RM34-S1,RM34,1,Build programming fundamentals and a study routine.,
+RM34-S2,RM34,2,Become comfortable with OOP and version control.,
+RM34-S3,RM34,3,Master core data structures and start DSA practice.,
+RM34-S4,RM34,4,Strengthen algorithms and database fundamentals.,Mobile App Development: build a mini project
+RM34-S5,RM34,5,Start internship preparation and core CS subjects.,
+RM34-S6,RM34,6,Complete a solid project and begin mock interviews.,Mobile App Development: build a mini project
+RM34-S7,RM34,7,"Be placement-ready: projects, resume and interviews.",Mobile App Development: build a mini project
+RM34-S8,RM34,8,Finish capstone and evaluate career options.,Mobile App Development: build a mini project
+RM35-S1,RM35,1,Build programming fundamentals and a study routine.,
+RM35-S2,RM35,2,Become comfortable with OOP and version control.,
+RM35-S3,RM35,3,Master core data structures and start DSA practice.,
+RM35-S4,RM35,4,Strengthen algorithms and database fundamentals.,Mobile App Development: build a mini project
+RM35-S5,RM35,5,Start internship preparation and core CS subjects.,
+RM35-S6,RM35,6,Complete a solid project and begin mock interviews.,Mobile App Development: build a mini project
+RM35-S7,RM35,7,"Be placement-ready: projects, resume and interviews.",Mobile App Development: build a mini project
+RM35-S8,RM35,8,Finish capstone and evaluate career options.,Mobile App Development: build a mini project
+RM36-S1,RM36,1,Build programming fundamentals and a study routine.,
+RM36-S2,RM36,2,Become comfortable with OOP and version control.,
+RM36-S3,RM36,3,Master core data structures and start DSA practice.,
+RM36-S4,RM36,4,Strengthen algorithms and database fundamentals.,Embedded Systems and IoT: build a mini project
+RM36-S5,RM36,5,Start internship preparation and core CS subjects.,
+RM36-S6,RM36,6,Complete a solid project and begin mock interviews.,Embedded Systems and IoT: build a mini project
+RM36-S7,RM36,7,"Be placement-ready: projects, resume and interviews.",Embedded Systems and IoT: build a mini project
+RM36-S8,RM36,8,Finish capstone and evaluate career options.,Embedded Systems and IoT: build a mini project
+RM37-S1,RM37,1,Build programming fundamentals and a study routine.,
+RM37-S2,RM37,2,Become comfortable with OOP and version control.,
+RM37-S3,RM37,3,Master core data structures and start DSA practice.,
+RM37-S4,RM37,4,Strengthen algorithms and database fundamentals.,Embedded Systems and IoT: build a mini project
+RM37-S5,RM37,5,Start internship preparation and core CS subjects.,
+RM37-S6,RM37,6,Complete a solid project and begin mock interviews.,Embedded Systems and IoT: build a mini project
+RM37-S7,RM37,7,"Be placement-ready: projects, resume and interviews.",Embedded Systems and IoT: build a mini project
+RM37-S8,RM37,8,Finish capstone and evaluate career options.,Embedded Systems and IoT: build a mini project
+RM38-S1,RM38,1,Build programming fundamentals and a study routine.,
+RM38-S2,RM38,2,Become comfortable with OOP and version control.,
+RM38-S3,RM38,3,Master core data structures and start DSA practice.,
+RM38-S4,RM38,4,Strengthen algorithms and database fundamentals.,Embedded Systems and IoT: build a mini project
+RM38-S5,RM38,5,Start internship preparation and core CS subjects.,
+RM38-S6,RM38,6,Complete a solid project and begin mock interviews.,Embedded Systems and IoT: build a mini project
+RM38-S7,RM38,7,"Be placement-ready: projects, resume and interviews.",Embedded Systems and IoT: build a mini project
+RM38-S8,RM38,8,Finish capstone and evaluate career options.,Embedded Systems and IoT: build a mini project
+RM39-S1,RM39,1,Build programming fundamentals and a study routine.,
+RM39-S2,RM39,2,Become comfortable with OOP and version control.,
+RM39-S3,RM39,3,Master core data structures and start DSA practice.,
+RM39-S4,RM39,4,Strengthen algorithms and database fundamentals.,Embedded Systems and IoT: build a mini project
+RM39-S5,RM39,5,Start internship preparation and core CS subjects.,
+RM39-S6,RM39,6,Complete a solid project and begin mock interviews.,Embedded Systems and IoT: build a mini project
+RM39-S7,RM39,7,"Be placement-ready: projects, resume and interviews.",Embedded Systems and IoT: build a mini project
+RM39-S8,RM39,8,Finish capstone and evaluate career options.,Embedded Systems and IoT: build a mini project
+RM40-S1,RM40,1,Build programming fundamentals and a study routine.,
+RM40-S2,RM40,2,Become comfortable with OOP and version control.,
+RM40-S3,RM40,3,Master core data structures and start DSA practice.,
+RM40-S4,RM40,4,Strengthen algorithms and database fundamentals.,Embedded Systems and IoT: build a mini project
+RM40-S5,RM40,5,Start internship preparation and core CS subjects.,
+RM40-S6,RM40,6,Complete a solid project and begin mock interviews.,Embedded Systems and IoT: build a mini project
+RM40-S7,RM40,7,"Be placement-ready: projects, resume and interviews.",Embedded Systems and IoT: build a mini project
+RM40-S8,RM40,8,Finish capstone and evaluate career options.,Embedded Systems and IoT: build a mini project
+RM41-S1,RM41,1,Build programming fundamentals and a study routine.,
+RM41-S2,RM41,2,Become comfortable with OOP and version control.,
+RM41-S3,RM41,3,Master core data structures and start DSA practice.,
+RM41-S4,RM41,4,Strengthen algorithms and database fundamentals.,Data Engineering: build a mini project
+RM41-S5,RM41,5,Start internship preparation and core CS subjects.,
+RM41-S6,RM41,6,Complete a solid project and begin mock interviews.,Data Engineering: build a mini project
+RM41-S7,RM41,7,"Be placement-ready: projects, resume and interviews.",Data Engineering: build a mini project
+RM41-S8,RM41,8,Finish capstone and evaluate career options.,Data Engineering: build a mini project
+RM42-S1,RM42,1,Build programming fundamentals and a study routine.,
+RM42-S2,RM42,2,Become comfortable with OOP and version control.,
+RM42-S3,RM42,3,Master core data structures and start DSA practice.,
+RM42-S4,RM42,4,Strengthen algorithms and database fundamentals.,Data Engineering: build a mini project
+RM42-S5,RM42,5,Start internship preparation and core CS subjects.,
+RM42-S6,RM42,6,Complete a solid project and begin mock interviews.,Data Engineering: build a mini project
+RM42-S7,RM42,7,"Be placement-ready: projects, resume and interviews.",Data Engineering: build a mini project
+RM42-S8,RM42,8,Finish capstone and evaluate career options.,Data Engineering: build a mini project
+RM43-S1,RM43,1,Build programming fundamentals and a study routine.,
+RM43-S2,RM43,2,Become comfortable with OOP and version control.,
+RM43-S3,RM43,3,Master core data structures and start DSA practice.,
+RM43-S4,RM43,4,Strengthen algorithms and database fundamentals.,Data Engineering: build a mini project
+RM43-S5,RM43,5,Start internship preparation and core CS subjects.,
+RM43-S6,RM43,6,Complete a solid project and begin mock interviews.,Data Engineering: build a mini project
+RM43-S7,RM43,7,"Be placement-ready: projects, resume and interviews.",Data Engineering: build a mini project
+RM43-S8,RM43,8,Finish capstone and evaluate career options.,Data Engineering: build a mini project
+RM44-S1,RM44,1,Build programming fundamentals and a study routine.,
+RM44-S2,RM44,2,Become comfortable with OOP and version control.,
+RM44-S3,RM44,3,Master core data structures and start DSA practice.,
+RM44-S4,RM44,4,Strengthen algorithms and database fundamentals.,Data Engineering: build a mini project
+RM44-S5,RM44,5,Start internship preparation and core CS subjects.,
+RM44-S6,RM44,6,Complete a solid project and begin mock interviews.,Data Engineering: build a mini project
+RM44-S7,RM44,7,"Be placement-ready: projects, resume and interviews.",Data Engineering: build a mini project
+RM44-S8,RM44,8,Finish capstone and evaluate career options.,Data Engineering: build a mini project
+RM45-S1,RM45,1,Build programming fundamentals and a study routine.,
+RM45-S2,RM45,2,Become comfortable with OOP and version control.,
+RM45-S3,RM45,3,Master core data structures and start DSA practice.,
+RM45-S4,RM45,4,Strengthen algorithms and database fundamentals.,Data Engineering: build a mini project
+RM45-S5,RM45,5,Start internship preparation and core CS subjects.,
+RM45-S6,RM45,6,Complete a solid project and begin mock interviews.,Data Engineering: build a mini project
+RM45-S7,RM45,7,"Be placement-ready: projects, resume and interviews.",Data Engineering: build a mini project
+RM45-S8,RM45,8,Finish capstone and evaluate career options.,Data Engineering: build a mini project
+RM46-S1,RM46,1,Build programming fundamentals and a study routine.,
+RM46-S2,RM46,2,Become comfortable with OOP and version control.,
+RM46-S3,RM46,3,Master core data structures and start DSA practice.,
+RM46-S4,RM46,4,Strengthen algorithms and database fundamentals.,Software Testing and QA: build a mini project
+RM46-S5,RM46,5,Start internship preparation and core CS subjects.,
+RM46-S6,RM46,6,Complete a solid project and begin mock interviews.,Software Testing and QA: build a mini project
+RM46-S7,RM46,7,"Be placement-ready: projects, resume and interviews.",Software Testing and QA: build a mini project
+RM46-S8,RM46,8,Finish capstone and evaluate career options.,Software Testing and QA: build a mini project
+RM47-S1,RM47,1,Build programming fundamentals and a study routine.,
+RM47-S2,RM47,2,Become comfortable with OOP and version control.,
+RM47-S3,RM47,3,Master core data structures and start DSA practice.,
+RM47-S4,RM47,4,Strengthen algorithms and database fundamentals.,Software Testing and QA: build a mini project
+RM47-S5,RM47,5,Start internship preparation and core CS subjects.,
+RM47-S6,RM47,6,Complete a solid project and begin mock interviews.,Software Testing and QA: build a mini project
+RM47-S7,RM47,7,"Be placement-ready: projects, resume and interviews.",Software Testing and QA: build a mini project
+RM47-S8,RM47,8,Finish capstone and evaluate career options.,Software Testing and QA: build a mini project
+RM48-S1,RM48,1,Build programming fundamentals and a study routine.,
+RM48-S2,RM48,2,Become comfortable with OOP and version control.,
+RM48-S3,RM48,3,Master core data structures and start DSA practice.,
+RM48-S4,RM48,4,Strengthen algorithms and database fundamentals.,Software Testing and QA: build a mini project
+RM48-S5,RM48,5,Start internship preparation and core CS subjects.,
+RM48-S6,RM48,6,Complete a solid project and begin mock interviews.,Software Testing and QA: build a mini project
+RM48-S7,RM48,7,"Be placement-ready: projects, resume and interviews.",Software Testing and QA: build a mini project
+RM48-S8,RM48,8,Finish capstone and evaluate career options.,Software Testing and QA: build a mini project
+RM49-S1,RM49,1,Build programming fundamentals and a study routine.,
+RM49-S2,RM49,2,Become comfortable with OOP and version control.,
+RM49-S3,RM49,3,Master core data structures and start DSA practice.,
+RM49-S4,RM49,4,Strengthen algorithms and database fundamentals.,Software Testing and QA: build a mini project
+RM49-S5,RM49,5,Start internship preparation and core CS subjects.,
+RM49-S6,RM49,6,Complete a solid project and begin mock interviews.,Software Testing and QA: build a mini project
+RM49-S7,RM49,7,"Be placement-ready: projects, resume and interviews.",Software Testing and QA: build a mini project
+RM49-S8,RM49,8,Finish capstone and evaluate career options.,Software Testing and QA: build a mini project
+RM50-S1,RM50,1,Build programming fundamentals and a study routine.,
+RM50-S2,RM50,2,Become comfortable with OOP and version control.,
+RM50-S3,RM50,3,Master core data structures and start DSA practice.,
+RM50-S4,RM50,4,Strengthen algorithms and database fundamentals.,Software Testing and QA: build a mini project
+RM50-S5,RM50,5,Start internship preparation and core CS subjects.,
+RM50-S6,RM50,6,Complete a solid project and begin mock interviews.,Software Testing and QA: build a mini project
+RM50-S7,RM50,7,"Be placement-ready: projects, resume and interviews.",Software Testing and QA: build a mini project
+RM50-S8,RM50,8,Finish capstone and evaluate career options.,Software Testing and QA: build a mini project

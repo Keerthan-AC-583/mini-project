@@ -1,0 +1,632 @@
+[
+  {
+    "requesterId": "U008",
+    "receiverId": "U014",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "_id": "CN001"
+  },
+  {
+    "requesterId": "U009",
+    "receiverId": "U029",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "_id": "CN002"
+  },
+  {
+    "requesterId": "U009",
+    "receiverId": "U031",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "_id": "CN003"
+  },
+  {
+    "requesterId": "U009",
+    "receiverId": "U038",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "_id": "CN004"
+  },
+  {
+    "requesterId": "U009",
+    "receiverId": "U061",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "_id": "CN005"
+  },
+  {
+    "requesterId": "U010",
+    "receiverId": "U034",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "_id": "CN006"
+  },
+  {
+    "requesterId": "U010",
+    "receiverId": "U057",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "_id": "CN007"
+  },
+  {
+    "requesterId": "U010",
+    "receiverId": "U060",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-30T09:00:00Z"
+    },
+    "_id": "CN008"
+  },
+  {
+    "requesterId": "U011",
+    "receiverId": "U047",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-21T09:00:00Z"
+    },
+    "_id": "CN009"
+  },
+  {
+    "requesterId": "U012",
+    "receiverId": "U020",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "CN010"
+  },
+  {
+    "requesterId": "U012",
+    "receiverId": "U040",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "CN011"
+  },
+  {
+    "requesterId": "U012",
+    "receiverId": "U052",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "_id": "CN012"
+  },
+  {
+    "requesterId": "U012",
+    "receiverId": "U062",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "_id": "CN013"
+  },
+  {
+    "requesterId": "U013",
+    "receiverId": "U053",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "_id": "CN014"
+  },
+  {
+    "requesterId": "U013",
+    "receiverId": "U058",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "CN015"
+  },
+  {
+    "requesterId": "U013",
+    "receiverId": "U062",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "CN016"
+  },
+  {
+    "requesterId": "U014",
+    "receiverId": "U058",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "_id": "CN017"
+  },
+  {
+    "requesterId": "U015",
+    "receiverId": "U019",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "CN018"
+  },
+  {
+    "requesterId": "U015",
+    "receiverId": "U036",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "_id": "CN019"
+  },
+  {
+    "requesterId": "U016",
+    "receiverId": "U037",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "CN020"
+  },
+  {
+    "requesterId": "U016",
+    "receiverId": "U052",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "CN021"
+  },
+  {
+    "requesterId": "U016",
+    "receiverId": "U055",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-04T09:00:00Z"
+    },
+    "_id": "CN022"
+  },
+  {
+    "requesterId": "U017",
+    "receiverId": "U033",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "_id": "CN023"
+  },
+  {
+    "requesterId": "U017",
+    "receiverId": "U050",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "_id": "CN024"
+  },
+  {
+    "requesterId": "U018",
+    "receiverId": "U033",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "_id": "CN025"
+  },
+  {
+    "requesterId": "U018",
+    "receiverId": "U044",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "_id": "CN026"
+  },
+  {
+    "requesterId": "U019",
+    "receiverId": "U020",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-08-06T09:00:00Z"
+    },
+    "_id": "CN027"
+  },
+  {
+    "requesterId": "U019",
+    "receiverId": "U039",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "_id": "CN028"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U037",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "_id": "CN029"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U046",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-03T09:00:00Z"
+    },
+    "_id": "CN030"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U052",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "CN031"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U053",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "_id": "CN032"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U058",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-06T09:00:00Z"
+    },
+    "_id": "CN033"
+  },
+  {
+    "requesterId": "U020",
+    "receiverId": "U059",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "CN034"
+  },
+  {
+    "requesterId": "U021",
+    "receiverId": "U035",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "_id": "CN035"
+  },
+  {
+    "requesterId": "U021",
+    "receiverId": "U041",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "_id": "CN036"
+  },
+  {
+    "requesterId": "U021",
+    "receiverId": "U059",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-21T09:00:00Z"
+    },
+    "_id": "CN037"
+  },
+  {
+    "requesterId": "U022",
+    "receiverId": "U047",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "_id": "CN038"
+  },
+  {
+    "requesterId": "U022",
+    "receiverId": "U050",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "_id": "CN039"
+  },
+  {
+    "requesterId": "U022",
+    "receiverId": "U056",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "_id": "CN040"
+  },
+  {
+    "requesterId": "U024",
+    "receiverId": "U031",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "_id": "CN041"
+  },
+  {
+    "requesterId": "U026",
+    "receiverId": "U044",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "_id": "CN042"
+  },
+  {
+    "requesterId": "U026",
+    "receiverId": "U058",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "_id": "CN043"
+  },
+  {
+    "requesterId": "U027",
+    "receiverId": "U048",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "_id": "CN044"
+  },
+  {
+    "requesterId": "U027",
+    "receiverId": "U050",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "CN045"
+  },
+  {
+    "requesterId": "U028",
+    "receiverId": "U029",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-10T09:00:00Z"
+    },
+    "_id": "CN046"
+  },
+  {
+    "requesterId": "U028",
+    "receiverId": "U032",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "CN047"
+  },
+  {
+    "requesterId": "U028",
+    "receiverId": "U039",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-08-18T09:00:00Z"
+    },
+    "_id": "CN048"
+  },
+  {
+    "requesterId": "U029",
+    "receiverId": "U055",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "_id": "CN049"
+  },
+  {
+    "requesterId": "U030",
+    "receiverId": "U052",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-10T09:00:00Z"
+    },
+    "_id": "CN050"
+  },
+  {
+    "requesterId": "U033",
+    "receiverId": "U060",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "_id": "CN051"
+  },
+  {
+    "requesterId": "U034",
+    "receiverId": "U044",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-02T09:00:00Z"
+    },
+    "_id": "CN052"
+  },
+  {
+    "requesterId": "U034",
+    "receiverId": "U060",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-05T09:00:00Z"
+    },
+    "_id": "CN053"
+  },
+  {
+    "requesterId": "U035",
+    "receiverId": "U052",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "_id": "CN054"
+  },
+  {
+    "requesterId": "U036",
+    "receiverId": "U059",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-01T09:00:00Z"
+    },
+    "_id": "CN055"
+  },
+  {
+    "requesterId": "U038",
+    "receiverId": "U039",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "CN056"
+  },
+  {
+    "requesterId": "U039",
+    "receiverId": "U041",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "_id": "CN057"
+  },
+  {
+    "requesterId": "U039",
+    "receiverId": "U042",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "_id": "CN058"
+  },
+  {
+    "requesterId": "U039",
+    "receiverId": "U049",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "_id": "CN059"
+  },
+  {
+    "requesterId": "U040",
+    "receiverId": "U049",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "_id": "CN060"
+  },
+  {
+    "requesterId": "U041",
+    "receiverId": "U042",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-08-17T09:00:00Z"
+    },
+    "_id": "CN061"
+  },
+  {
+    "requesterId": "U041",
+    "receiverId": "U048",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "CN062"
+  },
+  {
+    "requesterId": "U042",
+    "receiverId": "U062",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "_id": "CN063"
+  },
+  {
+    "requesterId": "U043",
+    "receiverId": "U045",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "CN064"
+  },
+  {
+    "requesterId": "U045",
+    "receiverId": "U046",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-17T09:00:00Z"
+    },
+    "_id": "CN065"
+  },
+  {
+    "requesterId": "U046",
+    "receiverId": "U061",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-09-24T09:00:00Z"
+    },
+    "_id": "CN066"
+  },
+  {
+    "requesterId": "U048",
+    "receiverId": "U054",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-08-10T09:00:00Z"
+    },
+    "_id": "CN067"
+  },
+  {
+    "requesterId": "U050",
+    "receiverId": "U055",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "CN068"
+  },
+  {
+    "requesterId": "U051",
+    "receiverId": "U053",
+    "status": "PENDING",
+    "createdAt": {
+      "$date": "2026-08-04T09:00:00Z"
+    },
+    "_id": "CN069"
+  },
+  {
+    "requesterId": "U056",
+    "receiverId": "U057",
+    "status": "ACCEPTED",
+    "createdAt": {
+      "$date": "2026-08-27T09:00:00Z"
+    },
+    "_id": "CN070"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "code": "CSE",
+    "name": "Computer Science and Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D01"
+  },
+  {
+    "code": "ISE",
+    "name": "Information Science and Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D02"
+  },
+  {
+    "code": "AIML",
+    "name": "Artificial Intelligence and Machine Learning",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D03"
+  },
+  {
+    "code": "CSCY",
+    "name": "Computer Science and Engineering (Cyber Security)",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D04"
+  },
+  {
+    "code": "CSBS",
+    "name": "Computer Science and Business Systems",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D05"
+  },
+  {
+    "code": "DS",
+    "name": "Data Science",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D06"
+  },
+  {
+    "code": "ECE",
+    "name": "Electronics and Communication Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D07"
+  },
+  {
+    "code": "EEE",
+    "name": "Electrical and Electronics Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D08"
+  },
+  {
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D09"
+  },
+  {
+    "code": "CV",
+    "name": "Civil Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D10"
+  },
+  {
+    "code": "EIE",
+    "name": "Electronics and Instrumentation Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D11"
+  },
+  {
+    "code": "TCE",
+    "name": "Telecommunication Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D12"
+  },
+  {
+    "code": "CHE",
+    "name": "Chemical Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D13"
+  },
+  {
+    "code": "BT",
+    "name": "Biotechnology",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D14"
+  },
+  {
+    "code": "IEM",
+    "name": "Industrial Engineering and Management",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D15"
+  },
+  {
+    "code": "MDE",
+    "name": "Medical Electronics",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D16"
+  },
+  {
+    "code": "AS",
+    "name": "Aerospace Engineering",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D17"
+  },
+  {
+    "code": "ARCH",
+    "name": "Architecture",
+    "level": "UG",
+    "isDemo": true,
+    "_id": "D18"
+  },
+  {
+    "code": "MTCSE",
+    "name": "M.Tech Computer Science and Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D19"
+  },
+  {
+    "code": "MTSE",
+    "name": "M.Tech Software Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D20"
+  },
+  {
+    "code": "MTAIML",
+    "name": "M.Tech Artificial Intelligence and Machine Learning",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D21"
+  },
+  {
+    "code": "MTDS",
+    "name": "M.Tech Data Science",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D22"
+  },
+  {
+    "code": "MTCNE",
+    "name": "M.Tech Computer Network Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D23"
+  },
+  {
+    "code": "MTVLSI",
+    "name": "M.Tech VLSI Design and Embedded Systems",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D24"
+  },
+  {
+    "code": "MTDC",
+    "name": "M.Tech Digital Communication",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D25"
+  },
+  {
+    "code": "MTPE",
+    "name": "M.Tech Power Electronics",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D26"
+  },
+  {
+    "code": "MTPS",
+    "name": "M.Tech Power Systems",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D27"
+  },
+  {
+    "code": "MTSTR",
+    "name": "M.Tech Structural Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D28"
+  },
+  {
+    "code": "MTENV",
+    "name": "M.Tech Environmental Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D29"
+  },
+  {
+    "code": "MTTHE",
+    "name": "M.Tech Thermal Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D30"
+  },
+  {
+    "code": "MTMD",
+    "name": "M.Tech Machine Design",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D31"
+  },
+  {
+    "code": "MTMFG",
+    "name": "M.Tech Manufacturing Science",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D32"
+  },
+  {
+    "code": "MTCHE",
+    "name": "M.Tech Chemical Engineering",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D33"
+  },
+  {
+    "code": "MTBT",
+    "name": "M.Tech Biotechnology",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D34"
+  },
+  {
+    "code": "MTIE",
+    "name": "M.Tech Industrial Electronics",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D35"
+  },
+  {
+    "code": "MTBSP",
+    "name": "M.Tech Biomedical Signal Processing",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D36"
+  },
+  {
+    "code": "MTRS",
+    "name": "M.Tech Remote Sensing and GIS",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D37"
+  },
+  {
+    "code": "MTAP",
+    "name": "M.Tech Aerospace Propulsion",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D38"
+  },
+  {
+    "code": "MCA",
+    "name": "Master of Computer Applications",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D39"
+  },
+  {
+    "code": "MBA",
+    "name": "Master of Business Administration",
+    "level": "PG",
+    "isDemo": true,
+    "_id": "D40"
+  },
+  {
+    "code": "MSR",
+    "name": "M.Sc. (Engineering) by Research",
+    "level": "RESEARCH",
+    "isDemo": true,
+    "_id": "D41"
+  },
+  {
+    "code": "PHDCS",
+    "name": "Ph.D. Computer Science and Engineering",
+    "level": "RESEARCH",
+    "isDemo": true,
+    "_id": "D42"
+  },
+  {
+    "code": "PHDEC",
+    "name": "Ph.D. Electronics and Communication",
+    "level": "RESEARCH",
+    "isDemo": true,
+    "_id": "D43"
+  },
+  {
+    "code": "MATH",
+    "name": "Mathematics",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D44"
+  },
+  {
+    "code": "PHY",
+    "name": "Physics",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D45"
+  },
+  {
+    "code": "CHEM",
+    "name": "Chemistry",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D46"
+  },
+  {
+    "code": "HUM",
+    "name": "Humanities and Social Sciences",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D47"
+  },
+  {
+    "code": "COMM",
+    "name": "English and Communication Skills",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D48"
+  },
+  {
+    "code": "FYE",
+    "name": "First-Year Engineering Division",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D49"
+  },
+  {
+    "code": "OPEN",
+    "name": "Interdisciplinary / Open Electives",
+    "level": "SUPPORT",
+    "isDemo": true,
+    "_id": "D50"
+  }
+]

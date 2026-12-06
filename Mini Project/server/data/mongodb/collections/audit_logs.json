@@ -1,0 +1,662 @@
+[
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0028",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-06T02:00:00Z"
+    },
+    "_id": "AL001"
+  },
+  {
+    "userId": "U004",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0024",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-05T19:00:00Z"
+    },
+    "_id": "AL002"
+  },
+  {
+    "userId": "U007",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0030",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-05T12:00:00Z"
+    },
+    "_id": "AL003"
+  },
+  {
+    "userId": "U003",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0034",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-05T05:00:00Z"
+    },
+    "_id": "AL004"
+  },
+  {
+    "userId": "U004",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC033",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-04T22:00:00Z"
+    },
+    "_id": "AL005"
+  },
+  {
+    "userId": "U005",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-04T15:00:00Z"
+    },
+    "_id": "AL006"
+  },
+  {
+    "userId": "U004",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-04T08:00:00Z"
+    },
+    "_id": "AL007"
+  },
+  {
+    "userId": "U001",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P010",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-04T01:00:00Z"
+    },
+    "_id": "AL008"
+  },
+  {
+    "userId": "U004",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP056",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-03T18:00:00Z"
+    },
+    "_id": "AL009"
+  },
+  {
+    "userId": "U004",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C023",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-03T11:00:00Z"
+    },
+    "_id": "AL010"
+  },
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0053",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-03T04:00:00Z"
+    },
+    "_id": "AL011"
+  },
+  {
+    "userId": "U006",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0049",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-02T21:00:00Z"
+    },
+    "_id": "AL012"
+  },
+  {
+    "userId": "U006",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0057",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-02T14:00:00Z"
+    },
+    "_id": "AL013"
+  },
+  {
+    "userId": "U007",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0060",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-02T07:00:00Z"
+    },
+    "_id": "AL014"
+  },
+  {
+    "userId": "U001",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC044",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "_id": "AL015"
+  },
+  {
+    "userId": "U003",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-01T17:00:00Z"
+    },
+    "_id": "AL016"
+  },
+  {
+    "userId": "U002",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-01T10:00:00Z"
+    },
+    "_id": "AL017"
+  },
+  {
+    "userId": "U004",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P021",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-11-01T03:00:00Z"
+    },
+    "_id": "AL018"
+  },
+  {
+    "userId": "U003",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP012",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-31T20:00:00Z"
+    },
+    "_id": "AL019"
+  },
+  {
+    "userId": "U004",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C036",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-31T13:00:00Z"
+    },
+    "_id": "AL020"
+  },
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0037",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-31T06:00:00Z"
+    },
+    "_id": "AL021"
+  },
+  {
+    "userId": "U005",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0031",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-30T23:00:00Z"
+    },
+    "_id": "AL022"
+  },
+  {
+    "userId": "U006",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0011",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-30T16:00:00Z"
+    },
+    "_id": "AL023"
+  },
+  {
+    "userId": "U001",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0060",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "_id": "AL024"
+  },
+  {
+    "userId": "U003",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC018",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-30T02:00:00Z"
+    },
+    "_id": "AL025"
+  },
+  {
+    "userId": "U006",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-29T19:00:00Z"
+    },
+    "_id": "AL026"
+  },
+  {
+    "userId": "U001",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-29T12:00:00Z"
+    },
+    "_id": "AL027"
+  },
+  {
+    "userId": "U003",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P017",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-29T05:00:00Z"
+    },
+    "_id": "AL028"
+  },
+  {
+    "userId": "U005",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP016",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-28T22:00:00Z"
+    },
+    "_id": "AL029"
+  },
+  {
+    "userId": "U007",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C007",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-28T15:00:00Z"
+    },
+    "_id": "AL030"
+  },
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0007",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-28T08:00:00Z"
+    },
+    "_id": "AL031"
+  },
+  {
+    "userId": "U002",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0030",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-28T01:00:00Z"
+    },
+    "_id": "AL032"
+  },
+  {
+    "userId": "U007",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0010",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-27T18:00:00Z"
+    },
+    "_id": "AL033"
+  },
+  {
+    "userId": "U003",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0033",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-27T11:00:00Z"
+    },
+    "_id": "AL034"
+  },
+  {
+    "userId": "U004",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC028",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-27T04:00:00Z"
+    },
+    "_id": "AL035"
+  },
+  {
+    "userId": "U005",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-26T21:00:00Z"
+    },
+    "_id": "AL036"
+  },
+  {
+    "userId": "U003",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-26T14:00:00Z"
+    },
+    "_id": "AL037"
+  },
+  {
+    "userId": "U002",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P001",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-26T07:00:00Z"
+    },
+    "_id": "AL038"
+  },
+  {
+    "userId": "U007",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP014",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-26T00:00:00Z"
+    },
+    "_id": "AL039"
+  },
+  {
+    "userId": "U006",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C003",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-25T17:00:00Z"
+    },
+    "_id": "AL040"
+  },
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0041",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-25T10:00:00Z"
+    },
+    "_id": "AL041"
+  },
+  {
+    "userId": "U003",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0013",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-25T03:00:00Z"
+    },
+    "_id": "AL042"
+  },
+  {
+    "userId": "U001",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0032",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-24T20:00:00Z"
+    },
+    "_id": "AL043"
+  },
+  {
+    "userId": "U001",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0035",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-24T13:00:00Z"
+    },
+    "_id": "AL044"
+  },
+  {
+    "userId": "U006",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC017",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-24T06:00:00Z"
+    },
+    "_id": "AL045"
+  },
+  {
+    "userId": "U001",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-23T23:00:00Z"
+    },
+    "_id": "AL046"
+  },
+  {
+    "userId": "U006",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-23T16:00:00Z"
+    },
+    "_id": "AL047"
+  },
+  {
+    "userId": "U006",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P043",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "_id": "AL048"
+  },
+  {
+    "userId": "U003",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP001",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-23T02:00:00Z"
+    },
+    "_id": "AL049"
+  },
+  {
+    "userId": "U003",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C001",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-22T19:00:00Z"
+    },
+    "_id": "AL050"
+  },
+  {
+    "userId": null,
+    "action": "SEED_DEMO_DATA",
+    "entityType": "placement_records",
+    "entityId": "PR0003",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-22T12:00:00Z"
+    },
+    "_id": "AL051"
+  },
+  {
+    "userId": "U007",
+    "action": "CREATE",
+    "entityType": "placement_records",
+    "entityId": "PR0024",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-22T05:00:00Z"
+    },
+    "_id": "AL052"
+  },
+  {
+    "userId": "U004",
+    "action": "EDIT",
+    "entityType": "placement_records",
+    "entityId": "PR0001",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-21T22:00:00Z"
+    },
+    "_id": "AL053"
+  },
+  {
+    "userId": "U006",
+    "action": "ARCHIVE",
+    "entityType": "placement_records",
+    "entityId": "PR0021",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-21T15:00:00Z"
+    },
+    "_id": "AL054"
+  },
+  {
+    "userId": "U002",
+    "action": "IMPORT_PREVIEW",
+    "entityType": "placement_sources",
+    "entityId": "SRC001",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-21T08:00:00Z"
+    },
+    "_id": "AL055"
+  },
+  {
+    "userId": "U002",
+    "action": "CONFIG_UPDATE",
+    "entityType": "settings",
+    "entityId": "demo_mode_enabled",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-21T01:00:00Z"
+    },
+    "_id": "AL056"
+  },
+  {
+    "userId": "U005",
+    "action": "EDIT",
+    "entityType": "roadmap_topics",
+    "entityId": "RM01-S1-T1",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-20T18:00:00Z"
+    },
+    "_id": "AL057"
+  },
+  {
+    "userId": "U003",
+    "action": "DELETE_POST",
+    "entityType": "posts",
+    "entityId": "P026",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-20T11:00:00Z"
+    },
+    "_id": "AL058"
+  },
+  {
+    "userId": "U003",
+    "action": "RESOLVE_REPORT",
+    "entityType": "reports",
+    "entityId": "RP037",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-20T04:00:00Z"
+    },
+    "_id": "AL059"
+  },
+  {
+    "userId": "U003",
+    "action": "EDIT",
+    "entityType": "companies",
+    "entityId": "C043",
+    "details": "[DEMO] Sample audit entry.",
+    "createdAt": {
+      "$date": "2026-10-19T21:00:00Z"
+    },
+    "_id": "AL060"
+  }
+]

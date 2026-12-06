@@ -1,0 +1,3236 @@
+[
+  {
+    "email": "ananya.rao@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ADMIN",
+    "fullName": "Ananya Rao",
+    "collegeId": "DEMO-ADM-0001",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U001"
+  },
+  {
+    "email": "rohan.kulkarni@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ADMIN",
+    "fullName": "Rohan Kulkarni",
+    "collegeId": "DEMO-ADM-0002",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U002"
+  },
+  {
+    "email": "priya.nair@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ADMIN",
+    "fullName": "Priya Nair",
+    "collegeId": "DEMO-ADM-0003",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U003"
+  },
+  {
+    "email": "karthik.subramanian@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "PLACEMENT_COORDINATOR",
+    "fullName": "Karthik Subramanian",
+    "collegeId": "DEMO-PC-0001",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U004"
+  },
+  {
+    "email": "sneha.iyer@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "PLACEMENT_COORDINATOR",
+    "fullName": "Sneha Iyer",
+    "collegeId": "DEMO-PC-0002",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U005"
+  },
+  {
+    "email": "arjun.reddy@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "PLACEMENT_COORDINATOR",
+    "fullName": "Arjun Reddy",
+    "collegeId": "DEMO-PC-0003",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U006"
+  },
+  {
+    "email": "meera.krishnan@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "PLACEMENT_COORDINATOR",
+    "fullName": "Meera Krishnan",
+    "collegeId": "DEMO-PC-0004",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U007"
+  },
+  {
+    "email": "vikram.shetty@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Vikram Shetty",
+    "collegeId": "DEMO-AL-0001",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U008",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": null,
+      "graduationYear": 2021,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Machine Learning",
+        "Node.js",
+        "C++",
+        "Linux"
+      ],
+      "interests": [
+        "Robotics",
+        "Cloud Computing"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "divya.hegde@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Divya Hegde",
+    "collegeId": "DEMO-AL-0002",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U009",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": null,
+      "graduationYear": 2022,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Machine Learning",
+        "Node.js",
+        "Docker",
+        "C"
+      ],
+      "interests": [
+        "Competitive Programming",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "aditya.joshi@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Aditya Joshi",
+    "collegeId": "DEMO-AL-0003",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U010",
+    "profile": {
+      "departmentId": "D05",
+      "currentSemester": null,
+      "graduationYear": 2023,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "C",
+        "Java",
+        "Machine Learning",
+        "Python"
+      ],
+      "interests": [
+        "Robotics",
+        "Cybersecurity"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "pooja.patil@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Pooja Patil",
+    "collegeId": "DEMO-AL-0004",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U011",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": null,
+      "graduationYear": 2024,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "C++",
+        "Docker",
+        "C",
+        "Python"
+      ],
+      "interests": [
+        "Embedded Systems",
+        "Competitive Programming"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "nikhil.bhat@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Nikhil Bhat",
+    "collegeId": "DEMO-AL-0005",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U012",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": null,
+      "graduationYear": 2025,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "Linux"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Open Source"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "shruti.menon@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Shruti Menon",
+    "collegeId": "DEMO-AL-0006",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U013",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": null,
+      "graduationYear": 2020,
+      "careerTrack": "Mobile App Development",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Docker",
+        "JavaScript",
+        "Machine Learning",
+        "C++"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "rahul.gowda@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Rahul Gowda",
+    "collegeId": "DEMO-AL-0007",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U014",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": null,
+      "graduationYear": 2021,
+      "careerTrack": "Embedded Systems and IoT",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "C++",
+        "Java",
+        "Node.js",
+        "React"
+      ],
+      "interests": [
+        "Cybersecurity",
+        "Embedded Systems"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "kavya.prasad@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Kavya Prasad",
+    "collegeId": "DEMO-AL-0008",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U015",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": null,
+      "graduationYear": 2022,
+      "careerTrack": "Data Engineering",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Linux",
+        "React",
+        "SQL",
+        "JavaScript"
+      ],
+      "interests": [
+        "Embedded Systems",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "siddharth.naik@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Siddharth Naik",
+    "collegeId": "DEMO-AL-0009",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U016",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": null,
+      "graduationYear": 2023,
+      "careerTrack": "Software Testing and QA",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Java",
+        "Docker",
+        "Linux",
+        "Git"
+      ],
+      "interests": [
+        "Competitive Programming",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "aishwarya.pillai@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Aishwarya Pillai",
+    "collegeId": "DEMO-AL-0010",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U017",
+    "profile": {
+      "departmentId": "D07",
+      "currentSemester": null,
+      "graduationYear": 2024,
+      "careerTrack": "Software Development",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Java",
+        "Python",
+        "C++",
+        "JavaScript"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "manoj.kumar@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Manoj Kumar",
+    "collegeId": "DEMO-AL-0011",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U018",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": null,
+      "graduationYear": 2025,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Git",
+        "Linux",
+        "C++",
+        "Java"
+      ],
+      "interests": [
+        "Robotics",
+        "Cloud Computing"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "deepika.shenoy@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Deepika Shenoy",
+    "collegeId": "DEMO-AL-0012",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U019",
+    "profile": {
+      "departmentId": "D11",
+      "currentSemester": null,
+      "graduationYear": 2020,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "React",
+        "SQL",
+        "Java",
+        "Linux"
+      ],
+      "interests": [
+        "Open Source",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "harsh.agarwal@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Harsh Agarwal",
+    "collegeId": "DEMO-AL-0013",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U020",
+    "profile": {
+      "departmentId": "D07",
+      "currentSemester": null,
+      "graduationYear": 2021,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Java",
+        "C",
+        "JavaScript",
+        "Linux"
+      ],
+      "interests": [
+        "Web Development",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "nandini.murthy@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Nandini Murthy",
+    "collegeId": "DEMO-AL-0014",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U021",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": null,
+      "graduationYear": 2022,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Node.js",
+        "C",
+        "Machine Learning",
+        "JavaScript"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Embedded Systems"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "varun.desai@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "ALUMNI",
+    "fullName": "Varun Desai",
+    "collegeId": "DEMO-AL-0015",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U022",
+    "profile": {
+      "departmentId": "D04",
+      "currentSemester": null,
+      "graduationYear": 2023,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic alumni profile for testing.",
+      "skills": [
+        "Linux",
+        "C",
+        "Git",
+        "Docker"
+      ],
+      "interests": [
+        "Competitive Programming",
+        "Cybersecurity"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "ishita.banerjee@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Ishita Banerjee",
+    "collegeId": "DEMO-ST-0001",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U023",
+    "profile": {
+      "departmentId": "D06",
+      "currentSemester": 1,
+      "graduationYear": 2030,
+      "careerTrack": "Software Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Git",
+        "JavaScript",
+        "Python"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "pranav.kamath@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Pranav Kamath",
+    "collegeId": "DEMO-ST-0002",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U024",
+    "profile": {
+      "departmentId": "D11",
+      "currentSemester": 2,
+      "graduationYear": 2030,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C",
+        "Git",
+        "Docker"
+      ],
+      "interests": [
+        "Robotics",
+        "Competitive Programming"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "lakshmi.narayan@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Lakshmi Narayan",
+    "collegeId": "DEMO-ST-0003",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U025",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 3,
+      "graduationYear": 2029,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "React",
+        "Python",
+        "Docker"
+      ],
+      "interests": [
+        "Open Source",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "abhishek.singh@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Abhishek Singh",
+    "collegeId": "DEMO-ST-0004",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U026",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 4,
+      "graduationYear": 2029,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "JavaScript",
+        "Docker",
+        "Linux"
+      ],
+      "interests": [
+        "Web Development",
+        "Open Source"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "tanvi.deshpande@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Tanvi Deshpande",
+    "collegeId": "DEMO-ST-0005",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U027",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": 5,
+      "graduationYear": 2028,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Docker",
+        "Node.js",
+        "Linux"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Cybersecurity"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "gaurav.mishra@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Gaurav Mishra",
+    "collegeId": "DEMO-ST-0006",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U028",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": 6,
+      "graduationYear": 2028,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Docker",
+        "JavaScript",
+        "C++"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Embedded Systems"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "swathi.venkatesh@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Swathi Venkatesh",
+    "collegeId": "DEMO-ST-0007",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U029",
+    "profile": {
+      "departmentId": "D18",
+      "currentSemester": 7,
+      "graduationYear": 2027,
+      "careerTrack": "Mobile App Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Node.js",
+        "Docker",
+        "Java"
+      ],
+      "interests": [
+        "Cybersecurity",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "rakesh.poojary@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Rakesh Poojary",
+    "collegeId": "DEMO-ST-0008",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U030",
+    "profile": {
+      "departmentId": "D05",
+      "currentSemester": 8,
+      "graduationYear": 2027,
+      "careerTrack": "Embedded Systems and IoT",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Git"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Cybersecurity"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "bhavana.shastri@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Bhavana Shastri",
+    "collegeId": "DEMO-ST-0009",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U031",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 1,
+      "graduationYear": 2030,
+      "careerTrack": "Data Engineering",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Machine Learning",
+        "C",
+        "Java"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Cloud Computing"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "suraj.hiremath@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Suraj Hiremath",
+    "collegeId": "DEMO-ST-0010",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U032",
+    "profile": {
+      "departmentId": "D15",
+      "currentSemester": 2,
+      "graduationYear": 2030,
+      "careerTrack": "Software Testing and QA",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Docker",
+        "Linux",
+        "Java"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Cloud Computing"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "anusha.gopal@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Anusha Gopal",
+    "collegeId": "DEMO-ST-0011",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U033",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 3,
+      "graduationYear": 2029,
+      "careerTrack": "Software Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Python",
+        "Java",
+        "React"
+      ],
+      "interests": [
+        "Cybersecurity",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "mohammed.faizan@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Mohammed Faizan",
+    "collegeId": "DEMO-ST-0012",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U034",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 4,
+      "graduationYear": 2029,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Docker"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Competitive Programming"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "neha.chopra@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Neha Chopra",
+    "collegeId": "DEMO-ST-0013",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U035",
+    "profile": {
+      "departmentId": "D12",
+      "currentSemester": 5,
+      "graduationYear": 2028,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "SQL",
+        "C++",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Robotics",
+        "Machine Learning"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "yashwanth.raj@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Yashwanth Raj",
+    "collegeId": "DEMO-ST-0014",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U036",
+    "profile": {
+      "departmentId": "D17",
+      "currentSemester": 6,
+      "graduationYear": 2028,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Node.js",
+        "SQL",
+        "React"
+      ],
+      "interests": [
+        "Web Development",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "chandana.rao@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Chandana Rao",
+    "collegeId": "DEMO-ST-0015",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U037",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": 7,
+      "graduationYear": 2027,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Linux",
+        "React",
+        "SQL"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Competitive Programming"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "tejas.bhandari@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Tejas Bhandari",
+    "collegeId": "DEMO-ST-0016",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U038",
+    "profile": {
+      "departmentId": "D09",
+      "currentSemester": 8,
+      "graduationYear": 2027,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Linux",
+        "Python",
+        "C"
+      ],
+      "interests": [
+        "Open Source",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "keerthi.vasan@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Keerthi Vasan",
+    "collegeId": "DEMO-ST-0017",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U039",
+    "profile": {
+      "departmentId": "D14",
+      "currentSemester": 1,
+      "graduationYear": 2030,
+      "careerTrack": "Mobile App Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Java",
+        "Git",
+        "Python"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "sanjana.kini@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Sanjana Kini",
+    "collegeId": "DEMO-ST-0018",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U040",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 2,
+      "graduationYear": 2030,
+      "careerTrack": "Embedded Systems and IoT",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Python",
+        "Docker",
+        "Java"
+      ],
+      "interests": [
+        "Competitive Programming",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "ritvik.malhotra@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Ritvik Malhotra",
+    "collegeId": "DEMO-ST-0019",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U041",
+    "profile": {
+      "departmentId": "D06",
+      "currentSemester": 3,
+      "graduationYear": 2029,
+      "careerTrack": "Data Engineering",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Git",
+        "SQL",
+        "Linux"
+      ],
+      "interests": [
+        "Robotics",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "pallavi.acharya@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Pallavi Acharya",
+    "collegeId": "DEMO-ST-0020",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U042",
+    "profile": {
+      "departmentId": "D11",
+      "currentSemester": 4,
+      "graduationYear": 2029,
+      "careerTrack": "Software Testing and QA",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Java",
+        "Machine Learning",
+        "C++"
+      ],
+      "interests": [
+        "Web Development",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "dinesh.babu@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Dinesh Babu",
+    "collegeId": "DEMO-ST-0021",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U043",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": 5,
+      "graduationYear": 2028,
+      "careerTrack": "Software Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Linux",
+        "Java",
+        "Node.js"
+      ],
+      "interests": [
+        "Robotics",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "amrita.chatterjee@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Amrita Chatterjee",
+    "collegeId": "DEMO-ST-0022",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U044",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 6,
+      "graduationYear": 2028,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "React",
+        "C",
+        "Docker"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Embedded Systems"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "vishal.pawar@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Vishal Pawar",
+    "collegeId": "DEMO-ST-0023",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U045",
+    "profile": {
+      "departmentId": "D08",
+      "currentSemester": 7,
+      "graduationYear": 2027,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C++",
+        "Node.js",
+        "Linux"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Open Source"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "harini.sundaram@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Harini Sundaram",
+    "collegeId": "DEMO-ST-0024",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U046",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 8,
+      "graduationYear": 2027,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Git",
+        "JavaScript",
+        "C++"
+      ],
+      "interests": [
+        "Cybersecurity",
+        "Cloud Computing"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "kiran.shetty@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Kiran Shetty",
+    "collegeId": "DEMO-ST-0025",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U047",
+    "profile": {
+      "departmentId": "D18",
+      "currentSemester": 1,
+      "graduationYear": 2030,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C",
+        "Linux",
+        "Node.js"
+      ],
+      "interests": [
+        "Open Source",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "sowmya.bhaskar@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Sowmya Bhaskar",
+    "collegeId": "DEMO-ST-0026",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U048",
+    "profile": {
+      "departmentId": "D05",
+      "currentSemester": 2,
+      "graduationYear": 2030,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "React",
+        "C",
+        "Java"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "naveen.chandra@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Naveen Chandra",
+    "collegeId": "DEMO-ST-0027",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U049",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 3,
+      "graduationYear": 2029,
+      "careerTrack": "Mobile App Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Git",
+        "C++",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Open Source"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "roshni.thomas@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Roshni Thomas",
+    "collegeId": "DEMO-ST-0028",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U050",
+    "profile": {
+      "departmentId": "D15",
+      "currentSemester": 4,
+      "graduationYear": 2029,
+      "careerTrack": "Embedded Systems and IoT",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Docker",
+        "Node.js",
+        "SQL"
+      ],
+      "interests": [
+        "Competitive Programming",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "akash.verma@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Akash Verma",
+    "collegeId": "DEMO-ST-0029",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U051",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 5,
+      "graduationYear": 2028,
+      "careerTrack": "Data Engineering",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C++",
+        "React",
+        "Docker"
+      ],
+      "interests": [
+        "Open Source",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "megha.kulal@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Megha Kulal",
+    "collegeId": "DEMO-ST-0030",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U052",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 6,
+      "graduationYear": 2028,
+      "careerTrack": "Software Testing and QA",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C",
+        "Git",
+        "Node.js"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "sandeep.jain@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Sandeep Jain",
+    "collegeId": "DEMO-ST-0031",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U053",
+    "profile": {
+      "departmentId": "D12",
+      "currentSemester": 7,
+      "graduationYear": 2027,
+      "careerTrack": "Software Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "C",
+        "Python",
+        "Java"
+      ],
+      "interests": [
+        "Mobile Apps",
+        "Competitive Programming"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "fathima.begum@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Fathima Begum",
+    "collegeId": "DEMO-ST-0032",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U054",
+    "profile": {
+      "departmentId": "D17",
+      "currentSemester": 8,
+      "graduationYear": 2027,
+      "careerTrack": "Data Analytics",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "SQL",
+        "Java",
+        "JavaScript"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "gokul.ramesh@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Gokul Ramesh",
+    "collegeId": "DEMO-ST-0033",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U055",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 1,
+      "graduationYear": 2030,
+      "careerTrack": "Machine Learning and AI",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Machine Learning",
+        "Python",
+        "C"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Data Visualization"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "trisha.dsouza@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Trisha Dsouza",
+    "collegeId": "DEMO-ST-0034",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U056",
+    "profile": {
+      "departmentId": "D09",
+      "currentSemester": 2,
+      "graduationYear": 2030,
+      "careerTrack": "Full-Stack Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Machine Learning",
+        "Linux",
+        "Docker"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Cybersecurity"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "omkar.salunkhe@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Omkar Salunkhe",
+    "collegeId": "DEMO-ST-0035",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U057",
+    "profile": {
+      "departmentId": "D14",
+      "currentSemester": 3,
+      "graduationYear": 2029,
+      "careerTrack": "Cloud and DevOps",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "JavaScript",
+        "Java",
+        "Git"
+      ],
+      "interests": [
+        "Cybersecurity",
+        "Machine Learning"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "ramya.srinivas@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Ramya Srinivas",
+    "collegeId": "DEMO-ST-0036",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U058",
+    "profile": {
+      "departmentId": "D01",
+      "currentSemester": 4,
+      "graduationYear": 2029,
+      "careerTrack": "Cybersecurity",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Git",
+        "Machine Learning",
+        "Docker"
+      ],
+      "interests": [
+        "Embedded Systems",
+        "Open Source"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "jayant.kapoor@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Jayant Kapoor",
+    "collegeId": "DEMO-ST-0037",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U059",
+    "profile": {
+      "departmentId": "D06",
+      "currentSemester": 5,
+      "graduationYear": 2028,
+      "careerTrack": "Mobile App Development",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "JavaScript",
+        "Java",
+        "C++"
+      ],
+      "interests": [
+        "Cloud Computing",
+        "Robotics"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": false
+    }
+  },
+  {
+    "email": "bindu.madhavan@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Bindu Madhavan",
+    "collegeId": "DEMO-ST-0038",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U060",
+    "profile": {
+      "departmentId": "D11",
+      "currentSemester": 6,
+      "graduationYear": 2028,
+      "careerTrack": "Embedded Systems and IoT",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "React",
+        "Machine Learning",
+        "SQL"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Web Development"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "ashwin.pai@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Ashwin Pai",
+    "collegeId": "DEMO-ST-0039",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U061",
+    "profile": {
+      "departmentId": "D02",
+      "currentSemester": 7,
+      "graduationYear": 2027,
+      "careerTrack": "Data Engineering",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Git"
+      ],
+      "interests": [
+        "Data Visualization",
+        "Mobile Apps"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": false,
+      "showLinkedin": true
+    }
+  },
+  {
+    "email": "leena.george@bmsce-demo.example",
+    "passwordHash": "<<GENERATE_BCRYPT_HASH_IN_SEED_SCRIPT>>",
+    "role": "STUDENT",
+    "fullName": "Leena George",
+    "collegeId": "DEMO-ST-0040",
+    "emailVerified": true,
+    "isActive": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-07-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "U062",
+    "profile": {
+      "departmentId": "D03",
+      "currentSemester": 8,
+      "graduationYear": 2027,
+      "careerTrack": "Software Testing and QA",
+      "bio": "[DEMO PROFILE] Synthetic student profile for testing.",
+      "skills": [
+        "Java",
+        "Git",
+        "Python"
+      ],
+      "interests": [
+        "Machine Learning",
+        "Embedded Systems"
+      ],
+      "githubUrl": null,
+      "linkedinUrl": null,
+      "photoUrl": null,
+      "showEmail": false,
+      "showSkills": true,
+      "showGithub": true,
+      "showLinkedin": false
+    }
+  },
+  {
+    "user_id": "6c74ef89-2dd1-4952-864b-62f93f1b62ba",
+    "email": "student.1793940158254@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS254",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.312Z"
+  },
+  {
+    "user_id": "3aad491d-f3dd-4830-9c8d-059530e001e8",
+    "email": "random.outsider@gmail.com",
+    "role": "STUDENT",
+    "full_name": "External Person",
+    "college_id": "1BM99XX999",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.332Z"
+  },
+  {
+    "user_id": "e2a27c5f-e51a-47c2-a44e-dda04cc3ee44",
+    "email": "student.1793940350665@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS665",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.350Z"
+  },
+  {
+    "user_id": "cc2ecf46-aee7-46e5-a87c-3b7224b3eb2a",
+    "email": "student.1793940861063@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS063",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.420Z"
+  },
+  {
+    "user_id": "35c111be-75b0-4d45-8c76-ec71554f13d9",
+    "email": "student.1793952842165@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS165",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.434Z"
+  },
+  {
+    "user_id": "aa16329f-df0e-4e3e-a07f-851e0d9ff7de",
+    "email": "lakshmikant.cs24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "lakshmikant",
+    "college_id": "1BM24CS145",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.448Z"
+  },
+  {
+    "user_id": "974cb17d-7256-4a0e-84b1-69f9a21d7af9",
+    "email": "karthiks.ec24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Karthik",
+    "college_id": "1BM24EC082",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.469Z"
+  },
+  {
+    "user_id": "45fed8f5-7946-4bc3-b061-9a47fc97363c",
+    "email": "karthik.cs23@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "karthik",
+    "college_id": "1BM24EC111",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.485Z"
+  },
+  {
+    "user_id": "6c7e95da-7161-4479-aa51-7e77c3b98fd6",
+    "email": "karthikk.ec24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "karthik",
+    "college_id": "1BM24EC112",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.505Z"
+  },
+  {
+    "user_id": "49b3579a-3ab1-4379-85e3-760dfa333db0",
+    "email": "deepa.cs24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "deepa",
+    "college_id": "1BM24CS141",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.525Z"
+  },
+  {
+    "user_id": "U001",
+    "email": "ananya.rao@bmsce-demo.example",
+    "role": "ADMINISTRATOR",
+    "full_name": "Ananya Rao",
+    "college_id": "DEMO-ADM-0001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.364Z"
+  },
+  {
+    "user_id": "U002",
+    "email": "rohan.kulkarni@bmsce-demo.example",
+    "role": "ADMINISTRATOR",
+    "full_name": "Rohan Kulkarni",
+    "college_id": "DEMO-ADM-0002",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.387Z"
+  },
+  {
+    "user_id": "U003",
+    "email": "priya.nair@bmsce-demo.example",
+    "role": "ADMINISTRATOR",
+    "full_name": "Priya Nair",
+    "college_id": "DEMO-ADM-0003",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.401Z"
+  },
+  {
+    "user_id": "U004",
+    "email": "karthik.subramanian@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Karthik Subramanian",
+    "college_id": "DEMO-PC-0001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.415Z"
+  },
+  {
+    "user_id": "U005",
+    "email": "sneha.iyer@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Sneha Iyer",
+    "college_id": "DEMO-PC-0002",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.431Z"
+  },
+  {
+    "user_id": "U006",
+    "email": "arjun.reddy@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Arjun Reddy",
+    "college_id": "DEMO-PC-0003",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.444Z"
+  },
+  {
+    "user_id": "U007",
+    "email": "meera.krishnan@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Meera Krishnan",
+    "college_id": "DEMO-PC-0004",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.454Z"
+  },
+  {
+    "user_id": "U008",
+    "email": "vikram.shetty@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Vikram Shetty",
+    "college_id": "DEMO-AL-0001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.464Z"
+  },
+  {
+    "user_id": "U009",
+    "email": "divya.hegde@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Divya Hegde",
+    "college_id": "DEMO-AL-0002",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.475Z"
+  },
+  {
+    "user_id": "U010",
+    "email": "aditya.joshi@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Aditya Joshi",
+    "college_id": "DEMO-AL-0003",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.486Z"
+  },
+  {
+    "user_id": "U011",
+    "email": "pooja.patil@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Pooja Patil",
+    "college_id": "DEMO-AL-0004",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.497Z"
+  },
+  {
+    "user_id": "U012",
+    "email": "nikhil.bhat@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Nikhil Bhat",
+    "college_id": "DEMO-AL-0005",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.512Z"
+  },
+  {
+    "user_id": "U013",
+    "email": "shruti.menon@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Shruti Menon",
+    "college_id": "DEMO-AL-0006",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.525Z"
+  },
+  {
+    "user_id": "U014",
+    "email": "rahul.gowda@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Rahul Gowda",
+    "college_id": "DEMO-AL-0007",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.536Z"
+  },
+  {
+    "user_id": "U015",
+    "email": "kavya.prasad@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Kavya Prasad",
+    "college_id": "DEMO-AL-0008",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.548Z"
+  },
+  {
+    "user_id": "U016",
+    "email": "siddharth.naik@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Siddharth Naik",
+    "college_id": "DEMO-AL-0009",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.562Z"
+  },
+  {
+    "user_id": "U017",
+    "email": "aishwarya.pillai@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Aishwarya Pillai",
+    "college_id": "DEMO-AL-0010",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.572Z"
+  },
+  {
+    "user_id": "U018",
+    "email": "manoj.kumar@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Manoj Kumar",
+    "college_id": "DEMO-AL-0011",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.585Z"
+  },
+  {
+    "user_id": "U019",
+    "email": "deepika.shenoy@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Deepika Shenoy",
+    "college_id": "DEMO-AL-0012",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.597Z"
+  },
+  {
+    "user_id": "U020",
+    "email": "harsh.agarwal@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Harsh Agarwal",
+    "college_id": "DEMO-AL-0013",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.611Z"
+  },
+  {
+    "user_id": "U021",
+    "email": "nandini.murthy@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Nandini Murthy",
+    "college_id": "DEMO-AL-0014",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.625Z"
+  },
+  {
+    "user_id": "U022",
+    "email": "varun.desai@bmsce-demo.example",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Varun Desai",
+    "college_id": "DEMO-AL-0015",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.638Z"
+  },
+  {
+    "user_id": "U023",
+    "email": "ishita.banerjee@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Ishita Banerjee",
+    "college_id": "DEMO-ST-0001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.653Z"
+  },
+  {
+    "user_id": "U024",
+    "email": "pranav.kamath@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Pranav Kamath",
+    "college_id": "DEMO-ST-0002",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.668Z"
+  },
+  {
+    "user_id": "U025",
+    "email": "lakshmi.narayan@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Lakshmi Narayan",
+    "college_id": "DEMO-ST-0003",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.682Z"
+  },
+  {
+    "user_id": "U026",
+    "email": "abhishek.singh@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Abhishek Singh",
+    "college_id": "DEMO-ST-0004",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.700Z"
+  },
+  {
+    "user_id": "U027",
+    "email": "tanvi.deshpande@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Tanvi Deshpande",
+    "college_id": "DEMO-ST-0005",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.722Z"
+  },
+  {
+    "user_id": "U028",
+    "email": "gaurav.mishra@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Gaurav Mishra",
+    "college_id": "DEMO-ST-0006",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.742Z"
+  },
+  {
+    "user_id": "U029",
+    "email": "swathi.venkatesh@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Swathi Venkatesh",
+    "college_id": "DEMO-ST-0007",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.761Z"
+  },
+  {
+    "user_id": "U030",
+    "email": "rakesh.poojary@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Rakesh Poojary",
+    "college_id": "DEMO-ST-0008",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.779Z"
+  },
+  {
+    "user_id": "U031",
+    "email": "bhavana.shastri@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Bhavana Shastri",
+    "college_id": "DEMO-ST-0009",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.796Z"
+  },
+  {
+    "user_id": "U032",
+    "email": "suraj.hiremath@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Suraj Hiremath",
+    "college_id": "DEMO-ST-0010",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.813Z"
+  },
+  {
+    "user_id": "U033",
+    "email": "anusha.gopal@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Anusha Gopal",
+    "college_id": "DEMO-ST-0011",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.830Z"
+  },
+  {
+    "user_id": "U034",
+    "email": "mohammed.faizan@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Mohammed Faizan",
+    "college_id": "DEMO-ST-0012",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.850Z"
+  },
+  {
+    "user_id": "U035",
+    "email": "neha.chopra@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Neha Chopra",
+    "college_id": "DEMO-ST-0013",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.867Z"
+  },
+  {
+    "user_id": "U036",
+    "email": "yashwanth.raj@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Yashwanth Raj",
+    "college_id": "DEMO-ST-0014",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.883Z"
+  },
+  {
+    "user_id": "U037",
+    "email": "chandana.rao@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Chandana Rao",
+    "college_id": "DEMO-ST-0015",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.897Z"
+  },
+  {
+    "user_id": "U038",
+    "email": "tejas.bhandari@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Tejas Bhandari",
+    "college_id": "DEMO-ST-0016",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.917Z"
+  },
+  {
+    "user_id": "U039",
+    "email": "keerthi.vasan@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Keerthi Vasan",
+    "college_id": "DEMO-ST-0017",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.933Z"
+  },
+  {
+    "user_id": "U040",
+    "email": "sanjana.kini@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Sanjana Kini",
+    "college_id": "DEMO-ST-0018",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.951Z"
+  },
+  {
+    "user_id": "U041",
+    "email": "ritvik.malhotra@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Ritvik Malhotra",
+    "college_id": "DEMO-ST-0019",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.969Z"
+  },
+  {
+    "user_id": "U042",
+    "email": "pallavi.acharya@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Pallavi Acharya",
+    "college_id": "DEMO-ST-0020",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.985Z"
+  },
+  {
+    "user_id": "U043",
+    "email": "dinesh.babu@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Dinesh Babu",
+    "college_id": "DEMO-ST-0021",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:22.999Z"
+  },
+  {
+    "user_id": "U044",
+    "email": "amrita.chatterjee@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Amrita Chatterjee",
+    "college_id": "DEMO-ST-0022",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.015Z"
+  },
+  {
+    "user_id": "U045",
+    "email": "vishal.pawar@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Vishal Pawar",
+    "college_id": "DEMO-ST-0023",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.029Z"
+  },
+  {
+    "user_id": "U046",
+    "email": "harini.sundaram@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Harini Sundaram",
+    "college_id": "DEMO-ST-0024",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.046Z"
+  },
+  {
+    "user_id": "U047",
+    "email": "kiran.shetty@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Kiran Shetty",
+    "college_id": "DEMO-ST-0025",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.062Z"
+  },
+  {
+    "user_id": "U048",
+    "email": "sowmya.bhaskar@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Sowmya Bhaskar",
+    "college_id": "DEMO-ST-0026",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.076Z"
+  },
+  {
+    "user_id": "U049",
+    "email": "naveen.chandra@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Naveen Chandra",
+    "college_id": "DEMO-ST-0027",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.095Z"
+  },
+  {
+    "user_id": "U050",
+    "email": "roshni.thomas@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Roshni Thomas",
+    "college_id": "DEMO-ST-0028",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.110Z"
+  },
+  {
+    "user_id": "U051",
+    "email": "akash.verma@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Akash Verma",
+    "college_id": "DEMO-ST-0029",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.125Z"
+  },
+  {
+    "user_id": "U052",
+    "email": "megha.kulal@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Megha Kulal",
+    "college_id": "DEMO-ST-0030",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.142Z"
+  },
+  {
+    "user_id": "U053",
+    "email": "sandeep.jain@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Sandeep Jain",
+    "college_id": "DEMO-ST-0031",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.159Z"
+  },
+  {
+    "user_id": "U054",
+    "email": "fathima.begum@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Fathima Begum",
+    "college_id": "DEMO-ST-0032",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.174Z"
+  },
+  {
+    "user_id": "U055",
+    "email": "gokul.ramesh@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Gokul Ramesh",
+    "college_id": "DEMO-ST-0033",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.193Z"
+  },
+  {
+    "user_id": "U056",
+    "email": "trisha.dsouza@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Trisha Dsouza",
+    "college_id": "DEMO-ST-0034",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.210Z"
+  },
+  {
+    "user_id": "U057",
+    "email": "omkar.salunkhe@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Omkar Salunkhe",
+    "college_id": "DEMO-ST-0035",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.226Z"
+  },
+  {
+    "user_id": "U058",
+    "email": "ramya.srinivas@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Ramya Srinivas",
+    "college_id": "DEMO-ST-0036",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.241Z"
+  },
+  {
+    "user_id": "U059",
+    "email": "jayant.kapoor@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Jayant Kapoor",
+    "college_id": "DEMO-ST-0037",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.258Z"
+  },
+  {
+    "user_id": "U060",
+    "email": "bindu.madhavan@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Bindu Madhavan",
+    "college_id": "DEMO-ST-0038",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.270Z"
+  },
+  {
+    "user_id": "U061",
+    "email": "ashwin.pai@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Ashwin Pai",
+    "college_id": "DEMO-ST-0039",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.284Z"
+  },
+  {
+    "user_id": "U062",
+    "email": "leena.george@bmsce-demo.example",
+    "role": "STUDENT",
+    "full_name": "Leena George",
+    "college_id": "DEMO-ST-0040",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.299Z"
+  },
+  {
+    "user_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "email": "admin@bmsce.ac.in",
+    "role": "ADMINISTRATOR",
+    "full_name": "BMSCE Admin Office",
+    "college_id": "1BM20AD001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.364Z"
+  },
+  {
+    "user_id": "84c81a73-1e6e-495f-b2bb-d4ad8d799a2f",
+    "email": "placement@bmsce.ac.in",
+    "role": "PLACEMENT_COORDINATOR",
+    "full_name": "Placement Cell Coordinator",
+    "college_id": "1BM20PC001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.379Z"
+  },
+  {
+    "user_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "email": "priya.patel@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Priya Patel",
+    "college_id": "1BM22CS101",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.393Z"
+  },
+  {
+    "user_id": "5a83c0a5-446e-41c8-ab05-903ddee5cca3",
+    "email": "rahul.sharma@bmsce.ac.in",
+    "role": "SENIOR_ALUMNI",
+    "full_name": "Rahul Sharma",
+    "college_id": "1BM20CS088",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.406Z"
+  },
+  {
+    "user_id": "2a9d5ef6-10f9-4371-af4f-a2fc3c154dc2",
+    "email": "test.verify24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Sync Verification User",
+    "college_id": "1BM24CS999",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.539Z"
+  },
+  {
+    "user_id": "16efb07a-3c60-4151-bda4-6cd547310ac8",
+    "email": "akash.cs24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "akash",
+    "college_id": "1BF24AI014",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.553Z"
+  },
+  {
+    "user_id": "b18dc45b-30c3-4976-8ae6-cb6a7f66cf05",
+    "email": "shabirs.ec24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "shabir",
+    "college_id": "1BF29EC999",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.569Z"
+  },
+  {
+    "user_id": "5da0c08b-1baa-427c-a18c-7ebd2edbf647",
+    "email": "harini.cs24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "harini",
+    "college_id": "1BM24CS111",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.587Z"
+  },
+  {
+    "user_id": "3eca6d41-b21a-4488-91ed-74a64cebe097",
+    "email": "student.1794071603687@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS687",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.606Z"
+  },
+  {
+    "user_id": "bb22dd30-fb74-4e68-8ef7-00270fecb186",
+    "email": "student.1794072142233@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS233",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.624Z"
+  },
+  {
+    "user_id": "b33b5e40-b529-4d60-a11c-c22d18579566",
+    "email": "student.1794072162603@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS603",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.644Z"
+  },
+  {
+    "user_id": "00cb8fee-2c3a-41c0-8000-edaa96ebb038",
+    "email": "student.1794072376731@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS731",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.664Z"
+  },
+  {
+    "user_id": "d79c37c4-b39d-423a-a993-a3b4a40aa7ba",
+    "email": "student.1794072414597@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS597",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.682Z"
+  },
+  {
+    "user_id": "e315c163-641f-41ff-85a4-b529dc1ff228",
+    "email": "student.1794072445548@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS548",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.701Z"
+  },
+  {
+    "user_id": "741b4746-5ddd-4029-9e7b-95bea32c896f",
+    "email": "student.1794072590571@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS571",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.721Z"
+  },
+  {
+    "user_id": "3077d033-8ee5-4523-b300-4527013eb634",
+    "email": "student.1794130423841@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS841",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.739Z"
+  },
+  {
+    "user_id": "d3ce7548-9b19-4e72-99bd-bc793133f0e7",
+    "email": "student.1794130463666@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS666",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.757Z"
+  },
+  {
+    "user_id": "29ad5175-3c3b-4178-8bf0-13b042fb9944",
+    "email": "student.1794130489192@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS192",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.776Z"
+  },
+  {
+    "user_id": "4c2103b7-c55c-4f97-b1ce-cf87a90cd4ac",
+    "email": "student.1794130530625@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS625",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.798Z"
+  },
+  {
+    "user_id": "be14a45c-8763-4873-bca9-a181e75911f9",
+    "email": "student.1794130621679@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS679",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.818Z"
+  },
+  {
+    "user_id": "be06aefe-9084-4404-9299-b4a26c3522e4",
+    "email": "laxmi.cs25@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "lakshmikant",
+    "college_id": "1WA25CS114",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.835Z"
+  },
+  {
+    "user_id": "fe136f50-2dbd-4b2a-8688-d1e6b6cb6828",
+    "email": "student.1794132398457@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS457",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.855Z"
+  },
+  {
+    "user_id": "cda65009-9a0b-4b00-9475-03b9d4244d94",
+    "email": "student.1794141393176@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS176",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.877Z"
+  },
+  {
+    "user_id": "2d0ef8bd-3cf8-432c-87ae-9525c0505ebd",
+    "email": "student.1794142198620@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS620",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.894Z"
+  },
+  {
+    "user_id": "90697c14-7977-480a-a702-2f49e2b9afcd",
+    "email": "student.1794142320856@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS856",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.912Z"
+  },
+  {
+    "user_id": "06d34565-8ec7-43b9-a3e8-343ddf92f0a7",
+    "email": "student.1794143312641@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "Test BMSCE Student",
+    "college_id": "1BM22CS641",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.927Z"
+  },
+  {
+    "user_id": "3b6954fe-d3cf-468e-b80c-13260c6d9d2c",
+    "email": "basu.cs24@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "basavakumar",
+    "college_id": "1BM24CS010",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.942Z"
+  },
+  {
+    "user_id": "6451c8bb-0d49-467d-adab-235644bfa742",
+    "email": "akash.cs23@bmsce.ac.in",
+    "role": "STUDENT",
+    "full_name": "akash itagi",
+    "college_id": "1BM23001",
+    "is_active": true,
+    "created_at": "2026-12-06T02:41:23.958Z"
+  }
+]

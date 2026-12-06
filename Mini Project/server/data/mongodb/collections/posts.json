@@ -1,0 +1,3403 @@
+[
+  {
+    "authorId": "U031",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C016",
+    "roleId": "JR13",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-08T09:00:00Z"
+    },
+    "_id": "P001",
+    "comments": [
+      {
+        "_id": "CM008",
+        "authorId": "U012",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-31T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM023",
+        "authorId": "U058",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-11T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U038"
+    ],
+    "savedByUserIds": [
+      "U015"
+    ]
+  },
+  {
+    "authorId": "U045",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C031",
+    "roleId": "JR13",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-09T09:00:00Z"
+    },
+    "_id": "P002",
+    "comments": [],
+    "likedByUserIds": [
+      "U029",
+      "U038"
+    ],
+    "savedByUserIds": [
+      "U060"
+    ]
+  },
+  {
+    "authorId": "U046",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-10T09:00:00Z"
+    },
+    "_id": "P003",
+    "comments": [
+      {
+        "_id": "CM004",
+        "authorId": "U032",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-22T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U024",
+      "U041",
+      "U062"
+    ],
+    "savedByUserIds": [
+      "U060"
+    ]
+  },
+  {
+    "authorId": "U008",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "_id": "P004",
+    "comments": [
+      {
+        "_id": "CM032",
+        "authorId": "U051",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-05T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM085",
+        "authorId": "U047",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-30T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U031",
+      "U043",
+      "U057"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U061",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-12T09:00:00Z"
+    },
+    "_id": "P005",
+    "comments": [
+      {
+        "_id": "CM075",
+        "authorId": "U062",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-30T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U021",
+      "U023",
+      "U030",
+      "U038",
+      "U059"
+    ],
+    "savedByUserIds": [
+      "U020"
+    ]
+  },
+  {
+    "authorId": "U038",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-13T09:00:00Z"
+    },
+    "_id": "P006",
+    "comments": [
+      {
+        "_id": "CM059",
+        "authorId": "U059",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-28T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U010",
+      "U015",
+      "U044"
+    ],
+    "savedByUserIds": [
+      "U014"
+    ]
+  },
+  {
+    "authorId": "U024",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-14T09:00:00Z"
+    },
+    "_id": "P007",
+    "comments": [
+      {
+        "_id": "CM047",
+        "authorId": "U046",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-17T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U043",
+      "U050",
+      "U059"
+    ],
+    "savedByUserIds": [
+      "U028"
+    ]
+  },
+  {
+    "authorId": "U043",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "_id": "P008",
+    "comments": [
+      {
+        "_id": "CM054",
+        "authorId": "U010",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM090",
+        "authorId": "U042",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-15T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM091",
+        "authorId": "U018",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-22T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U009",
+      "U011",
+      "U016",
+      "U037"
+    ],
+    "savedByUserIds": [
+      "U026"
+    ]
+  },
+  {
+    "authorId": "U053",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C015",
+    "roleId": "JR01",
+    "recruitmentYear": 2025,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-16T09:00:00Z"
+    },
+    "_id": "P009",
+    "comments": [
+      {
+        "_id": "CM014",
+        "authorId": "U032",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM042",
+        "authorId": "U027",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-05T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM093",
+        "authorId": "U060",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-06T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U010",
+      "U019",
+      "U025"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U038",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C035",
+    "roleId": "JR05",
+    "recruitmentYear": 2025,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-17T09:00:00Z"
+    },
+    "_id": "P010",
+    "comments": [],
+    "likedByUserIds": [
+      "U023",
+      "U045",
+      "U049"
+    ],
+    "savedByUserIds": [
+      "U018",
+      "U045",
+      "U049"
+    ]
+  },
+  {
+    "authorId": "U048",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T09:00:00Z"
+    },
+    "_id": "P011",
+    "comments": [
+      {
+        "_id": "CM082",
+        "authorId": "U040",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-18T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U010",
+      "U014",
+      "U028",
+      "U034"
+    ],
+    "savedByUserIds": [
+      "U040"
+    ]
+  },
+  {
+    "authorId": "U017",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "_id": "P012",
+    "comments": [
+      {
+        "_id": "CM045",
+        "authorId": "U051",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-10T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM057",
+        "authorId": "U025",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-16T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U010",
+      "U049",
+      "U060"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U022",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "_id": "P013",
+    "comments": [
+      {
+        "_id": "CM010",
+        "authorId": "U034",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-19T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM055",
+        "authorId": "U028",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-16T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM067",
+        "authorId": "U008",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-07T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U019"
+    ],
+    "savedByUserIds": [
+      "U024"
+    ]
+  },
+  {
+    "authorId": "U048",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "_id": "P014",
+    "comments": [
+      {
+        "_id": "CM052",
+        "authorId": "U044",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-09T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [],
+    "savedByUserIds": [
+      "U022",
+      "U023"
+    ]
+  },
+  {
+    "authorId": "U017",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "_id": "P015",
+    "comments": [
+      {
+        "_id": "CM043",
+        "authorId": "U049",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-16T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM049",
+        "authorId": "U036",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-16T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM070",
+        "authorId": "U010",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-20T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [],
+    "savedByUserIds": [
+      "U026",
+      "U036",
+      "U060"
+    ]
+  },
+  {
+    "authorId": "U041",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "_id": "P016",
+    "comments": [
+      {
+        "_id": "CM007",
+        "authorId": "U010",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-18T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM077",
+        "authorId": "U010",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM083",
+        "authorId": "U050",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-05T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U020",
+      "U021",
+      "U028",
+      "U034",
+      "U037"
+    ],
+    "savedByUserIds": [
+      "U046"
+    ]
+  },
+  {
+    "authorId": "U050",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C025",
+    "roleId": "JR17",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-24T09:00:00Z"
+    },
+    "_id": "P017",
+    "comments": [],
+    "likedByUserIds": [
+      "U020",
+      "U031"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U027",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C011",
+    "roleId": "JR03",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "_id": "P018",
+    "comments": [
+      {
+        "_id": "CM044",
+        "authorId": "U023",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-17T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM053",
+        "authorId": "U022",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-17T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM097",
+        "authorId": "U047",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-04T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U038"
+    ],
+    "savedByUserIds": [
+      "U060"
+    ]
+  },
+  {
+    "authorId": "U060",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "_id": "P019",
+    "comments": [
+      {
+        "_id": "CM073",
+        "authorId": "U042",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-16T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM076",
+        "authorId": "U015",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-16T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U045",
+      "U050"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U025",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "_id": "P020",
+    "comments": [
+      {
+        "_id": "CM022",
+        "authorId": "U043",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-16T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U009",
+      "U031",
+      "U059"
+    ],
+    "savedByUserIds": [
+      "U015"
+    ]
+  },
+  {
+    "authorId": "U038",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "_id": "P021",
+    "comments": [],
+    "likedByUserIds": [
+      "U019",
+      "U034",
+      "U044"
+    ],
+    "savedByUserIds": [
+      "U058"
+    ]
+  },
+  {
+    "authorId": "U046",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "_id": "P022",
+    "comments": [
+      {
+        "_id": "CM013",
+        "authorId": "U028",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-14T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM048",
+        "authorId": "U051",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-14T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM051",
+        "authorId": "U055",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-26T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM086",
+        "authorId": "U016",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-21T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U035"
+    ],
+    "savedByUserIds": [
+      "U044"
+    ]
+  },
+  {
+    "authorId": "U054",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-09-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-30T09:00:00Z"
+    },
+    "_id": "P023",
+    "comments": [
+      {
+        "_id": "CM060",
+        "authorId": "U045",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-29T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM089",
+        "authorId": "U022",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-25T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U043"
+    ],
+    "savedByUserIds": [
+      "U019",
+      "U033"
+    ]
+  },
+  {
+    "authorId": "U032",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "_id": "P024",
+    "comments": [
+      {
+        "_id": "CM033",
+        "authorId": "U024",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-27T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM036",
+        "authorId": "U019",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-17T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U037",
+      "U043"
+    ],
+    "savedByUserIds": [
+      "U008",
+      "U059"
+    ]
+  },
+  {
+    "authorId": "U033",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C046",
+    "roleId": "JR15",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "_id": "P025",
+    "comments": [
+      {
+        "_id": "CM025",
+        "authorId": "U047",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-30T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U040",
+      "U045",
+      "U048",
+      "U049",
+      "U058"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U016",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C052",
+    "roleId": "JR13",
+    "recruitmentYear": 2025,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-03T09:00:00Z"
+    },
+    "_id": "P026",
+    "comments": [],
+    "likedByUserIds": [
+      "U017"
+    ],
+    "savedByUserIds": [
+      "U058"
+    ]
+  },
+  {
+    "authorId": "U014",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "_id": "P027",
+    "comments": [
+      {
+        "_id": "CM061",
+        "authorId": "U026",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM064",
+        "authorId": "U026",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-11T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U013",
+      "U046",
+      "U052"
+    ],
+    "savedByUserIds": [
+      "U036"
+    ]
+  },
+  {
+    "authorId": "U010",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "_id": "P028",
+    "comments": [
+      {
+        "_id": "CM001",
+        "authorId": "U057",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-11T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM019",
+        "authorId": "U048",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-21T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM021",
+        "authorId": "U024",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM069",
+        "authorId": "U043",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-22T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U013",
+      "U016",
+      "U022"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U016",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "_id": "P029",
+    "comments": [],
+    "likedByUserIds": [],
+    "savedByUserIds": [
+      "U013",
+      "U037",
+      "U057",
+      "U060"
+    ]
+  },
+  {
+    "authorId": "U039",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-07T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-07T09:00:00Z"
+    },
+    "_id": "P030",
+    "comments": [
+      {
+        "_id": "CM015",
+        "authorId": "U041",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM028",
+        "authorId": "U030",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-24T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM034",
+        "authorId": "U027",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-30T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM063",
+        "authorId": "U030",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-27T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM071",
+        "authorId": "U061",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-19T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U009",
+      "U022",
+      "U045"
+    ],
+    "savedByUserIds": [
+      "U013",
+      "U019",
+      "U033"
+    ]
+  },
+  {
+    "authorId": "U021",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "P031",
+    "comments": [
+      {
+        "_id": "CM081",
+        "authorId": "U055",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-30T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM099",
+        "authorId": "U028",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-18T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U052",
+      "U057"
+    ],
+    "savedByUserIds": [
+      "U030"
+    ]
+  },
+  {
+    "authorId": "U024",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "_id": "P032",
+    "comments": [
+      {
+        "_id": "CM031",
+        "authorId": "U009",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-30T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM094",
+        "authorId": "U048",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-01T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U028",
+      "U055"
+    ],
+    "savedByUserIds": [
+      "U010"
+    ]
+  },
+  {
+    "authorId": "U057",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C044",
+    "roleId": "JR13",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "P033",
+    "comments": [
+      {
+        "_id": "CM079",
+        "authorId": "U020",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-10T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U028",
+      "U040",
+      "U041"
+    ],
+    "savedByUserIds": [
+      "U034",
+      "U057"
+    ]
+  },
+  {
+    "authorId": "U034",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C055",
+    "roleId": "JR19",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "P034",
+    "comments": [
+      {
+        "_id": "CM084",
+        "authorId": "U042",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-11T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM098",
+        "authorId": "U035",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-03T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U036"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U061",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "_id": "P035",
+    "comments": [],
+    "likedByUserIds": [
+      "U025",
+      "U057"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U032",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "_id": "P036",
+    "comments": [
+      {
+        "_id": "CM017",
+        "authorId": "U014",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-28T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U008"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U044",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "P037",
+    "comments": [
+      {
+        "_id": "CM041",
+        "authorId": "U051",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-20T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM065",
+        "authorId": "U034",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM080",
+        "authorId": "U011",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-06T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U031",
+      "U042"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U030",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "P038",
+    "comments": [
+      {
+        "_id": "CM005",
+        "authorId": "U029",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-02T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM024",
+        "authorId": "U028",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-05T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U025",
+      "U053",
+      "U054"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U042",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "_id": "P039",
+    "comments": [
+      {
+        "_id": "CM003",
+        "authorId": "U047",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-19T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM009",
+        "authorId": "U042",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM035",
+        "authorId": "U028",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-26T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM038",
+        "authorId": "U024",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-18T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U021",
+      "U033",
+      "U049"
+    ],
+    "savedByUserIds": [
+      "U009",
+      "U050",
+      "U053"
+    ]
+  },
+  {
+    "authorId": "U045",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "_id": "P040",
+    "comments": [
+      {
+        "_id": "CM011",
+        "authorId": "U024",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-28T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U035",
+      "U052",
+      "U053"
+    ],
+    "savedByUserIds": [
+      "U013",
+      "U014"
+    ]
+  },
+  {
+    "authorId": "U029",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C027",
+    "roleId": "JR07",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-18T09:00:00Z"
+    },
+    "_id": "P041",
+    "comments": [
+      {
+        "_id": "CM026",
+        "authorId": "U016",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-03T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM027",
+        "authorId": "U048",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-16T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U039"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U062",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C059",
+    "roleId": "JR10",
+    "recruitmentYear": 2025,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "_id": "P042",
+    "comments": [
+      {
+        "_id": "CM016",
+        "authorId": "U046",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-24T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM046",
+        "authorId": "U052",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-31T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U043",
+      "U053"
+    ],
+    "savedByUserIds": [
+      "U011",
+      "U029",
+      "U039"
+    ]
+  },
+  {
+    "authorId": "U046",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "_id": "P043",
+    "comments": [
+      {
+        "_id": "CM072",
+        "authorId": "U055",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-04T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U014",
+      "U062"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U050",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "_id": "P044",
+    "comments": [],
+    "likedByUserIds": [
+      "U038",
+      "U041",
+      "U062"
+    ],
+    "savedByUserIds": [
+      "U050"
+    ]
+  },
+  {
+    "authorId": "U052",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "P045",
+    "comments": [
+      {
+        "_id": "CM012",
+        "authorId": "U010",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-12T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U015",
+      "U034",
+      "U044",
+      "U045"
+    ],
+    "savedByUserIds": [
+      "U011",
+      "U032"
+    ]
+  },
+  {
+    "authorId": "U018",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "_id": "P046",
+    "comments": [
+      {
+        "_id": "CM020",
+        "authorId": "U023",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-18T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM030",
+        "authorId": "U025",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-20T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U013",
+      "U023",
+      "U054",
+      "U062"
+    ],
+    "savedByUserIds": [
+      "U056"
+    ]
+  },
+  {
+    "authorId": "U052",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "_id": "P047",
+    "comments": [],
+    "likedByUserIds": [
+      "U012",
+      "U028",
+      "U059"
+    ],
+    "savedByUserIds": [
+      "U056"
+    ]
+  },
+  {
+    "authorId": "U028",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "P048",
+    "comments": [],
+    "likedByUserIds": [
+      "U014"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "authorId": "U044",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C035",
+    "roleId": "JR05",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "_id": "P049",
+    "comments": [
+      {
+        "_id": "CM037",
+        "authorId": "U031",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-13T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM096",
+        "authorId": "U025",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-22T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U020",
+      "U033",
+      "U045",
+      "U052"
+    ],
+    "savedByUserIds": [
+      "U050",
+      "U052"
+    ]
+  },
+  {
+    "authorId": "U021",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C046",
+    "roleId": "JR16",
+    "recruitmentYear": 2026,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "_id": "P050",
+    "comments": [
+      {
+        "_id": "CM040",
+        "authorId": "U060",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-05T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U024",
+      "U032",
+      "U044",
+      "U051"
+    ],
+    "savedByUserIds": [
+      "U052"
+    ]
+  },
+  {
+    "authorId": "U061",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "_id": "P051",
+    "comments": [
+      {
+        "_id": "CM039",
+        "authorId": "U032",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-31T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM062",
+        "authorId": "U062",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-20T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM092",
+        "authorId": "U025",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-16T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U024",
+      "U032",
+      "U042",
+      "U054"
+    ],
+    "savedByUserIds": [
+      "U020"
+    ]
+  },
+  {
+    "authorId": "U044",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "_id": "P052",
+    "comments": [
+      {
+        "_id": "CM018",
+        "authorId": "U040",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-20T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM058",
+        "authorId": "U060",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-26T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM088",
+        "authorId": "U058",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-03T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U010",
+      "U032"
+    ],
+    "savedByUserIds": [
+      "U015"
+    ]
+  },
+  {
+    "authorId": "U025",
+    "postType": "CODING_MILESTONE",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "_id": "P053",
+    "comments": [
+      {
+        "_id": "CM100",
+        "authorId": "U008",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-13T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U054"
+    ],
+    "savedByUserIds": [
+      "U049"
+    ]
+  },
+  {
+    "authorId": "U026",
+    "postType": "LEARNING_RESOURCE",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "_id": "P054",
+    "comments": [
+      {
+        "_id": "CM056",
+        "authorId": "U061",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-01T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM068",
+        "authorId": "U047",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-05T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U052",
+      "U055",
+      "U060",
+      "U062"
+    ],
+    "savedByUserIds": [
+      "U046",
+      "U051",
+      "U059"
+    ]
+  },
+  {
+    "authorId": "U015",
+    "postType": "ACADEMIC_NOTES",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "_id": "P055",
+    "comments": [
+      {
+        "_id": "CM050",
+        "authorId": "U018",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-01T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U015",
+      "U019",
+      "U024",
+      "U033",
+      "U045",
+      "U052"
+    ],
+    "savedByUserIds": [
+      "U014",
+      "U043"
+    ]
+  },
+  {
+    "authorId": "U012",
+    "postType": "CAREER_ADVICE",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "_id": "P056",
+    "comments": [
+      {
+        "_id": "CM002",
+        "authorId": "U015",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-04T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM087",
+        "authorId": "U042",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-07T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM095",
+        "authorId": "U033",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-11-03T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U017"
+    ],
+    "savedByUserIds": [
+      "U011",
+      "U052"
+    ]
+  },
+  {
+    "authorId": "U038",
+    "postType": "PLACEMENT_EXPERIENCE",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C031",
+    "roleId": "JR13",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "_id": "P057",
+    "comments": [
+      {
+        "_id": "CM006",
+        "authorId": "U025",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-05T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM074",
+        "authorId": "U022",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-12T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U009",
+      "U010",
+      "U021",
+      "U032",
+      "U041"
+    ],
+    "savedByUserIds": [
+      "U042",
+      "U047"
+    ]
+  },
+  {
+    "authorId": "U034",
+    "postType": "INTERNSHIP_EXPERIENCE",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": "C023",
+    "roleId": "JR15",
+    "recruitmentYear": 2024,
+    "verificationLabel": "UNVERIFIED_USER_SUBMITTED",
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "_id": "P058",
+    "comments": [
+      {
+        "_id": "CM078",
+        "authorId": "U059",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-23T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [
+      "U023"
+    ],
+    "savedByUserIds": [
+      "U054"
+    ]
+  },
+  {
+    "authorId": "U009",
+    "postType": "PROJECT",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "_id": "P059",
+    "comments": [
+      {
+        "_id": "CM029",
+        "authorId": "U030",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-09-29T09:00:00Z"
+        }
+      },
+      {
+        "_id": "CM066",
+        "authorId": "U034",
+        "content": "[DEMO COMMENT] Sample comment text.",
+        "createdAt": {
+          "$date": "2026-10-28T09:00:00Z"
+        }
+      }
+    ],
+    "likedByUserIds": [],
+    "savedByUserIds": [
+      "U014",
+      "U046"
+    ]
+  },
+  {
+    "authorId": "U026",
+    "postType": "ACHIEVEMENT",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "imageUrl": null,
+    "companyId": null,
+    "roleId": null,
+    "recruitmentYear": null,
+    "verificationLabel": null,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "P060",
+    "comments": [],
+    "likedByUserIds": [
+      "U022",
+      "U028",
+      "U043"
+    ],
+    "savedByUserIds": []
+  },
+  {
+    "post_id": "564b4e33-5a01-47be-b30d-2f656fcb475f",
+    "author_id": "0523db59-d024-42be-9a39-85f96d9e138a",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-11-06T04:45:50.970Z"
+  },
+  {
+    "post_id": "e8b194c8-3a25-4819-838f-fb1650c1f319",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.635Z"
+  },
+  {
+    "post_id": "8e145c2e-f70e-41bf-aa72-8f99022d1b51",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.653Z"
+  },
+  {
+    "post_id": "001fcf5f-00eb-4f43-97ec-74792abb9a39",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.669Z"
+  },
+  {
+    "post_id": "ffe0696e-c455-45a3-92fb-64875269a24b",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.686Z"
+  },
+  {
+    "post_id": "147aeeec-0add-4ac9-9d11-a1804f07e864",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.699Z"
+  },
+  {
+    "post_id": "7b1f2a3e-361a-4c97-ab1b-62438a95f544",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.712Z"
+  },
+  {
+    "post_id": "2566f098-1513-42ab-b64d-9ced0ecf5dc8",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.725Z"
+  },
+  {
+    "post_id": "c5d95801-364e-4919-bd0a-53f00cf80e2c",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.738Z"
+  },
+  {
+    "post_id": "02021250-7a8a-4555-a8c8-b45b3a7d668c",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.753Z"
+  },
+  {
+    "post_id": "53c2679a-d86a-4cb7-a6a4-f205812723b2",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.769Z"
+  },
+  {
+    "post_id": "0258f200-f311-4ad9-bad2-90244d1fc0d8",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.788Z"
+  },
+  {
+    "post_id": "d2e46439-345d-4477-9589-eb7c9d004414",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.806Z"
+  },
+  {
+    "post_id": "406a5da1-231b-44eb-abde-3fe7c9dcd6ea",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.826Z"
+  },
+  {
+    "post_id": "ccdecd2d-65ab-46d0-8a61-8bf35ccbd529",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.842Z"
+  },
+  {
+    "post_id": "c126ea27-db2c-4f08-a502-aeea51938876",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.857Z"
+  },
+  {
+    "post_id": "ff819a32-96ca-4bab-a258-99d137fe9b22",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.871Z"
+  },
+  {
+    "post_id": "4d1abe1e-550a-4c23-990f-04ef4ca65ab8",
+    "author_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "Interview Experience at Acme Tech",
+    "content": "Detailed 3-round interview experience with coding questions.",
+    "company_name": "Acme Tech",
+    "job_role": "Frontend Developer",
+    "recruitment_year": 2025,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.888Z"
+  },
+  {
+    "post_id": "9ee19d18-6945-433a-9577-38892ca78b1d",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.902Z"
+  },
+  {
+    "post_id": "a2f9f2ef-1755-4712-bf92-66ce06c28b72",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.915Z"
+  },
+  {
+    "post_id": "P001",
+    "author_id": "U031",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "VertexAI Works",
+    "job_role": "Data Scientist",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.471Z"
+  },
+  {
+    "post_id": "P002",
+    "author_id": "U045",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Mirabyte Insights",
+    "job_role": "Data Scientist",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.499Z"
+  },
+  {
+    "post_id": "P003",
+    "author_id": "U046",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.514Z"
+  },
+  {
+    "post_id": "P004",
+    "author_id": "U008",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.536Z"
+  },
+  {
+    "post_id": "P005",
+    "author_id": "U061",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.553Z"
+  },
+  {
+    "post_id": "P006",
+    "author_id": "U038",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.571Z"
+  },
+  {
+    "post_id": "P007",
+    "author_id": "U024",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.588Z"
+  },
+  {
+    "post_id": "P008",
+    "author_id": "U043",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.601Z"
+  },
+  {
+    "post_id": "P009",
+    "author_id": "U053",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "RapidPulse Payments",
+    "job_role": "Software Development Engineer (SDE)",
+    "recruitment_year": 2025,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.618Z"
+  },
+  {
+    "post_id": "P010",
+    "author_id": "U038",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Galvane Labs",
+    "job_role": "Full-Stack Developer",
+    "recruitment_year": 2025,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.635Z"
+  },
+  {
+    "post_id": "P011",
+    "author_id": "U048",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.652Z"
+  },
+  {
+    "post_id": "P012",
+    "author_id": "U017",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.667Z"
+  },
+  {
+    "post_id": "P013",
+    "author_id": "U022",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.691Z"
+  },
+  {
+    "post_id": "P014",
+    "author_id": "U048",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.716Z"
+  },
+  {
+    "post_id": "P015",
+    "author_id": "U017",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.743Z"
+  },
+  {
+    "post_id": "P016",
+    "author_id": "U041",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.762Z"
+  },
+  {
+    "post_id": "P017",
+    "author_id": "U050",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Lumen Harbor Tech",
+    "job_role": "Cybersecurity Analyst",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.783Z"
+  },
+  {
+    "post_id": "P018",
+    "author_id": "U027",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "OakTree Digital",
+    "job_role": "Backend Developer",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.800Z"
+  },
+  {
+    "post_id": "P019",
+    "author_id": "U060",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.814Z"
+  },
+  {
+    "post_id": "P020",
+    "author_id": "U025",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.829Z"
+  },
+  {
+    "post_id": "P021",
+    "author_id": "U038",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.842Z"
+  },
+  {
+    "post_id": "P022",
+    "author_id": "U046",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.857Z"
+  },
+  {
+    "post_id": "P023",
+    "author_id": "U054",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.875Z"
+  },
+  {
+    "post_id": "P024",
+    "author_id": "U032",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.889Z"
+  },
+  {
+    "post_id": "P025",
+    "author_id": "U033",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Rivora Infra",
+    "job_role": "DevOps Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.903Z"
+  },
+  {
+    "post_id": "P026",
+    "author_id": "U016",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Xenora Insights",
+    "job_role": "Data Scientist",
+    "recruitment_year": 2025,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.919Z"
+  },
+  {
+    "post_id": "P027",
+    "author_id": "U014",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.936Z"
+  },
+  {
+    "post_id": "P028",
+    "author_id": "U010",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.952Z"
+  },
+  {
+    "post_id": "P029",
+    "author_id": "U016",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.967Z"
+  },
+  {
+    "post_id": "P030",
+    "author_id": "U039",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:25.985Z"
+  },
+  {
+    "post_id": "P031",
+    "author_id": "U021",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.003Z"
+  },
+  {
+    "post_id": "P032",
+    "author_id": "U024",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.025Z"
+  },
+  {
+    "post_id": "P033",
+    "author_id": "U057",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Pelora AI",
+    "job_role": "Data Scientist",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.056Z"
+  },
+  {
+    "post_id": "P034",
+    "author_id": "U034",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Bexora Infotech",
+    "job_role": "Associate Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.082Z"
+  },
+  {
+    "post_id": "P035",
+    "author_id": "U061",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.106Z"
+  },
+  {
+    "post_id": "P036",
+    "author_id": "U032",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.127Z"
+  },
+  {
+    "post_id": "P037",
+    "author_id": "U044",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.146Z"
+  },
+  {
+    "post_id": "P038",
+    "author_id": "U030",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.166Z"
+  },
+  {
+    "post_id": "P039",
+    "author_id": "U042",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.187Z"
+  },
+  {
+    "post_id": "P040",
+    "author_id": "U045",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.202Z"
+  },
+  {
+    "post_id": "P041",
+    "author_id": "U029",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Quillby Infotech",
+    "job_role": "QA Automation Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.226Z"
+  },
+  {
+    "post_id": "P042",
+    "author_id": "U062",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Fyrnet Data",
+    "job_role": "Data Engineer",
+    "recruitment_year": 2025,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.249Z"
+  },
+  {
+    "post_id": "P043",
+    "author_id": "U046",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.271Z"
+  },
+  {
+    "post_id": "P044",
+    "author_id": "U050",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.297Z"
+  },
+  {
+    "post_id": "P045",
+    "author_id": "U052",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.321Z"
+  },
+  {
+    "post_id": "P046",
+    "author_id": "U018",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.350Z"
+  },
+  {
+    "post_id": "P047",
+    "author_id": "U052",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.371Z"
+  },
+  {
+    "post_id": "P048",
+    "author_id": "U028",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.394Z"
+  },
+  {
+    "post_id": "P049",
+    "author_id": "U044",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Galvane Labs",
+    "job_role": "Full-Stack Developer",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.413Z"
+  },
+  {
+    "post_id": "P050",
+    "author_id": "U021",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "Rivora Infra",
+    "job_role": "Site Reliability Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.440Z"
+  },
+  {
+    "post_id": "P051",
+    "author_id": "U061",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.464Z"
+  },
+  {
+    "post_id": "P052",
+    "author_id": "U044",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.484Z"
+  },
+  {
+    "post_id": "P053",
+    "author_id": "U025",
+    "post_type": "CODING_MILESTONE",
+    "title": "[DEMO POST] Sample coding milestone text...",
+    "content": "[DEMO POST] Sample coding milestone text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.498Z"
+  },
+  {
+    "post_id": "P054",
+    "author_id": "U026",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample learning resource tex...",
+    "content": "[DEMO POST] Sample learning resource text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.518Z"
+  },
+  {
+    "post_id": "P055",
+    "author_id": "U015",
+    "post_type": "ACADEMIC_NOTES",
+    "title": "[DEMO POST] Sample academic notes text f...",
+    "content": "[DEMO POST] Sample academic notes text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.538Z"
+  },
+  {
+    "post_id": "P056",
+    "author_id": "U012",
+    "post_type": "CAREER_ADVICE",
+    "title": "[DEMO POST] Sample career advice text fo...",
+    "content": "[DEMO POST] Sample career advice text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.557Z"
+  },
+  {
+    "post_id": "P057",
+    "author_id": "U038",
+    "post_type": "PLACEMENT_EXPERIENCE",
+    "title": "[DEMO POST] Sample placement experience ...",
+    "content": "[DEMO POST] Sample placement experience text for UI testing. Not a real student's account.",
+    "company_name": "Mirabyte Insights",
+    "job_role": "Data Scientist",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.572Z"
+  },
+  {
+    "post_id": "P058",
+    "author_id": "U034",
+    "post_type": "INTERNSHIP_EXPERIENCE",
+    "title": "[DEMO POST] Sample internship experience...",
+    "content": "[DEMO POST] Sample internship experience text for UI testing. Not a real student's account.",
+    "company_name": "SkyAnvil Cloud",
+    "job_role": "DevOps Engineer",
+    "recruitment_year": 2024,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.585Z"
+  },
+  {
+    "post_id": "P059",
+    "author_id": "U009",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample project text for UI t...",
+    "content": "[DEMO POST] Sample project text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.598Z"
+  },
+  {
+    "post_id": "P060",
+    "author_id": "U026",
+    "post_type": "GENERAL",
+    "title": "[DEMO POST] Sample achievement text for ...",
+    "content": "[DEMO POST] Sample achievement text for UI testing. Not a real student's account.",
+    "company_name": null,
+    "job_role": null,
+    "recruitment_year": null,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.613Z"
+  },
+  {
+    "post_id": "e9faf43d-3dd8-45b0-93d4-312a578c37b7",
+    "author_id": "ede54f94-59e4-416e-8248-e6e2d543229f",
+    "post_type": "CAMPUS_ANNOUNCEMENT",
+    "title": "Official Placement Drive: Acme Tech Campus Drive",
+    "content": "Registration is now open for eligible 6th & 8th semester students.",
+    "company_name": "Acme Tech",
+    "job_role": "Software Engineer",
+    "recruitment_year": 2026,
+    "is_demo": false,
+    "created_at": "2026-12-06T02:41:26.931Z"
+  }
+]

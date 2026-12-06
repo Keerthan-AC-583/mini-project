@@ -1,0 +1,51 @@
+﻿role_id,role_code,role_name,role_group,experience_level,typical_skills,is_default
+JR01,SDE,Software Development Engineer (SDE),Software Engineering,Entry Level,Java|Data Structures and Algorithms|SQL|Problem Solving|System Design Basics,True
+JR02,SWE,Software Engineer,Software Engineering,Entry Level,Java|Python|Data Structures and Algorithms|SQL|Object-Oriented Programming,True
+JR03,BE,Backend Developer,Software Engineering,Entry Level,Node.js|Java|SQL|REST APIs|Databases,True
+JR04,FE,Frontend Developer,Software Engineering,Entry Level,JavaScript|React|HTML|CSS|TypeScript,True
+JR05,FS,Full-Stack Developer,Software Engineering,Entry Level,React|Node.js|SQL|REST APIs|Git,True
+JR06,MOB,Mobile Application Developer,Software Engineering,Entry Level,Kotlin|Flutter|Mobile UI Design|REST APIs|Git,True
+JR07,QA,QA Automation Engineer,Software Engineering,Entry Level,Selenium|Java|Test Automation|SQL|CI/CD Basics,True
+JR08,DA,Data Analyst,Data and AI,Entry Level,SQL|Excel|Python|Power BI|Statistics,True
+JR09,BI,Business Intelligence Analyst,Data and AI,Entry Level,SQL|Power BI|Tableau|Data Modeling|Excel,True
+JR10,DE,Data Engineer,Data and AI,Entry Level,Python|SQL|ETL|Apache Spark|Cloud Basics,True
+JR11,ML,Machine Learning Engineer,Data and AI,Entry Level,Python|Machine Learning|scikit-learn|Statistics|PyTorch,True
+JR12,AI,AI Engineer,Data and AI,Entry Level,Python|Deep Learning|LLM APIs|PyTorch|Prompt Engineering,True
+JR13,DS,Data Scientist,Data and AI,Entry Level,Python|Statistics|Machine Learning|SQL|Data Visualization,True
+JR14,CLD,Cloud Engineer,Infrastructure and Security,Entry Level,AWS|Linux|Networking|Terraform|Python,True
+JR15,DOP,DevOps Engineer,Infrastructure and Security,Entry Level,Docker|Kubernetes|CI/CD|Linux|Git,True
+JR16,SRE,Site Reliability Engineer,Infrastructure and Security,Entry Level,Linux|Monitoring|Python|Incident Response|Networking,True
+JR17,SEC,Cybersecurity Analyst,Infrastructure and Security,Entry Level,Networking|Linux|Security Fundamentals|SIEM Basics|Python,True
+JR18,TSE,Technical Support Engineer,Other,Entry Level,Linux|Networking|SQL|Troubleshooting|Communication,True
+JR19,ASE,Associate Software Engineer,Other,Entry Level,Java|SQL|Object-Oriented Programming|Data Structures Basics|Communication,True
+JR20,GET,Graduate Engineer Trainee,Other,Entry Level,Programming Fundamentals|Aptitude|Communication|SQL|Object-Oriented Programming,True
+JR21,EMB,Embedded Software Engineer,Embedded and Hardware,Entry Level,C|RTOS|Microcontrollers|Debugging|Linux,False
+JR22,FWE,Firmware Engineer,Embedded and Hardware,Entry Level,C|C++|Microcontrollers|Hardware Debugging|Communication Protocols,False
+JR23,VLSI,VLSI Design Engineer,Embedded and Hardware,Entry Level,Verilog|Digital Design|CMOS Basics|Scripting|EDA Tools,False
+JR24,VER,Design Verification Engineer,Embedded and Hardware,Entry Level,SystemVerilog|UVM|Digital Design|Python|Debugging,False
+JR25,IOT,IoT Engineer,Embedded and Hardware,Entry Level,Embedded C|MQTT|Sensors|Cloud Basics|Python,False
+JR26,ROB,Robotics Software Engineer,Embedded and Hardware,Entry Level,C++|ROS|Python|Linear Algebra|Control Systems,False
+JR27,SDET,Software Development Engineer in Test (SDET),Software Engineering,Entry Level,Java|Selenium|API Testing|CI/CD Basics|SQL,False
+JR28,APP,Application Developer,Software Engineering,Entry Level,Java|Spring Boot|SQL|REST APIs|Git,False
+JR29,GAME,Game Developer,Software Engineering,Entry Level,C++|Unity|Game Physics|Linear Algebra|Debugging,False
+JR30,ARVR,AR/VR Developer,Software Engineering,Entry Level,Unity|C#|3D Math|Spatial UI|Debugging,False
+JR31,BLK,Blockchain Developer,Software Engineering,Entry Level,Solidity|Cryptography Basics|JavaScript|Smart Contracts|Git,False
+JR32,SFD,Salesforce Developer,Software Engineering,Entry Level,Apex|SQL|JavaScript|CRM Concepts|Integration,False
+JR33,PLT,Platform Engineer,Infrastructure and Security,Entry Level,Kubernetes|Linux|Terraform|Go|CI/CD,False
+JR34,NET,Network Engineer,Infrastructure and Security,Entry Level,Networking|Routing and Switching|Linux|Security Fundamentals|Troubleshooting,False
+JR35,DBA,Database Administrator,Infrastructure and Security,Entry Level,SQL|PostgreSQL|Backup and Recovery|Performance Tuning|Linux,False
+JR36,SYS,Systems Engineer,Infrastructure and Security,Entry Level,Linux|Scripting|Networking|Troubleshooting|Monitoring,False
+JR37,SECE,Security Engineer,Infrastructure and Security,Entry Level,Application Security|Networking|Python|Threat Modeling|Linux,False
+JR38,RLS,Release Engineer,Infrastructure and Security,Entry Level,Git|CI/CD|Scripting|Build Tools|Linux,False
+JR39,MLO,MLOps Engineer,Data and AI,Entry Level,Python|Docker|ML Pipelines|CI/CD|Cloud Basics,False
+JR40,NLP,NLP Engineer,Data and AI,Entry Level,Python|NLP|Transformers|PyTorch|Statistics,False
+JR41,CVE,Computer Vision Engineer,Data and AI,Entry Level,Python|OpenCV|Deep Learning|PyTorch|Linear Algebra,False
+JR42,DARC,Data Architect,Data and AI,Entry Level,Data Modeling|SQL|Cloud Data Platforms|ETL|Data Governance,False
+JR43,ETL,ETL Developer,Data and AI,Entry Level,SQL|ETL|Python|Data Warehousing|Scheduling,False
+JR44,PAN,Product Analyst,Data and AI,Entry Level,SQL|Experimentation|Python|Dashboards|Communication,False
+JR45,BA,Business Analyst,Other,Entry Level,Requirements Gathering|SQL|Excel|Communication|Documentation,False
+JR46,PMT,Associate Product Manager (Trainee),Other,Entry Level,Product Thinking|Communication|Analytics|Roadmapping|Stakeholder Management,False
+JR47,UX,UI/UX Designer,Other,Entry Level,Figma|User Research|Prototyping|Design Systems|Accessibility,False
+JR48,TW,Technical Writer,Other,Entry Level,Technical Writing|Documentation|APIs|Markdown|Communication,False
+JR49,SAP,SAP Consultant (Trainee),Other,Entry Level,ERP Concepts|SQL|ABAP Basics|Business Processes|Communication,False
+JR50,SUP,Application Support Analyst,Other,Entry Level,SQL|Troubleshooting|Linux|Communication|Ticketing Systems,False

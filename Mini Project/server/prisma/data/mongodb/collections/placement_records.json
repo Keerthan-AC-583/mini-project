@@ -1,0 +1,3093 @@
+[
+  {
+    "companyId": "C055",
+    "roleId": "JR20",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "CSBS",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC001",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0001",
+    "requiredSkills": [
+      "Aptitude",
+      "Object-Oriented Programming",
+      "SQL",
+      "Programming Fundamentals",
+      "Communication"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C008",
+    "roleId": "JR19",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSBS",
+      "AIML",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC002",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0002",
+    "requiredSkills": [
+      "Java",
+      "Communication",
+      "SQL",
+      "Data Structures Basics",
+      "Object-Oriented Programming"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 525000,
+      "compensationMax": 525000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 450000,
+      "variableCompensation": 75000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C057",
+    "roleId": "JR07",
+    "categoryId": "CC04",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "ISE",
+      "CSE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC003",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0003",
+    "requiredSkills": [
+      "CI/CD Basics",
+      "Selenium",
+      "Java",
+      "SQL",
+      "Test Automation"
+    ],
+    "compensation": {
+      "compensationType": "STIPEND",
+      "compensationMin": 15000,
+      "compensationMax": 15000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "MONTHLY",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic monthly stipend; not a CTC."
+    }
+  },
+  {
+    "companyId": "C058",
+    "roleId": "JR12",
+    "categoryId": "CC05",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC004",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0004",
+    "requiredSkills": [
+      "Python",
+      "LLM APIs",
+      "PyTorch",
+      "Deep Learning"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2975000,
+      "compensationMax": 2975000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C058",
+    "roleId": "JR11",
+    "categoryId": "CC05",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ISE",
+      "DS",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC005",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Maximum compensation missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0005",
+    "requiredSkills": [
+      "PyTorch",
+      "scikit-learn",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1050000,
+      "compensationMax": null,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C059",
+    "roleId": "JR13",
+    "categoryId": "CC06",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ISE",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC006",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0006",
+    "requiredSkills": [
+      "SQL",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1250000,
+      "compensationMax": 1250000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C004",
+    "roleId": "JR03",
+    "categoryId": "CC01",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "DS",
+      "AIML",
+      "CSE",
+      "ECE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC007",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0007",
+    "requiredSkills": [
+      "Node.js",
+      "REST APIs",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C004",
+    "roleId": "JR04",
+    "categoryId": "CC01",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "CSE",
+      "ECE",
+      "ISE",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC008",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Maximum compensation missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0008",
+    "requiredSkills": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 3100000,
+      "compensationMax": null,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C014",
+    "roleId": "JR07",
+    "categoryId": "CC04",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC009",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0009",
+    "requiredSkills": [
+      "CI/CD Basics",
+      "Selenium",
+      "Test Automation",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1700000,
+      "compensationMax": 1950000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1450000,
+      "variableCompensation": 250000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C042",
+    "roleId": "JR01",
+    "categoryId": "CC03",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "AIML",
+      "CSCY",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC010",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0010",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "SQL",
+      "Problem Solving",
+      "System Design Basics"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 775000,
+      "compensationMax": 900000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C011",
+    "roleId": "JR04",
+    "categoryId": "CC03",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "CSCY",
+      "ISE",
+      "CSE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC011",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0011",
+    "requiredSkills": [
+      "TypeScript",
+      "React",
+      "JavaScript"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C027",
+    "roleId": "JR19",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "EIE",
+      "CSBS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC012",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0012",
+    "requiredSkills": [
+      "Data Structures Basics",
+      "Communication",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 525000,
+      "compensationMax": 525000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C027",
+    "roleId": "JR07",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ME",
+      "ISE",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC013",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0013",
+    "requiredSkills": [
+      "CI/CD Basics",
+      "Java",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 425000,
+      "compensationMax": 425000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 350000,
+      "variableCompensation": 75000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C005",
+    "roleId": "JR02",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CV",
+      "CSE",
+      "EEE",
+      "ECE",
+      "AIML",
+      "EIE",
+      "ISE",
+      "ME",
+      "DS",
+      "CSBS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC014",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0014",
+    "requiredSkills": [
+      "Java",
+      "Python",
+      "SQL",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 600000,
+      "compensationMax": 700000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 500000,
+      "variableCompensation": 100000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C005",
+    "roleId": "JR18",
+    "categoryId": "CC02",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "CSBS",
+      "ME",
+      "CV",
+      "ECE",
+      "ISE",
+      "CSE",
+      "AIML",
+      "DS",
+      "EIE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC015",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0015",
+    "requiredSkills": [
+      "Communication",
+      "Troubleshooting",
+      "Networking",
+      "SQL",
+      "Linux"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 675000,
+      "compensationMax": 675000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 575000,
+      "variableCompensation": 100000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C012",
+    "roleId": "JR01",
+    "categoryId": "CC03",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC016",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case); Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0016",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "System Design Basics",
+      "SQL"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C030",
+    "roleId": "JR12",
+    "categoryId": "CC05",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": null,
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC017",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Eligible departments missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0017",
+    "requiredSkills": [
+      "PyTorch",
+      "Prompt Engineering",
+      "Python",
+      "Deep Learning",
+      "LLM APIs"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2875000,
+      "compensationMax": 2875000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C050",
+    "roleId": "JR07",
+    "categoryId": "CC04",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "AIML",
+      "CSBS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC018",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0018",
+    "requiredSkills": [
+      "Test Automation",
+      "Java",
+      "CI/CD Basics"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C050",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "CSBS",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC019",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0019",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "System Design Basics",
+      "SQL",
+      "Java",
+      "Problem Solving"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2400000,
+      "compensationMax": 2400000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C051",
+    "roleId": "JR13",
+    "categoryId": "CC05",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "AIML",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2023
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC020",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0020",
+    "requiredSkills": [
+      "Statistics",
+      "Data Visualization",
+      "SQL",
+      "Python",
+      "Machine Learning"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1550000,
+      "compensationMax": 1550000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C051",
+    "roleId": "JR11",
+    "categoryId": "CC05",
+    "recruitmentYear": 2023,
+    "academicYear": "2022-23",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "ISE",
+      "AIML",
+      "CSE",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC021",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0021",
+    "requiredSkills": [
+      "Machine Learning",
+      "PyTorch",
+      "Statistics",
+      "Python"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C001",
+    "roleId": "JR01",
+    "categoryId": "CC01",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ECE",
+      "AIML",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC022",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0022",
+    "requiredSkills": [
+      "Problem Solving",
+      "System Design Basics",
+      "SQL",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2575000,
+      "compensationMax": 2950000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C008",
+    "roleId": "JR02",
+    "categoryId": "CC02",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "DS",
+      "CSE",
+      "ME",
+      "EEE",
+      "CSBS",
+      "ISE",
+      "EIE",
+      "CV",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC023",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0023",
+    "requiredSkills": [
+      "Object-Oriented Programming",
+      "Python",
+      "Data Structures and Algorithms",
+      "SQL",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 675000,
+      "compensationMax": 775000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 575000,
+      "variableCompensation": 100000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C019",
+    "roleId": "JR09",
+    "categoryId": "CC06",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "ECE",
+      "CSE",
+      "ISE",
+      "DS",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC024",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0024",
+    "requiredSkills": [
+      "Power BI",
+      "Data Modeling",
+      "Tableau",
+      "SQL",
+      "Excel"
+    ],
+    "compensation": {
+      "compensationType": "STIPEND",
+      "compensationMin": 45000,
+      "compensationMax": 45000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "MONTHLY",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic monthly stipend; not a CTC."
+    }
+  },
+  {
+    "companyId": "C004",
+    "roleId": "JR05",
+    "categoryId": "CC01",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "DS",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC025",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0025",
+    "requiredSkills": [
+      "SQL",
+      "Git",
+      "REST APIs",
+      "Node.js"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1525000,
+      "compensationMax": 1750000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C024",
+    "roleId": "JR15",
+    "categoryId": "CC07",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": null,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC026",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0026",
+    "requiredSkills": [
+      "Kubernetes",
+      "Docker",
+      "Linux",
+      "Git"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1650000,
+      "compensationMax": 1650000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C010",
+    "roleId": "JR01",
+    "categoryId": "CC03",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": null,
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC027",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Eligible departments missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0027",
+    "requiredSkills": [
+      "Java",
+      "System Design Basics",
+      "Problem Solving"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1375000,
+      "compensationMax": 1575000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C029",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": null,
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC028",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Eligible departments missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0028",
+    "requiredSkills": [
+      "Problem Solving",
+      "Data Structures and Algorithms",
+      "Java",
+      "SQL"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1925000,
+      "compensationMax": 2225000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C014",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ISE",
+      "AIML",
+      "ECE",
+      "CSBS"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC029",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0029",
+    "requiredSkills": [
+      "SQL",
+      "Problem Solving",
+      "System Design Basics",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2150000,
+      "compensationMax": 2475000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C012",
+    "roleId": "JR01",
+    "categoryId": "CC03",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "ISE",
+      "CSCY",
+      "AIML",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC030",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0030",
+    "requiredSkills": [
+      "Java",
+      "Problem Solving",
+      "SQL",
+      "System Design Basics"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C007",
+    "roleId": "JR02",
+    "categoryId": "CC02",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "EEE",
+      "CV",
+      "CSBS",
+      "ECE",
+      "AIML",
+      "ISE",
+      "DS",
+      "ME"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC031",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0031",
+    "requiredSkills": [
+      "Java",
+      "Python",
+      "SQL",
+      "Object-Oriented Programming",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C016",
+    "roleId": "JR03",
+    "categoryId": "CC05",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "DS",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC032",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0032",
+    "requiredSkills": [
+      "SQL",
+      "Java",
+      "Databases",
+      "REST APIs",
+      "Node.js"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C052",
+    "roleId": "JR08",
+    "categoryId": "CC06",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ECE",
+      "DS",
+      "AIML",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2024
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC033",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0033",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Statistics"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1225000,
+      "compensationMax": 1400000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C053",
+    "roleId": "JR15",
+    "categoryId": "CC07",
+    "recruitmentYear": 2024,
+    "academicYear": "2023-24",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "CSCY",
+      "CSE",
+      "ECE",
+      "ISE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC034",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0034",
+    "requiredSkills": [
+      "CI/CD",
+      "Linux",
+      "Git"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1225000,
+      "compensationMax": 1400000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1050000,
+      "variableCompensation": 175000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C006",
+    "roleId": "JR19",
+    "categoryId": "CC02",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "EIE",
+      "ISE",
+      "ME",
+      "CSBS",
+      "AIML",
+      "CSE",
+      "CV"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC035",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0035",
+    "requiredSkills": [
+      "Communication",
+      "Data Structures Basics",
+      "SQL"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 475000,
+      "compensationMax": 550000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C001",
+    "roleId": "JR01",
+    "categoryId": "CC01",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "DS",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC036",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0036",
+    "requiredSkills": [
+      "SQL",
+      "Java",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2275000,
+      "compensationMax": 2275000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1925000,
+      "variableCompensation": 350000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C028",
+    "roleId": "JR06",
+    "categoryId": "CC03",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "ISE",
+      "CSCY"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC037",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0037",
+    "requiredSkills": [
+      "Mobile UI Design",
+      "Flutter",
+      "Kotlin",
+      "Git"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1125000,
+      "compensationMax": 1300000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown. Internship stipend separate and not included."
+    }
+  },
+  {
+    "companyId": "C032",
+    "roleId": "JR17",
+    "categoryId": "CC07",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "CSE",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC038",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0038",
+    "requiredSkills": [
+      "Linux",
+      "SIEM Basics",
+      "Python",
+      "Networking"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1225000,
+      "compensationMax": 1225000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1050000,
+      "variableCompensation": 175000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C033",
+    "roleId": "JR04",
+    "categoryId": "CC01",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "DS",
+      "CSE",
+      "ECE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC039",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Maximum compensation missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0039",
+    "requiredSkills": [
+      "TypeScript",
+      "CSS",
+      "React",
+      "JavaScript"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2125000,
+      "compensationMax": null,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1800000,
+      "variableCompensation": 325000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C036",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "AIML",
+      "CSBS",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC040",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0040",
+    "requiredSkills": [
+      "Problem Solving",
+      "Java",
+      "System Design Basics"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1850000,
+      "compensationMax": 2125000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C036",
+    "roleId": "JR17",
+    "categoryId": "CC04",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSBS",
+      "CSE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC041",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0041",
+    "requiredSkills": [
+      "SIEM Basics",
+      "Security Fundamentals",
+      "Python"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C020",
+    "roleId": "JR10",
+    "categoryId": "CC06",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "ECE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC042",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0042",
+    "requiredSkills": [
+      "ETL",
+      "Python",
+      "Cloud Basics"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C024",
+    "roleId": "JR14",
+    "categoryId": "CC07",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ECE",
+      "ISE",
+      "CSE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC043",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0043",
+    "requiredSkills": [
+      "Linux",
+      "AWS",
+      "Terraform"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 850000,
+      "compensationMax": 975000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C013",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": null,
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC044",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Eligible departments missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0044",
+    "requiredSkills": [
+      "SQL",
+      "System Design Basics",
+      "Problem Solving"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 800000,
+      "compensationMax": 925000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C015",
+    "roleId": "JR08",
+    "categoryId": "CC04",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "AIML",
+      "ECE",
+      "CSBS",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC045",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0045",
+    "requiredSkills": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Power BI",
+      "Excel"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 2075000,
+      "compensationMax": 2075000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1775000,
+      "variableCompensation": 300000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C023",
+    "roleId": "JR17",
+    "categoryId": "CC07",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ECE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC046",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0046",
+    "requiredSkills": [
+      "Python",
+      "Networking",
+      "Linux"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C049",
+    "roleId": "JR01",
+    "categoryId": "CC03",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSCY",
+      "ISE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC047",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0047",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "System Design Basics",
+      "Problem Solving",
+      "SQL"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1450000,
+      "compensationMax": 1675000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C026",
+    "roleId": "JR01",
+    "categoryId": "CC01",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ECE",
+      "CSE",
+      "AIML",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC048",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0048",
+    "requiredSkills": [
+      "SQL",
+      "Java",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1700000,
+      "compensationMax": 1950000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C053",
+    "roleId": "JR16",
+    "categoryId": "CC07",
+    "recruitmentYear": 2025,
+    "academicYear": "2024-25",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "AIML",
+      "ECE",
+      "ISE",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2025
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC049",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0049",
+    "requiredSkills": [
+      "Linux",
+      "Networking",
+      "Monitoring"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1350000,
+      "compensationMax": 1550000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 1150000,
+      "variableCompensation": 200000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C056",
+    "roleId": "JR03",
+    "categoryId": "CC03",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "AIML",
+      "CSCY",
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2027
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC050",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0050",
+    "requiredSkills": [
+      "REST APIs",
+      "SQL",
+      "Node.js",
+      "Databases",
+      "Java"
+    ],
+    "compensation": {
+      "compensationType": "STIPEND",
+      "compensationMin": 20000,
+      "compensationMax": 30000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "MONTHLY",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic monthly stipend; not a CTC."
+    }
+  },
+  {
+    "companyId": "C020",
+    "roleId": "JR09",
+    "categoryId": "CC06",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ISE",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC001",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0051",
+    "requiredSkills": [
+      "SQL",
+      "Data Modeling",
+      "Excel",
+      "Power BI"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C039",
+    "roleId": "JR15",
+    "categoryId": "CC07",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "ECE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC002",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0052",
+    "requiredSkills": [
+      "CI/CD",
+      "Docker",
+      "Git",
+      "Kubernetes"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1075000,
+      "compensationMax": 1225000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C029",
+    "roleId": "JR07",
+    "categoryId": "CC04",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSBS",
+      "CSE",
+      "ISE",
+      "AIML",
+      "ECE"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC003",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0053",
+    "requiredSkills": [
+      "Java",
+      "Test Automation",
+      "CI/CD Basics",
+      "Selenium",
+      "SQL"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 825000,
+      "compensationMax": 950000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": 700000,
+      "variableCompensation": 125000,
+      "compensationNotes": "Synthetic split of fixed vs variable pay; CTC is not base salary."
+    }
+  },
+  {
+    "companyId": "C043",
+    "roleId": "JR01",
+    "categoryId": "CC04",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "AIML",
+      "ECE",
+      "CSBS",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2027
+    ],
+    "minCgpa": 6.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC004",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0054",
+    "requiredSkills": [
+      "System Design Basics",
+      "SQL",
+      "Data Structures and Algorithms"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C044",
+    "roleId": "JR12",
+    "categoryId": "CC05",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC005",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0055",
+    "requiredSkills": [
+      "Deep Learning",
+      "LLM APIs",
+      "PyTorch",
+      "Python",
+      "Prompt Engineering"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 1375000,
+      "compensationMax": 1575000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  },
+  {
+    "companyId": "C044",
+    "roleId": "JR13",
+    "categoryId": "CC05",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "INTERNSHIP_PLUS_FTE",
+    "eligibleDepartments": [
+      "CSE",
+      "DS"
+    ],
+    "eligibleGraduationYears": [
+      2027
+    ],
+    "minCgpa": 6.5,
+    "selectionProcess": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC006",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0056",
+    "requiredSkills": [
+      "SQL",
+      "Statistics",
+      "Python"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C009",
+    "roleId": "JR05",
+    "categoryId": "CC03",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSCY",
+      "CSE"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": null,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC007",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case); Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0057",
+    "requiredSkills": [
+      "SQL",
+      "Git",
+      "React",
+      "REST APIs"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C026",
+    "roleId": "JR04",
+    "categoryId": "CC01",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": null,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC008",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Compensation intentionally missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0058",
+    "requiredSkills": [
+      "TypeScript",
+      "JavaScript",
+      "React"
+    ],
+    "compensation": {
+      "compensationType": null,
+      "compensationMin": null,
+      "compensationMax": null,
+      "compensationCurrency": null,
+      "compensationPeriod": null,
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": null
+    }
+  },
+  {
+    "companyId": "C016",
+    "roleId": "JR12",
+    "categoryId": "CC05",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "INTERNSHIP",
+    "eligibleDepartments": [
+      "ISE",
+      "AIML"
+    ],
+    "eligibleGraduationYears": [
+      2027
+    ],
+    "minCgpa": 7.5,
+    "selectionProcess": null,
+    "studentsSelected": null,
+    "sourceId": "SRC009",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": "Selection process missing (test case)",
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0059",
+    "requiredSkills": [
+      "LLM APIs",
+      "Python",
+      "Prompt Engineering",
+      "PyTorch",
+      "Deep Learning"
+    ],
+    "compensation": {
+      "compensationType": "STIPEND",
+      "compensationMin": 50000,
+      "compensationMax": 60000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "MONTHLY",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic monthly stipend; not a CTC."
+    }
+  },
+  {
+    "companyId": "C053",
+    "roleId": "JR16",
+    "categoryId": "CC07",
+    "recruitmentYear": 2026,
+    "academicYear": "2025-26",
+    "employmentType": "FULL_TIME",
+    "eligibleDepartments": [
+      "CSE",
+      "ISE"
+    ],
+    "eligibleGraduationYears": [
+      2026
+    ],
+    "minCgpa": 7.0,
+    "selectionProcess": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "studentsSelected": null,
+    "sourceId": "SRC010",
+    "verificationStatus": "DEMO",
+    "dateLastVerified": null,
+    "isDemo": true,
+    "dataQualityNote": null,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "PR0060",
+    "requiredSkills": [
+      "Linux",
+      "Incident Response",
+      "Python",
+      "Networking",
+      "Monitoring"
+    ],
+    "compensation": {
+      "compensationType": "ANNUAL_CTC",
+      "compensationMin": 700000,
+      "compensationMax": 800000,
+      "compensationCurrency": "INR",
+      "compensationPeriod": "ANNUAL",
+      "fixedCompensation": null,
+      "variableCompensation": null,
+      "compensationNotes": "Synthetic CTC; structure unknown."
+    }
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Product-Based Companies",
+    "description": "Companies that build and sell their own software products or platforms.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC01"
+  },
+  {
+    "name": "Service-Based Companies",
+    "description": "IT services and consulting companies delivering projects for clients.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC02"
+  },
+  {
+    "name": "Startups",
+    "description": "Early- and growth-stage companies.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC03"
+  },
+  {
+    "name": "Fintech Companies",
+    "description": "Payments, lending, banking and financial technology.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC04"
+  },
+  {
+    "name": "AI and Machine Learning Companies",
+    "description": "Companies focused on AI/ML products and research.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC05"
+  },
+  {
+    "name": "Data and Analytics Companies",
+    "description": "Analytics, BI and data engineering firms.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC06"
+  },
+  {
+    "name": "Cloud and Infrastructure Companies",
+    "description": "Cloud, DevOps and infrastructure providers.",
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC07"
+  },
+  {
+    "name": "Healthtech",
+    "description": "[DEMO] Administrator-configurable category: Healthtech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC08"
+  },
+  {
+    "name": "EdTech",
+    "description": "[DEMO] Administrator-configurable category: EdTech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC09"
+  },
+  {
+    "name": "E-commerce and Retail Technology",
+    "description": "[DEMO] Administrator-configurable category: E-commerce and Retail Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC10"
+  },
+  {
+    "name": "Gaming and Entertainment",
+    "description": "[DEMO] Administrator-configurable category: Gaming and Entertainment.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC11"
+  },
+  {
+    "name": "Automotive and Mobility Technology",
+    "description": "[DEMO] Administrator-configurable category: Automotive and Mobility Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC12"
+  },
+  {
+    "name": "Telecommunications",
+    "description": "[DEMO] Administrator-configurable category: Telecommunications.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC13"
+  },
+  {
+    "name": "Semiconductor and VLSI",
+    "description": "[DEMO] Administrator-configurable category: Semiconductor and VLSI.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC14"
+  },
+  {
+    "name": "Embedded Systems and IoT",
+    "description": "[DEMO] Administrator-configurable category: Embedded Systems and IoT.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC15"
+  },
+  {
+    "name": "Cybersecurity Companies",
+    "description": "[DEMO] Administrator-configurable category: Cybersecurity Companies.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC16"
+  },
+  {
+    "name": "Robotics and Automation",
+    "description": "[DEMO] Administrator-configurable category: Robotics and Automation.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC17"
+  },
+  {
+    "name": "Aerospace and Defence Technology",
+    "description": "[DEMO] Administrator-configurable category: Aerospace and Defence Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC18"
+  },
+  {
+    "name": "Space Technology",
+    "description": "[DEMO] Administrator-configurable category: Space Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC19"
+  },
+  {
+    "name": "Energy and Cleantech",
+    "description": "[DEMO] Administrator-configurable category: Energy and Cleantech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC20"
+  },
+  {
+    "name": "Logistics and Supply Chain Technology",
+    "description": "[DEMO] Administrator-configurable category: Logistics and Supply Chain Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC21"
+  },
+  {
+    "name": "Travel and Hospitality Technology",
+    "description": "[DEMO] Administrator-configurable category: Travel and Hospitality Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC22"
+  },
+  {
+    "name": "Media and Streaming",
+    "description": "[DEMO] Administrator-configurable category: Media and Streaming.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC23"
+  },
+  {
+    "name": "Social and Consumer Apps",
+    "description": "[DEMO] Administrator-configurable category: Social and Consumer Apps.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC24"
+  },
+  {
+    "name": "Enterprise SaaS",
+    "description": "[DEMO] Administrator-configurable category: Enterprise SaaS.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC25"
+  },
+  {
+    "name": "ERP and Business Applications",
+    "description": "[DEMO] Administrator-configurable category: ERP and Business Applications.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC26"
+  },
+  {
+    "name": "Consulting and Advisory",
+    "description": "[DEMO] Administrator-configurable category: Consulting and Advisory.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC27"
+  },
+  {
+    "name": "Banking and Insurance Technology",
+    "description": "[DEMO] Administrator-configurable category: Banking and Insurance Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC28"
+  },
+  {
+    "name": "Insurtech",
+    "description": "[DEMO] Administrator-configurable category: Insurtech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC29"
+  },
+  {
+    "name": "Govtech and Public Sector Technology",
+    "description": "[DEMO] Administrator-configurable category: Govtech and Public Sector Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC30"
+  },
+  {
+    "name": "Agritech",
+    "description": "[DEMO] Administrator-configurable category: Agritech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC31"
+  },
+  {
+    "name": "Biotech and Life Sciences IT",
+    "description": "[DEMO] Administrator-configurable category: Biotech and Life Sciences IT.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC32"
+  },
+  {
+    "name": "Telemedicine",
+    "description": "[DEMO] Administrator-configurable category: Telemedicine.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC33"
+  },
+  {
+    "name": "HR Tech",
+    "description": "[DEMO] Administrator-configurable category: HR Tech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC34"
+  },
+  {
+    "name": "Real Estate Technology",
+    "description": "[DEMO] Administrator-configurable category: Real Estate Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC35"
+  },
+  {
+    "name": "Adtech and Marketing Technology",
+    "description": "[DEMO] Administrator-configurable category: Adtech and Marketing Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC36"
+  },
+  {
+    "name": "Mobile App Studios",
+    "description": "[DEMO] Administrator-configurable category: Mobile App Studios.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC37"
+  },
+  {
+    "name": "Open Source and Developer Tools",
+    "description": "[DEMO] Administrator-configurable category: Open Source and Developer Tools.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC38"
+  },
+  {
+    "name": "Blockchain and Web3",
+    "description": "[DEMO] Administrator-configurable category: Blockchain and Web3.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC39"
+  },
+  {
+    "name": "AR/VR and Metaverse",
+    "description": "[DEMO] Administrator-configurable category: AR/VR and Metaverse.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC40"
+  },
+  {
+    "name": "Smart Manufacturing (Industry 4.0)",
+    "description": "[DEMO] Administrator-configurable category: Smart Manufacturing (Industry 4.0).",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC41"
+  },
+  {
+    "name": "EV and Battery Technology",
+    "description": "[DEMO] Administrator-configurable category: EV and Battery Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC42"
+  },
+  {
+    "name": "Networking Equipment",
+    "description": "[DEMO] Administrator-configurable category: Networking Equipment.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC43"
+  },
+  {
+    "name": "Data Center and Hosting",
+    "description": "[DEMO] Administrator-configurable category: Data Center and Hosting.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC44"
+  },
+  {
+    "name": "Research Labs and R&D Centres",
+    "description": "[DEMO] Administrator-configurable category: Research Labs and R&D Centres.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC45"
+  },
+  {
+    "name": "Hardware and Electronics Manufacturing",
+    "description": "[DEMO] Administrator-configurable category: Hardware and Electronics Manufacturing.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC46"
+  },
+  {
+    "name": "Product Design and Engineering Services",
+    "description": "[DEMO] Administrator-configurable category: Product Design and Engineering Services.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC47"
+  },
+  {
+    "name": "Legal Tech",
+    "description": "[DEMO] Administrator-configurable category: Legal Tech.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC48"
+  },
+  {
+    "name": "Sports Technology",
+    "description": "[DEMO] Administrator-configurable category: Sports Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC49"
+  },
+  {
+    "name": "Climate and Sustainability Technology",
+    "description": "[DEMO] Administrator-configurable category: Climate and Sustainability Technology.",
+    "isDefault": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "CC50"
+  }
+]

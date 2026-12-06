@@ -1,0 +1,112 @@
+[
+  {
+    "application_id": "bbde28a4-6011-4c98-987e-4e92a6b3bc49",
+    "job_id": "961b340f-a1e9-43a3-b9d7-615d77a137ce",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.247Z"
+  },
+  {
+    "application_id": "c096f2e7-b098-4c8a-bc22-549e53695d9d",
+    "job_id": "b91aec4b-646b-4d25-abbc-5f0af2dddd83",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.258Z"
+  },
+  {
+    "application_id": "88a4602d-1509-4ab1-bd81-db32764003ed",
+    "job_id": "e04e26b7-18df-41a7-864b-9a8f5b8f4cdb",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.269Z"
+  },
+  {
+    "application_id": "287bb6fd-14b1-4f9c-8f71-9ca758de0bc7",
+    "job_id": "9635fd77-59f1-4fe0-9789-8bf591dbf473",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.280Z"
+  },
+  {
+    "application_id": "3786eb6a-99f4-4df8-88eb-e86b72671aba",
+    "job_id": "7a090a83-21cd-41c3-b786-beabbedfa0bd",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.288Z"
+  },
+  {
+    "application_id": "9a730e15-cfc7-4147-9fe8-f7e2330f26e9",
+    "job_id": "ef0fe92f-b407-4f7b-ae55-36ace22e5e86",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.296Z"
+  },
+  {
+    "application_id": "ef94cafb-4d6a-43a7-b895-3f2097532f03",
+    "job_id": "8feec07f-410d-480c-9706-70560fd2f55e",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.303Z"
+  },
+  {
+    "application_id": "1b236b90-35c3-4dff-9300-794079a86d90",
+    "job_id": "80affddd-eb28-4ee5-8c61-a75ee258bea1",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.312Z"
+  },
+  {
+    "application_id": "a4f30338-49ba-47b7-9f20-755cd786771e",
+    "job_id": "7307ce7d-245a-4383-a4ca-a5402e8513bd",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.321Z"
+  },
+  {
+    "application_id": "dbe1de29-fea9-4c05-b5ed-12c2c2117b3e",
+    "job_id": "2bf0b9d0-8db6-49fe-9dc1-5e35e4a784bb",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.225Z"
+  },
+  {
+    "application_id": "4e70decd-2562-4570-95ae-0031402e02f9",
+    "job_id": "1a15f402-fd44-4061-a038-87471bd67adb",
+    "applicant_id": "76a7fbbb-244a-4209-93d5-b4e2fea9d2fb",
+    "resume_url": "https://example.com/priya-patel-resume.pdf",
+    "referral_note": "Hi Rahul, I have 8.8 CGPA and extensive Docker & Python project work.",
+    "cgpa": 8.8,
+    "status": "PENDING",
+    "created_at": "2026-12-06T02:41:45.330Z"
+  }
+]

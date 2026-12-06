@@ -1,0 +1,51 @@
+﻿department_id,code,name,level,is_demo
+D01,CSE,Computer Science and Engineering,UG,True
+D02,ISE,Information Science and Engineering,UG,True
+D03,AIML,Artificial Intelligence and Machine Learning,UG,True
+D04,CSCY,Computer Science and Engineering (Cyber Security),UG,True
+D05,CSBS,Computer Science and Business Systems,UG,True
+D06,DS,Data Science,UG,True
+D07,ECE,Electronics and Communication Engineering,UG,True
+D08,EEE,Electrical and Electronics Engineering,UG,True
+D09,ME,Mechanical Engineering,UG,True
+D10,CV,Civil Engineering,UG,True
+D11,EIE,Electronics and Instrumentation Engineering,UG,True
+D12,TCE,Telecommunication Engineering,UG,True
+D13,CHE,Chemical Engineering,UG,True
+D14,BT,Biotechnology,UG,True
+D15,IEM,Industrial Engineering and Management,UG,True
+D16,MDE,Medical Electronics,UG,True
+D17,AS,Aerospace Engineering,UG,True
+D18,ARCH,Architecture,UG,True
+D19,MTCSE,M.Tech Computer Science and Engineering,PG,True
+D20,MTSE,M.Tech Software Engineering,PG,True
+D21,MTAIML,M.Tech Artificial Intelligence and Machine Learning,PG,True
+D22,MTDS,M.Tech Data Science,PG,True
+D23,MTCNE,M.Tech Computer Network Engineering,PG,True
+D24,MTVLSI,M.Tech VLSI Design and Embedded Systems,PG,True
+D25,MTDC,M.Tech Digital Communication,PG,True
+D26,MTPE,M.Tech Power Electronics,PG,True
+D27,MTPS,M.Tech Power Systems,PG,True
+D28,MTSTR,M.Tech Structural Engineering,PG,True
+D29,MTENV,M.Tech Environmental Engineering,PG,True
+D30,MTTHE,M.Tech Thermal Engineering,PG,True
+D31,MTMD,M.Tech Machine Design,PG,True
+D32,MTMFG,M.Tech Manufacturing Science,PG,True
+D33,MTCHE,M.Tech Chemical Engineering,PG,True
+D34,MTBT,M.Tech Biotechnology,PG,True
+D35,MTIE,M.Tech Industrial Electronics,PG,True
+D36,MTBSP,M.Tech Biomedical Signal Processing,PG,True
+D37,MTRS,M.Tech Remote Sensing and GIS,PG,True
+D38,MTAP,M.Tech Aerospace Propulsion,PG,True
+D39,MCA,Master of Computer Applications,PG,True
+D40,MBA,Master of Business Administration,PG,True
+D41,MSR,M.Sc. (Engineering) by Research,RESEARCH,True
+D42,PHDCS,Ph.D. Computer Science and Engineering,RESEARCH,True
+D43,PHDEC,Ph.D. Electronics and Communication,RESEARCH,True
+D44,MATH,Mathematics,SUPPORT,True
+D45,PHY,Physics,SUPPORT,True
+D46,CHEM,Chemistry,SUPPORT,True
+D47,HUM,Humanities and Social Sciences,SUPPORT,True
+D48,COMM,English and Communication Skills,SUPPORT,True
+D49,FYE,First-Year Engineering Division,SUPPORT,True
+D50,OPEN,Interdisciplinary / Open Electives,SUPPORT,True

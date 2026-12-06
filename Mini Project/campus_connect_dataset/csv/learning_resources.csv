@@ -1,0 +1,67 @@
+﻿resource_id,title,resource_type,url,skill_tags,difficulty,is_free,is_demo,created_at
+LR001,Python Official Tutorial,DOCUMENTATION,https://docs.python.org/3/tutorial/,Python,Beginner,True,True,2026-11-06T09:00:00Z
+LR002,Java Tutorials (Oracle),DOCUMENTATION,https://docs.oracle.com/javase/tutorial/,Java|OOP,Beginner,True,True,2026-11-06T09:00:00Z
+LR003,MDN Web Docs,DOCUMENTATION,https://developer.mozilla.org/,HTML|CSS|JavaScript,Beginner,True,True,2026-11-06T09:00:00Z
+LR004,React Documentation,DOCUMENTATION,https://react.dev/,React,Intermediate,True,True,2026-11-06T09:00:00Z
+LR005,TypeScript Handbook,DOCUMENTATION,https://www.typescriptlang.org/docs/,TypeScript,Intermediate,True,True,2026-11-06T09:00:00Z
+LR006,Node.js Documentation,DOCUMENTATION,https://nodejs.org/en/docs,Node.js,Intermediate,True,True,2026-11-06T09:00:00Z
+LR007,Express Guide,DOCUMENTATION,https://expressjs.com/,Node.js|REST APIs,Intermediate,True,True,2026-11-06T09:00:00Z
+LR008,PostgreSQL Documentation,DOCUMENTATION,https://www.postgresql.org/docs/,SQL|Databases,Intermediate,True,True,2026-11-06T09:00:00Z
+LR009,Prisma Documentation,DOCUMENTATION,https://www.prisma.io/docs,Prisma|Databases,Intermediate,True,True,2026-11-06T09:00:00Z
+LR010,W3Schools SQL Tutorial,TUTORIAL,https://www.w3schools.com/sql/,SQL,Beginner,True,True,2026-11-06T09:00:00Z
+LR011,Git Documentation,DOCUMENTATION,https://git-scm.com/doc,Git,Beginner,True,True,2026-11-06T09:00:00Z
+LR012,LeetCode,PRACTICE_PLATFORM,https://leetcode.com/,DSA|Problem Solving,All levels,True,True,2026-11-06T09:00:00Z
+LR013,HackerRank,PRACTICE_PLATFORM,https://www.hackerrank.com/,DSA|SQL|Problem Solving,All levels,True,True,2026-11-06T09:00:00Z
+LR014,GeeksforGeeks,ARTICLES,https://www.geeksforgeeks.org/,DSA|CS Core,All levels,True,True,2026-11-06T09:00:00Z
+LR015,CP-Algorithms,ARTICLES,https://cp-algorithms.com/,Algorithms,Advanced,True,True,2026-11-06T09:00:00Z
+LR016,Kaggle Learn,COURSE,https://www.kaggle.com/learn,Python|Machine Learning|SQL,Beginner,True,True,2026-11-06T09:00:00Z
+LR017,scikit-learn User Guide,DOCUMENTATION,https://scikit-learn.org/stable/,Machine Learning,Intermediate,True,True,2026-11-06T09:00:00Z
+LR018,PyTorch Tutorials,TUTORIAL,https://pytorch.org/tutorials/,Deep Learning|PyTorch,Intermediate,True,True,2026-11-06T09:00:00Z
+LR019,Power BI Documentation,DOCUMENTATION,https://learn.microsoft.com/power-bi/,Power BI|Data Visualization,Beginner,True,True,2026-11-06T09:00:00Z
+LR020,Docker Documentation,DOCUMENTATION,https://docs.docker.com/,Docker,Intermediate,True,True,2026-11-06T09:00:00Z
+LR021,Kubernetes Documentation,DOCUMENTATION,https://kubernetes.io/docs/,Kubernetes,Advanced,True,True,2026-11-06T09:00:00Z
+LR022,Terraform Documentation,DOCUMENTATION,https://developer.hashicorp.com/terraform/docs,Terraform|IaC,Intermediate,True,True,2026-11-06T09:00:00Z
+LR023,AWS Getting Started,COURSE,https://aws.amazon.com/getting-started/,AWS|Cloud,Beginner,True,True,2026-11-06T09:00:00Z
+LR024,freeCodeCamp,COURSE,https://www.freecodecamp.org/,Web Development|JavaScript,Beginner,True,True,2026-11-06T09:00:00Z
+LR025,The Odin Project,COURSE,https://www.theodinproject.com/,Full-Stack|JavaScript,Beginner,True,True,2026-11-06T09:00:00Z
+LR026,CS50 (Harvard),COURSE,https://cs50.harvard.edu/x/,Programming Fundamentals|C|Python,Beginner,True,True,2026-11-06T09:00:00Z
+LR027,NPTEL,COURSE,https://nptel.ac.in/,Academic Subjects|CS Core,All levels,True,True,2026-11-06T09:00:00Z
+LR028,MIT OpenCourseWare,COURSE,https://ocw.mit.edu/,CS Core|Mathematics,All levels,True,True,2026-11-06T09:00:00Z
+LR029,Real Python,TUTORIAL,https://realpython.com/,Python,Intermediate,True,True,2026-11-06T09:00:00Z
+LR030,roadmap.sh,ARTICLES,https://roadmap.sh/,Career Roadmaps,All levels,True,True,2026-11-06T09:00:00Z
+LR031,Khan Academy,COURSE,https://www.khanacademy.org/,Mathematics|Statistics,Beginner,True,True,2026-11-06T09:00:00Z
+LR032,CodeChef,PRACTICE_PLATFORM,https://www.codechef.com/,DSA|Competitive Programming,All levels,True,True,2026-11-06T09:00:00Z
+LR033,Codeforces,PRACTICE_PLATFORM,https://codeforces.com/,Competitive Programming,Advanced,True,True,2026-11-06T09:00:00Z
+LR034,AtCoder,PRACTICE_PLATFORM,https://atcoder.jp/,Competitive Programming,Advanced,True,True,2026-11-06T09:00:00Z
+LR035,HackerEarth,PRACTICE_PLATFORM,https://www.hackerearth.com/,DSA|Hackathons,All levels,True,True,2026-11-06T09:00:00Z
+LR036,InterviewBit,PRACTICE_PLATFORM,https://www.interviewbit.com/,Interview Preparation|DSA,Intermediate,True,True,2026-11-06T09:00:00Z
+LR037,NeetCode,PRACTICE_PLATFORM,https://neetcode.io/,DSA|Interview Preparation,Intermediate,True,True,2026-11-06T09:00:00Z
+LR038,System Design Primer,ARTICLES,https://github.com/donnemartin/system-design-primer,System Design,Advanced,True,True,2026-11-06T09:00:00Z
+LR039,Tailwind CSS Documentation,DOCUMENTATION,https://tailwindcss.com/docs,CSS|Tailwind,Beginner,True,True,2026-11-06T09:00:00Z
+LR040,Vite Documentation,DOCUMENTATION,https://vite.dev/,Vite|Frontend Tooling,Beginner,True,True,2026-11-06T09:00:00Z
+LR041,Zod Documentation,DOCUMENTATION,https://zod.dev/,Validation|TypeScript,Intermediate,True,True,2026-11-06T09:00:00Z
+LR042,Recharts,DOCUMENTATION,https://recharts.org/,Charts|React,Intermediate,True,True,2026-11-06T09:00:00Z
+LR043,MongoDB University,COURSE,https://learn.mongodb.com/,MongoDB|Databases,Beginner,True,True,2026-11-06T09:00:00Z
+LR044,MongoDB Documentation,DOCUMENTATION,https://www.mongodb.com/docs/,MongoDB,Intermediate,True,True,2026-11-06T09:00:00Z
+LR045,SQLBolt,TUTORIAL,https://sqlbolt.com/,SQL,Beginner,True,True,2026-11-06T09:00:00Z
+LR046,Mode SQL Tutorial,TUTORIAL,https://mode.com/sql-tutorial/,SQL|Data Analysis,Beginner,True,True,2026-11-06T09:00:00Z
+LR047,pandas Documentation,DOCUMENTATION,https://pandas.pydata.org/docs/,Python|Data Analysis,Intermediate,True,True,2026-11-06T09:00:00Z
+LR048,NumPy Documentation,DOCUMENTATION,https://numpy.org/doc/,Python|Numerical Computing,Intermediate,True,True,2026-11-06T09:00:00Z
+LR049,Matplotlib Documentation,DOCUMENTATION,https://matplotlib.org/stable/,Data Visualization,Beginner,True,True,2026-11-06T09:00:00Z
+LR050,TensorFlow Tutorials,TUTORIAL,https://www.tensorflow.org/tutorials,Deep Learning,Intermediate,True,True,2026-11-06T09:00:00Z
+LR051,Hugging Face Learn,COURSE,https://huggingface.co/learn,NLP|Transformers,Intermediate,True,True,2026-11-06T09:00:00Z
+LR052,fast.ai Course,COURSE,https://course.fast.ai/,Deep Learning,Intermediate,True,True,2026-11-06T09:00:00Z
+LR053,Google Machine Learning Crash Course,COURSE,https://developers.google.com/machine-learning/crash-course,Machine Learning,Beginner,True,True,2026-11-06T09:00:00Z
+LR054,Microsoft Learn,COURSE,https://learn.microsoft.com/training/,Cloud|Azure|Data,All levels,True,True,2026-11-06T09:00:00Z
+LR055,Google Cloud Skills Boost,COURSE,https://www.cloudskillsboost.google/,Cloud|GCP,All levels,True,True,2026-11-06T09:00:00Z
+LR056,Linux Journey,TUTORIAL,https://linuxjourney.com/,Linux,Beginner,True,True,2026-11-06T09:00:00Z
+LR057,OverTheWire Wargames,PRACTICE_PLATFORM,https://overthewire.org/wargames/,Cybersecurity|Linux,Intermediate,True,True,2026-11-06T09:00:00Z
+LR058,OWASP Top Ten,ARTICLES,https://owasp.org/www-project-top-ten/,Web Security,Intermediate,True,True,2026-11-06T09:00:00Z
+LR059,TryHackMe,PRACTICE_PLATFORM,https://tryhackme.com/,Cybersecurity,Beginner,True,True,2026-11-06T09:00:00Z
+LR060,Flutter Documentation,DOCUMENTATION,https://docs.flutter.dev/,Flutter|Mobile,Intermediate,True,True,2026-11-06T09:00:00Z
+LR061,Android Developers Courses,COURSE,https://developer.android.com/courses,Android|Kotlin,Beginner,True,True,2026-11-06T09:00:00Z
+LR062,Arduino Documentation,DOCUMENTATION,https://docs.arduino.cc/,Embedded|Microcontrollers,Beginner,True,True,2026-11-06T09:00:00Z
+LR063,Pro Git Book,ARTICLES,https://git-scm.com/book,Git,Beginner,True,True,2026-11-06T09:00:00Z
+LR064,GitHub Skills,COURSE,https://skills.github.com/,Git|GitHub,Beginner,True,True,2026-11-06T09:00:00Z
+LR065,Overleaf Learn (LaTeX resume),TUTORIAL,https://www.overleaf.com/learn,Resume Building,Beginner,True,True,2026-11-06T09:00:00Z
+LR066,BMSCE Notes Collection (placeholder),NOTES,,Academic Notes,All levels,True,True,2026-11-06T09:00:00Z

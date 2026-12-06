@@ -1,0 +1,752 @@
+[
+  {
+    "roleCode": "SDE",
+    "roleName": "Software Development Engineer (SDE)",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Java",
+      "Data Structures and Algorithms",
+      "SQL",
+      "Problem Solving",
+      "System Design Basics"
+    ],
+    "isDefault": true,
+    "_id": "JR01"
+  },
+  {
+    "roleCode": "SWE",
+    "roleName": "Software Engineer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Java",
+      "Python",
+      "Data Structures and Algorithms",
+      "SQL",
+      "Object-Oriented Programming"
+    ],
+    "isDefault": true,
+    "_id": "JR02"
+  },
+  {
+    "roleCode": "BE",
+    "roleName": "Backend Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Node.js",
+      "Java",
+      "SQL",
+      "REST APIs",
+      "Databases"
+    ],
+    "isDefault": true,
+    "_id": "JR03"
+  },
+  {
+    "roleCode": "FE",
+    "roleName": "Frontend Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "JavaScript",
+      "React",
+      "HTML",
+      "CSS",
+      "TypeScript"
+    ],
+    "isDefault": true,
+    "_id": "JR04"
+  },
+  {
+    "roleCode": "FS",
+    "roleName": "Full-Stack Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git"
+    ],
+    "isDefault": true,
+    "_id": "JR05"
+  },
+  {
+    "roleCode": "MOB",
+    "roleName": "Mobile Application Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Kotlin",
+      "Flutter",
+      "Mobile UI Design",
+      "REST APIs",
+      "Git"
+    ],
+    "isDefault": true,
+    "_id": "JR06"
+  },
+  {
+    "roleCode": "QA",
+    "roleName": "QA Automation Engineer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Selenium",
+      "Java",
+      "Test Automation",
+      "SQL",
+      "CI/CD Basics"
+    ],
+    "isDefault": true,
+    "_id": "JR07"
+  },
+  {
+    "roleCode": "DA",
+    "roleName": "Data Analyst",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Power BI",
+      "Statistics"
+    ],
+    "isDefault": true,
+    "_id": "JR08"
+  },
+  {
+    "roleCode": "BI",
+    "roleName": "Business Intelligence Analyst",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "Data Modeling",
+      "Excel"
+    ],
+    "isDefault": true,
+    "_id": "JR09"
+  },
+  {
+    "roleCode": "DE",
+    "roleName": "Data Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Apache Spark",
+      "Cloud Basics"
+    ],
+    "isDefault": true,
+    "_id": "JR10"
+  },
+  {
+    "roleCode": "ML",
+    "roleName": "Machine Learning Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "Machine Learning",
+      "scikit-learn",
+      "Statistics",
+      "PyTorch"
+    ],
+    "isDefault": true,
+    "_id": "JR11"
+  },
+  {
+    "roleCode": "AI",
+    "roleName": "AI Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "Deep Learning",
+      "LLM APIs",
+      "PyTorch",
+      "Prompt Engineering"
+    ],
+    "isDefault": true,
+    "_id": "JR12"
+  },
+  {
+    "roleCode": "DS",
+    "roleName": "Data Scientist",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization"
+    ],
+    "isDefault": true,
+    "_id": "JR13"
+  },
+  {
+    "roleCode": "CLD",
+    "roleName": "Cloud Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "AWS",
+      "Linux",
+      "Networking",
+      "Terraform",
+      "Python"
+    ],
+    "isDefault": true,
+    "_id": "JR14"
+  },
+  {
+    "roleCode": "DOP",
+    "roleName": "DevOps Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Linux",
+      "Git"
+    ],
+    "isDefault": true,
+    "_id": "JR15"
+  },
+  {
+    "roleCode": "SRE",
+    "roleName": "Site Reliability Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Linux",
+      "Monitoring",
+      "Python",
+      "Incident Response",
+      "Networking"
+    ],
+    "isDefault": true,
+    "_id": "JR16"
+  },
+  {
+    "roleCode": "SEC",
+    "roleName": "Cybersecurity Analyst",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Networking",
+      "Linux",
+      "Security Fundamentals",
+      "SIEM Basics",
+      "Python"
+    ],
+    "isDefault": true,
+    "_id": "JR17"
+  },
+  {
+    "roleCode": "TSE",
+    "roleName": "Technical Support Engineer",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Linux",
+      "Networking",
+      "SQL",
+      "Troubleshooting",
+      "Communication"
+    ],
+    "isDefault": true,
+    "_id": "JR18"
+  },
+  {
+    "roleCode": "ASE",
+    "roleName": "Associate Software Engineer",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Java",
+      "SQL",
+      "Object-Oriented Programming",
+      "Data Structures Basics",
+      "Communication"
+    ],
+    "isDefault": true,
+    "_id": "JR19"
+  },
+  {
+    "roleCode": "GET",
+    "roleName": "Graduate Engineer Trainee",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Programming Fundamentals",
+      "Aptitude",
+      "Communication",
+      "SQL",
+      "Object-Oriented Programming"
+    ],
+    "isDefault": true,
+    "_id": "JR20"
+  },
+  {
+    "roleCode": "EMB",
+    "roleName": "Embedded Software Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "C",
+      "RTOS",
+      "Microcontrollers",
+      "Debugging",
+      "Linux"
+    ],
+    "isDefault": false,
+    "_id": "JR21"
+  },
+  {
+    "roleCode": "FWE",
+    "roleName": "Firmware Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "C",
+      "C++",
+      "Microcontrollers",
+      "Hardware Debugging",
+      "Communication Protocols"
+    ],
+    "isDefault": false,
+    "_id": "JR22"
+  },
+  {
+    "roleCode": "VLSI",
+    "roleName": "VLSI Design Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Verilog",
+      "Digital Design",
+      "CMOS Basics",
+      "Scripting",
+      "EDA Tools"
+    ],
+    "isDefault": false,
+    "_id": "JR23"
+  },
+  {
+    "roleCode": "VER",
+    "roleName": "Design Verification Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SystemVerilog",
+      "UVM",
+      "Digital Design",
+      "Python",
+      "Debugging"
+    ],
+    "isDefault": false,
+    "_id": "JR24"
+  },
+  {
+    "roleCode": "IOT",
+    "roleName": "IoT Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Embedded C",
+      "MQTT",
+      "Sensors",
+      "Cloud Basics",
+      "Python"
+    ],
+    "isDefault": false,
+    "_id": "JR25"
+  },
+  {
+    "roleCode": "ROB",
+    "roleName": "Robotics Software Engineer",
+    "roleGroup": "Embedded and Hardware",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "C++",
+      "ROS",
+      "Python",
+      "Linear Algebra",
+      "Control Systems"
+    ],
+    "isDefault": false,
+    "_id": "JR26"
+  },
+  {
+    "roleCode": "SDET",
+    "roleName": "Software Development Engineer in Test (SDET)",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Java",
+      "Selenium",
+      "API Testing",
+      "CI/CD Basics",
+      "SQL"
+    ],
+    "isDefault": false,
+    "_id": "JR27"
+  },
+  {
+    "roleCode": "APP",
+    "roleName": "Application Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST APIs",
+      "Git"
+    ],
+    "isDefault": false,
+    "_id": "JR28"
+  },
+  {
+    "roleCode": "GAME",
+    "roleName": "Game Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "C++",
+      "Unity",
+      "Game Physics",
+      "Linear Algebra",
+      "Debugging"
+    ],
+    "isDefault": false,
+    "_id": "JR29"
+  },
+  {
+    "roleCode": "ARVR",
+    "roleName": "AR/VR Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Unity",
+      "C#",
+      "3D Math",
+      "Spatial UI",
+      "Debugging"
+    ],
+    "isDefault": false,
+    "_id": "JR30"
+  },
+  {
+    "roleCode": "BLK",
+    "roleName": "Blockchain Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Solidity",
+      "Cryptography Basics",
+      "JavaScript",
+      "Smart Contracts",
+      "Git"
+    ],
+    "isDefault": false,
+    "_id": "JR31"
+  },
+  {
+    "roleCode": "SFD",
+    "roleName": "Salesforce Developer",
+    "roleGroup": "Software Engineering",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Apex",
+      "SQL",
+      "JavaScript",
+      "CRM Concepts",
+      "Integration"
+    ],
+    "isDefault": false,
+    "_id": "JR32"
+  },
+  {
+    "roleCode": "PLT",
+    "roleName": "Platform Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Kubernetes",
+      "Linux",
+      "Terraform",
+      "Go",
+      "CI/CD"
+    ],
+    "isDefault": false,
+    "_id": "JR33"
+  },
+  {
+    "roleCode": "NET",
+    "roleName": "Network Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Networking",
+      "Routing and Switching",
+      "Linux",
+      "Security Fundamentals",
+      "Troubleshooting"
+    ],
+    "isDefault": false,
+    "_id": "JR34"
+  },
+  {
+    "roleCode": "DBA",
+    "roleName": "Database Administrator",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "PostgreSQL",
+      "Backup and Recovery",
+      "Performance Tuning",
+      "Linux"
+    ],
+    "isDefault": false,
+    "_id": "JR35"
+  },
+  {
+    "roleCode": "SYS",
+    "roleName": "Systems Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Linux",
+      "Scripting",
+      "Networking",
+      "Troubleshooting",
+      "Monitoring"
+    ],
+    "isDefault": false,
+    "_id": "JR36"
+  },
+  {
+    "roleCode": "SECE",
+    "roleName": "Security Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Application Security",
+      "Networking",
+      "Python",
+      "Threat Modeling",
+      "Linux"
+    ],
+    "isDefault": false,
+    "_id": "JR37"
+  },
+  {
+    "roleCode": "RLS",
+    "roleName": "Release Engineer",
+    "roleGroup": "Infrastructure and Security",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Git",
+      "CI/CD",
+      "Scripting",
+      "Build Tools",
+      "Linux"
+    ],
+    "isDefault": false,
+    "_id": "JR38"
+  },
+  {
+    "roleCode": "MLO",
+    "roleName": "MLOps Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "Docker",
+      "ML Pipelines",
+      "CI/CD",
+      "Cloud Basics"
+    ],
+    "isDefault": false,
+    "_id": "JR39"
+  },
+  {
+    "roleCode": "NLP",
+    "roleName": "NLP Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch",
+      "Statistics"
+    ],
+    "isDefault": false,
+    "_id": "JR40"
+  },
+  {
+    "roleCode": "CVE",
+    "roleName": "Computer Vision Engineer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Python",
+      "OpenCV",
+      "Deep Learning",
+      "PyTorch",
+      "Linear Algebra"
+    ],
+    "isDefault": false,
+    "_id": "JR41"
+  },
+  {
+    "roleCode": "DARC",
+    "roleName": "Data Architect",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Data Modeling",
+      "SQL",
+      "Cloud Data Platforms",
+      "ETL",
+      "Data Governance"
+    ],
+    "isDefault": false,
+    "_id": "JR42"
+  },
+  {
+    "roleCode": "ETL",
+    "roleName": "ETL Developer",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "ETL",
+      "Python",
+      "Data Warehousing",
+      "Scheduling"
+    ],
+    "isDefault": false,
+    "_id": "JR43"
+  },
+  {
+    "roleCode": "PAN",
+    "roleName": "Product Analyst",
+    "roleGroup": "Data and AI",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "Experimentation",
+      "Python",
+      "Dashboards",
+      "Communication"
+    ],
+    "isDefault": false,
+    "_id": "JR44"
+  },
+  {
+    "roleCode": "BA",
+    "roleName": "Business Analyst",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Requirements Gathering",
+      "SQL",
+      "Excel",
+      "Communication",
+      "Documentation"
+    ],
+    "isDefault": false,
+    "_id": "JR45"
+  },
+  {
+    "roleCode": "PMT",
+    "roleName": "Associate Product Manager (Trainee)",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Product Thinking",
+      "Communication",
+      "Analytics",
+      "Roadmapping",
+      "Stakeholder Management"
+    ],
+    "isDefault": false,
+    "_id": "JR46"
+  },
+  {
+    "roleCode": "UX",
+    "roleName": "UI/UX Designer",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Figma",
+      "User Research",
+      "Prototyping",
+      "Design Systems",
+      "Accessibility"
+    ],
+    "isDefault": false,
+    "_id": "JR47"
+  },
+  {
+    "roleCode": "TW",
+    "roleName": "Technical Writer",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "Technical Writing",
+      "Documentation",
+      "APIs",
+      "Markdown",
+      "Communication"
+    ],
+    "isDefault": false,
+    "_id": "JR48"
+  },
+  {
+    "roleCode": "SAP",
+    "roleName": "SAP Consultant (Trainee)",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "ERP Concepts",
+      "SQL",
+      "ABAP Basics",
+      "Business Processes",
+      "Communication"
+    ],
+    "isDefault": false,
+    "_id": "JR49"
+  },
+  {
+    "roleCode": "SUP",
+    "roleName": "Application Support Analyst",
+    "roleGroup": "Other",
+    "experienceLevel": "Entry Level",
+    "typicalSkills": [
+      "SQL",
+      "Troubleshooting",
+      "Linux",
+      "Communication",
+      "Ticketing Systems"
+    ],
+    "isDefault": false,
+    "_id": "JR50"
+  }
+]

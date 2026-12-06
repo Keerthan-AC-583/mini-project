@@ -1,0 +1,702 @@
+[
+  {
+    "userId": "U037",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "_id": "N001"
+  },
+  {
+    "userId": "U050",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "_id": "N002"
+  },
+  {
+    "userId": "U038",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "_id": "N003"
+  },
+  {
+    "userId": "U039",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "_id": "N004"
+  },
+  {
+    "userId": "U037",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "_id": "N005"
+  },
+  {
+    "userId": "U023",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N006"
+  },
+  {
+    "userId": "U060",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "N007"
+  },
+  {
+    "userId": "U022",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "_id": "N008"
+  },
+  {
+    "userId": "U018",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "_id": "N009"
+  },
+  {
+    "userId": "U015",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N010"
+  },
+  {
+    "userId": "U042",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-07T09:00:00Z"
+    },
+    "_id": "N011"
+  },
+  {
+    "userId": "U018",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "_id": "N012"
+  },
+  {
+    "userId": "U035",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "_id": "N013"
+  },
+  {
+    "userId": "U034",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "_id": "N014"
+  },
+  {
+    "userId": "U005",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "N015"
+  },
+  {
+    "userId": "U040",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "N016"
+  },
+  {
+    "userId": "U025",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "_id": "N017"
+  },
+  {
+    "userId": "U024",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "_id": "N018"
+  },
+  {
+    "userId": "U032",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "_id": "N019"
+  },
+  {
+    "userId": "U025",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "N020"
+  },
+  {
+    "userId": "U020",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "N021"
+  },
+  {
+    "userId": "U029",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "_id": "N022"
+  },
+  {
+    "userId": "U057",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "_id": "N023"
+  },
+  {
+    "userId": "U021",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "_id": "N024"
+  },
+  {
+    "userId": "U040",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "_id": "N025"
+  },
+  {
+    "userId": "U014",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "_id": "N026"
+  },
+  {
+    "userId": "U002",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "N027"
+  },
+  {
+    "userId": "U021",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "_id": "N028"
+  },
+  {
+    "userId": "U054",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "N029"
+  },
+  {
+    "userId": "U014",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "_id": "N030"
+  },
+  {
+    "userId": "U008",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "_id": "N031"
+  },
+  {
+    "userId": "U015",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "_id": "N032"
+  },
+  {
+    "userId": "U019",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "N033"
+  },
+  {
+    "userId": "U012",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "_id": "N034"
+  },
+  {
+    "userId": "U002",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "N035"
+  },
+  {
+    "userId": "U054",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "_id": "N036"
+  },
+  {
+    "userId": "U025",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "_id": "N037"
+  },
+  {
+    "userId": "U038",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "_id": "N038"
+  },
+  {
+    "userId": "U028",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N039"
+  },
+  {
+    "userId": "U045",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "_id": "N040"
+  },
+  {
+    "userId": "U049",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "_id": "N041"
+  },
+  {
+    "userId": "U055",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "N042"
+  },
+  {
+    "userId": "U028",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "N043"
+  },
+  {
+    "userId": "U043",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "_id": "N044"
+  },
+  {
+    "userId": "U038",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "_id": "N045"
+  },
+  {
+    "userId": "U042",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "_id": "N046"
+  },
+  {
+    "userId": "U042",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "N047"
+  },
+  {
+    "userId": "U033",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "_id": "N048"
+  },
+  {
+    "userId": "U006",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "N049"
+  },
+  {
+    "userId": "U053",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "_id": "N050"
+  },
+  {
+    "userId": "U030",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "_id": "N051"
+  },
+  {
+    "userId": "U013",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "_id": "N052"
+  },
+  {
+    "userId": "U038",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "_id": "N053"
+  },
+  {
+    "userId": "U040",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "_id": "N054"
+  },
+  {
+    "userId": "U056",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N055"
+  },
+  {
+    "userId": "U034",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N056"
+  },
+  {
+    "userId": "U028",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "N057"
+  },
+  {
+    "userId": "U056",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "_id": "N058"
+  },
+  {
+    "userId": "U061",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "_id": "N059"
+  },
+  {
+    "userId": "U033",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "_id": "N060"
+  },
+  {
+    "userId": "U012",
+    "type": "POST_LIKED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "_id": "N061"
+  },
+  {
+    "userId": "U025",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "_id": "N062"
+  },
+  {
+    "userId": "U016",
+    "type": "POST_REPORTED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "_id": "N063"
+  },
+  {
+    "userId": "U012",
+    "type": "CONNECTION_REQUEST",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "_id": "N064"
+  },
+  {
+    "userId": "U004",
+    "type": "REPORT_RESOLVED",
+    "message": "[DEMO] Sample notification.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "_id": "N065"
+  },
+  {
+    "userId": "U008",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "_id": "N066"
+  },
+  {
+    "userId": "U012",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "_id": "N067"
+  },
+  {
+    "userId": "U045",
+    "type": "NEW_COMMENT",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "_id": "N068"
+  },
+  {
+    "userId": "U024",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "_id": "N069"
+  },
+  {
+    "userId": "U049",
+    "type": "ROADMAP_REMINDER",
+    "message": "[DEMO] Sample notification.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "_id": "N070"
+  }
+]

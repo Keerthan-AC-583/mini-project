@@ -1,0 +1,1036 @@
+[
+  {
+    "title": "Python Official Tutorial",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://docs.python.org/3/tutorial/",
+    "skillTags": [
+      "Python"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR001"
+  },
+  {
+    "title": "Java Tutorials (Oracle)",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://docs.oracle.com/javase/tutorial/",
+    "skillTags": [
+      "Java",
+      "OOP"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR002"
+  },
+  {
+    "title": "MDN Web Docs",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://developer.mozilla.org/",
+    "skillTags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR003"
+  },
+  {
+    "title": "React Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://react.dev/",
+    "skillTags": [
+      "React"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR004"
+  },
+  {
+    "title": "TypeScript Handbook",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://www.typescriptlang.org/docs/",
+    "skillTags": [
+      "TypeScript"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR005"
+  },
+  {
+    "title": "Node.js Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://nodejs.org/en/docs",
+    "skillTags": [
+      "Node.js"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR006"
+  },
+  {
+    "title": "Express Guide",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://expressjs.com/",
+    "skillTags": [
+      "Node.js",
+      "REST APIs"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR007"
+  },
+  {
+    "title": "PostgreSQL Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://www.postgresql.org/docs/",
+    "skillTags": [
+      "SQL",
+      "Databases"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR008"
+  },
+  {
+    "title": "Prisma Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://www.prisma.io/docs",
+    "skillTags": [
+      "Prisma",
+      "Databases"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR009"
+  },
+  {
+    "title": "W3Schools SQL Tutorial",
+    "resourceType": "TUTORIAL",
+    "url": "https://www.w3schools.com/sql/",
+    "skillTags": [
+      "SQL"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR010"
+  },
+  {
+    "title": "Git Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://git-scm.com/doc",
+    "skillTags": [
+      "Git"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR011"
+  },
+  {
+    "title": "LeetCode",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://leetcode.com/",
+    "skillTags": [
+      "DSA",
+      "Problem Solving"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR012"
+  },
+  {
+    "title": "HackerRank",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://www.hackerrank.com/",
+    "skillTags": [
+      "DSA",
+      "SQL",
+      "Problem Solving"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR013"
+  },
+  {
+    "title": "GeeksforGeeks",
+    "resourceType": "ARTICLES",
+    "url": "https://www.geeksforgeeks.org/",
+    "skillTags": [
+      "DSA",
+      "CS Core"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR014"
+  },
+  {
+    "title": "CP-Algorithms",
+    "resourceType": "ARTICLES",
+    "url": "https://cp-algorithms.com/",
+    "skillTags": [
+      "Algorithms"
+    ],
+    "difficulty": "Advanced",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR015"
+  },
+  {
+    "title": "Kaggle Learn",
+    "resourceType": "COURSE",
+    "url": "https://www.kaggle.com/learn",
+    "skillTags": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR016"
+  },
+  {
+    "title": "scikit-learn User Guide",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://scikit-learn.org/stable/",
+    "skillTags": [
+      "Machine Learning"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR017"
+  },
+  {
+    "title": "PyTorch Tutorials",
+    "resourceType": "TUTORIAL",
+    "url": "https://pytorch.org/tutorials/",
+    "skillTags": [
+      "Deep Learning",
+      "PyTorch"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR018"
+  },
+  {
+    "title": "Power BI Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://learn.microsoft.com/power-bi/",
+    "skillTags": [
+      "Power BI",
+      "Data Visualization"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR019"
+  },
+  {
+    "title": "Docker Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://docs.docker.com/",
+    "skillTags": [
+      "Docker"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR020"
+  },
+  {
+    "title": "Kubernetes Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://kubernetes.io/docs/",
+    "skillTags": [
+      "Kubernetes"
+    ],
+    "difficulty": "Advanced",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR021"
+  },
+  {
+    "title": "Terraform Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://developer.hashicorp.com/terraform/docs",
+    "skillTags": [
+      "Terraform",
+      "IaC"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR022"
+  },
+  {
+    "title": "AWS Getting Started",
+    "resourceType": "COURSE",
+    "url": "https://aws.amazon.com/getting-started/",
+    "skillTags": [
+      "AWS",
+      "Cloud"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR023"
+  },
+  {
+    "title": "freeCodeCamp",
+    "resourceType": "COURSE",
+    "url": "https://www.freecodecamp.org/",
+    "skillTags": [
+      "Web Development",
+      "JavaScript"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR024"
+  },
+  {
+    "title": "The Odin Project",
+    "resourceType": "COURSE",
+    "url": "https://www.theodinproject.com/",
+    "skillTags": [
+      "Full-Stack",
+      "JavaScript"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR025"
+  },
+  {
+    "title": "CS50 (Harvard)",
+    "resourceType": "COURSE",
+    "url": "https://cs50.harvard.edu/x/",
+    "skillTags": [
+      "Programming Fundamentals",
+      "C",
+      "Python"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR026"
+  },
+  {
+    "title": "NPTEL",
+    "resourceType": "COURSE",
+    "url": "https://nptel.ac.in/",
+    "skillTags": [
+      "Academic Subjects",
+      "CS Core"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR027"
+  },
+  {
+    "title": "MIT OpenCourseWare",
+    "resourceType": "COURSE",
+    "url": "https://ocw.mit.edu/",
+    "skillTags": [
+      "CS Core",
+      "Mathematics"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR028"
+  },
+  {
+    "title": "Real Python",
+    "resourceType": "TUTORIAL",
+    "url": "https://realpython.com/",
+    "skillTags": [
+      "Python"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR029"
+  },
+  {
+    "title": "roadmap.sh",
+    "resourceType": "ARTICLES",
+    "url": "https://roadmap.sh/",
+    "skillTags": [
+      "Career Roadmaps"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR030"
+  },
+  {
+    "title": "Khan Academy",
+    "resourceType": "COURSE",
+    "url": "https://www.khanacademy.org/",
+    "skillTags": [
+      "Mathematics",
+      "Statistics"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR031"
+  },
+  {
+    "title": "CodeChef",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://www.codechef.com/",
+    "skillTags": [
+      "DSA",
+      "Competitive Programming"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR032"
+  },
+  {
+    "title": "Codeforces",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://codeforces.com/",
+    "skillTags": [
+      "Competitive Programming"
+    ],
+    "difficulty": "Advanced",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR033"
+  },
+  {
+    "title": "AtCoder",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://atcoder.jp/",
+    "skillTags": [
+      "Competitive Programming"
+    ],
+    "difficulty": "Advanced",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR034"
+  },
+  {
+    "title": "HackerEarth",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://www.hackerearth.com/",
+    "skillTags": [
+      "DSA",
+      "Hackathons"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR035"
+  },
+  {
+    "title": "InterviewBit",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://www.interviewbit.com/",
+    "skillTags": [
+      "Interview Preparation",
+      "DSA"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR036"
+  },
+  {
+    "title": "NeetCode",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://neetcode.io/",
+    "skillTags": [
+      "DSA",
+      "Interview Preparation"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR037"
+  },
+  {
+    "title": "System Design Primer",
+    "resourceType": "ARTICLES",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "skillTags": [
+      "System Design"
+    ],
+    "difficulty": "Advanced",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR038"
+  },
+  {
+    "title": "Tailwind CSS Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://tailwindcss.com/docs",
+    "skillTags": [
+      "CSS",
+      "Tailwind"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR039"
+  },
+  {
+    "title": "Vite Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://vite.dev/",
+    "skillTags": [
+      "Vite",
+      "Frontend Tooling"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR040"
+  },
+  {
+    "title": "Zod Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://zod.dev/",
+    "skillTags": [
+      "Validation",
+      "TypeScript"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR041"
+  },
+  {
+    "title": "Recharts",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://recharts.org/",
+    "skillTags": [
+      "Charts",
+      "React"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR042"
+  },
+  {
+    "title": "MongoDB University",
+    "resourceType": "COURSE",
+    "url": "https://learn.mongodb.com/",
+    "skillTags": [
+      "MongoDB",
+      "Databases"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR043"
+  },
+  {
+    "title": "MongoDB Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://www.mongodb.com/docs/",
+    "skillTags": [
+      "MongoDB"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR044"
+  },
+  {
+    "title": "SQLBolt",
+    "resourceType": "TUTORIAL",
+    "url": "https://sqlbolt.com/",
+    "skillTags": [
+      "SQL"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR045"
+  },
+  {
+    "title": "Mode SQL Tutorial",
+    "resourceType": "TUTORIAL",
+    "url": "https://mode.com/sql-tutorial/",
+    "skillTags": [
+      "SQL",
+      "Data Analysis"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR046"
+  },
+  {
+    "title": "pandas Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://pandas.pydata.org/docs/",
+    "skillTags": [
+      "Python",
+      "Data Analysis"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR047"
+  },
+  {
+    "title": "NumPy Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://numpy.org/doc/",
+    "skillTags": [
+      "Python",
+      "Numerical Computing"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR048"
+  },
+  {
+    "title": "Matplotlib Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://matplotlib.org/stable/",
+    "skillTags": [
+      "Data Visualization"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR049"
+  },
+  {
+    "title": "TensorFlow Tutorials",
+    "resourceType": "TUTORIAL",
+    "url": "https://www.tensorflow.org/tutorials",
+    "skillTags": [
+      "Deep Learning"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR050"
+  },
+  {
+    "title": "Hugging Face Learn",
+    "resourceType": "COURSE",
+    "url": "https://huggingface.co/learn",
+    "skillTags": [
+      "NLP",
+      "Transformers"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR051"
+  },
+  {
+    "title": "fast.ai Course",
+    "resourceType": "COURSE",
+    "url": "https://course.fast.ai/",
+    "skillTags": [
+      "Deep Learning"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR052"
+  },
+  {
+    "title": "Google Machine Learning Crash Course",
+    "resourceType": "COURSE",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "skillTags": [
+      "Machine Learning"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR053"
+  },
+  {
+    "title": "Microsoft Learn",
+    "resourceType": "COURSE",
+    "url": "https://learn.microsoft.com/training/",
+    "skillTags": [
+      "Cloud",
+      "Azure",
+      "Data"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR054"
+  },
+  {
+    "title": "Google Cloud Skills Boost",
+    "resourceType": "COURSE",
+    "url": "https://www.cloudskillsboost.google/",
+    "skillTags": [
+      "Cloud",
+      "GCP"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR055"
+  },
+  {
+    "title": "Linux Journey",
+    "resourceType": "TUTORIAL",
+    "url": "https://linuxjourney.com/",
+    "skillTags": [
+      "Linux"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR056"
+  },
+  {
+    "title": "OverTheWire Wargames",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://overthewire.org/wargames/",
+    "skillTags": [
+      "Cybersecurity",
+      "Linux"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR057"
+  },
+  {
+    "title": "OWASP Top Ten",
+    "resourceType": "ARTICLES",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "skillTags": [
+      "Web Security"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR058"
+  },
+  {
+    "title": "TryHackMe",
+    "resourceType": "PRACTICE_PLATFORM",
+    "url": "https://tryhackme.com/",
+    "skillTags": [
+      "Cybersecurity"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR059"
+  },
+  {
+    "title": "Flutter Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://docs.flutter.dev/",
+    "skillTags": [
+      "Flutter",
+      "Mobile"
+    ],
+    "difficulty": "Intermediate",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR060"
+  },
+  {
+    "title": "Android Developers Courses",
+    "resourceType": "COURSE",
+    "url": "https://developer.android.com/courses",
+    "skillTags": [
+      "Android",
+      "Kotlin"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR061"
+  },
+  {
+    "title": "Arduino Documentation",
+    "resourceType": "DOCUMENTATION",
+    "url": "https://docs.arduino.cc/",
+    "skillTags": [
+      "Embedded",
+      "Microcontrollers"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR062"
+  },
+  {
+    "title": "Pro Git Book",
+    "resourceType": "ARTICLES",
+    "url": "https://git-scm.com/book",
+    "skillTags": [
+      "Git"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR063"
+  },
+  {
+    "title": "GitHub Skills",
+    "resourceType": "COURSE",
+    "url": "https://skills.github.com/",
+    "skillTags": [
+      "Git",
+      "GitHub"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR064"
+  },
+  {
+    "title": "Overleaf Learn (LaTeX resume)",
+    "resourceType": "TUTORIAL",
+    "url": "https://www.overleaf.com/learn",
+    "skillTags": [
+      "Resume Building"
+    ],
+    "difficulty": "Beginner",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR065"
+  },
+  {
+    "title": "BMSCE Notes Collection (placeholder)",
+    "resourceType": "NOTES",
+    "url": null,
+    "skillTags": [
+      "Academic Notes"
+    ],
+    "difficulty": "All levels",
+    "isFree": true,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "LR066"
+  }
+]

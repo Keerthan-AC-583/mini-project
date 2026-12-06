@@ -1,0 +1,252 @@
+[
+  {
+    "value": "BMS College of Engineering (BMSCE), Bengaluru",
+    "description": "Single-college configuration",
+    "_id": "college_name"
+  },
+  {
+    "value": "bmsce-demo.example",
+    "description": "DEMO domain. REPLACE with the administrator-configured BMSCE email domain allowlist",
+    "_id": "allowed_email_domains"
+  },
+  {
+    "value": "true",
+    "description": "Allows demo data exploration; demo records never count as verified",
+    "_id": "demo_mode_enabled"
+  },
+  {
+    "value": "Verified placement data has not been added yet. The sample records shown in this section are for demonstration purposes only.",
+    "description": "Message shown when no verified records exist",
+    "_id": "demo_banner_text"
+  },
+  {
+    "value": "DEMO DATA",
+    "description": "Badge shown next to sample placement information",
+    "_id": "demo_badge_text"
+  },
+  {
+    "value": "true",
+    "description": "Students see only verified records unless demo mode is toggled on",
+    "_id": "hide_demo_for_students_by_default"
+  },
+  {
+    "value": "true",
+    "description": "Require verified college email",
+    "_id": "email_verification_required"
+  },
+  {
+    "value": "true",
+    "description": "Allow new sign-ups",
+    "_id": "registration_open"
+  },
+  {
+    "value": "10",
+    "description": "Minimum password length",
+    "_id": "password_min_length"
+  },
+  {
+    "value": "argon2id",
+    "description": "bcrypt or argon2id",
+    "_id": "password_hash_algorithm"
+  },
+  {
+    "value": "cc_session",
+    "description": "HTTP-only cookie name (secret comes from env, not here)",
+    "_id": "jwt_cookie_name"
+  },
+  {
+    "value": "12",
+    "description": "Session lifetime",
+    "_id": "jwt_expiry_hours"
+  },
+  {
+    "value": "true",
+    "description": "Secure cookie flag",
+    "_id": "cookie_secure"
+  },
+  {
+    "value": "lax",
+    "description": "SameSite policy",
+    "_id": "cookie_same_site"
+  },
+  {
+    "value": "20",
+    "description": "Auth endpoint rate limit",
+    "_id": "auth_rate_limit_per_15min"
+  },
+  {
+    "value": "120",
+    "description": "General API rate limit",
+    "_id": "api_rate_limit_per_minute"
+  },
+  {
+    "value": "http://localhost:5173",
+    "description": "Replace in production",
+    "_id": "cors_allowed_origins"
+  },
+  {
+    "value": "5",
+    "description": "Image upload limit",
+    "_id": "max_upload_mb"
+  },
+  {
+    "value": "image/jpeg|image/png|image/webp",
+    "description": "Upload allowlist",
+    "_id": "allowed_image_types"
+  },
+  {
+    "value": "20",
+    "description": "Pagination default",
+    "_id": "default_page_size"
+  },
+  {
+    "value": "100",
+    "description": "Pagination cap",
+    "_id": "max_page_size"
+  },
+  {
+    "value": "false",
+    "description": "Pre-moderation off by default",
+    "_id": "posts_require_moderation"
+  },
+  {
+    "value": "UNVERIFIED_USER_SUBMITTED",
+    "description": "Never auto-verified",
+    "_id": "placement_post_default_label"
+  },
+  {
+    "value": "ADMIN|PLACEMENT_COORDINATOR",
+    "description": "Roles allowed to verify records",
+    "_id": "verification_roles"
+  },
+  {
+    "value": "csv|json",
+    "description": "Admin import formats",
+    "_id": "import_formats"
+  },
+  {
+    "value": "5000",
+    "description": "Rows per import",
+    "_id": "import_max_rows"
+  },
+  {
+    "value": "PENDING_VERIFICATION",
+    "description": "Imported rows never start as VERIFIED",
+    "_id": "import_default_status"
+  },
+  {
+    "value": "company_id|role_id|recruitment_year|employment_type",
+    "description": "Duplicate detection key",
+    "_id": "import_duplicate_key"
+  },
+  {
+    "value": "730",
+    "description": "Audit retention",
+    "_id": "audit_log_retention_days"
+  },
+  {
+    "value": "5",
+    "description": "Minimum verified records before department stats show",
+    "_id": "analytics_min_records_for_department_stats"
+  },
+  {
+    "value": "false",
+    "description": "Demo data excluded from analytics",
+    "_id": "analytics_include_demo"
+  },
+  {
+    "value": "INR",
+    "description": "Compensation currency",
+    "_id": "default_currency"
+  },
+  {
+    "value": "ANNUAL",
+    "description": "Compensation period",
+    "_id": "default_compensation_period"
+  },
+  {
+    "value": "Asia/Kolkata",
+    "description": "Display timezone",
+    "_id": "timezone"
+  },
+  {
+    "value": "en",
+    "description": "UI language",
+    "_id": "default_language"
+  },
+  {
+    "value": "#0B1F44",
+    "description": "Dark navy",
+    "_id": "theme_primary"
+  },
+  {
+    "value": "#2563EB",
+    "description": "Blue accent",
+    "_id": "theme_accent"
+  },
+  {
+    "value": "true",
+    "description": "Global search",
+    "_id": "feature_global_search"
+  },
+  {
+    "value": "true",
+    "description": "In-app notifications",
+    "_id": "feature_notifications"
+  },
+  {
+    "value": "true",
+    "description": "Connections/follow",
+    "_id": "feature_connections"
+  },
+  {
+    "value": "true",
+    "description": "Semester roadmaps",
+    "_id": "feature_roadmaps"
+  },
+  {
+    "value": "true",
+    "description": "Learning resources",
+    "_id": "feature_resources"
+  },
+  {
+    "value": "SPAM|IMPERSONATION|MISLEADING_PLACEMENT_CLAIM|INAPPROPRIATE|OTHER",
+    "description": "Allowed report reasons",
+    "_id": "report_reasons"
+  },
+  {
+    "value": "3000",
+    "description": "Characters per post",
+    "_id": "max_post_length"
+  },
+  {
+    "value": "1000",
+    "description": "Characters per comment",
+    "_id": "max_comment_length"
+  },
+  {
+    "value": "20",
+    "description": "Skill tags",
+    "_id": "max_skills_per_profile"
+  },
+  {
+    "value": "8",
+    "description": "Semesters in programme",
+    "_id": "semesters_total"
+  },
+  {
+    "value": "2026-27",
+    "description": "Academic year label",
+    "_id": "current_academic_year"
+  },
+  {
+    "value": "true",
+    "description": "Admins may export placement data",
+    "_id": "data_export_enabled"
+  },
+  {
+    "value": "support@bmsce-demo.example",
+    "description": "Placeholder contact",
+    "_id": "support_contact_email"
+  }
+]

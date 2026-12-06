@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "college": "BMSCE",
+  "taxonomy": [
+    {
+      "role": "Software Development Engineer (SDE)",
+      "track": "Software Engineering",
+      "semesters": [
+        { "semester": 1, "skills": ["C Programming", "Problem Solving", "Basic Linux"] },
+        { "semester": 2, "skills": ["C++", "Object-Oriented Programming (OOP)", "Basic Git"] },
+        { "semester": 3, "skills": ["Data Structures", "Sorting & Searching Algorithms", "Java"] },
+        { "semester": 4, "skills": ["Advanced Algorithms", "DBMS", "SQL", "Computer Networks"] },
+        { "semester": 5, "skills": ["Operating Systems", "Multithreading", "Web Fundamentals (HTML/CSS/JS)"] },
+        { "semester": 6, "skills": ["Full-Stack Development (React, Node.js)", "System Design Basics", "REST APIs"] },
+        { "semester": 7, "skills": ["Low-Level Design (LLD)", "Distributed Systems Basics", "Mock Interviews"] },
+        { "semester": 8, "skills": ["Cloud Deployments (Docker, AWS)", "Production Engineering", "Capstone Project"] }
+      ]
+    },
+    {
+      "role": "Data Analyst / Data Engineer",
+      "track": "Data & Analytics",
+      "semesters": [
+        { "semester": 1, "skills": ["Excel Advanced", "Basic Python", "Statistical Thinking"] },
+        { "semester": 2, "skills": ["Python for Data Analysis", "Numpy", "Pandas"] },
+        { "semester": 3, "skills": ["Relational DBMS", "Advanced SQL Window Functions", "Data Modeling"] },
+        { "semester": 4, "skills": ["Data Visualization (Tableau, Power BI)", "Exploratory Data Analysis"] },
+        { "semester": 5, "skills": ["Data Warehousing (Snowflake, BigQuery)", "ETL Pipeline Design"] },
+        { "semester": 6, "skills": ["Distributed Data Processing (Apache Spark)", "Kafka Streaming Basics"] },
+        { "semester": 7, "skills": ["Airflow Orchestration", "dbt", "Cloud Data Pipelines (AWS Glue)"] },
+        { "semester": 8, "skills": ["Data Governance", "Analytics Engineering", "Business Metric Optimization"] }
+      ]
+    },
+    {
+      "role": "AI / Machine Learning Engineer",
+      "track": "AI & ML",
+      "semesters": [
+        { "semester": 1, "skills": ["Linear Algebra", "Calculus for ML", "Python Fundamentals"] },
+        { "semester": 2, "skills": ["Probability & Statistics", "Data Wrangling", "Scikit-Learn"] },
+        { "semester": 3, "skills": ["Classical ML Algorithms (SVM, Random Forests, Gradient Boosting)"] },
+        { "semester": 4, "skills": ["Deep Learning Foundations", "PyTorch", "Neural Network Backpropagation"] },
+        { "semester": 5, "skills": ["Computer Vision (CNNs, OpenCV)", "Natural Language Processing (RNNs, LSTMs)"] },
+        { "semester": 6, "skills": ["Transformers", "Hugging Face", "LLM Fine-Tuning Basics"] },
+        { "semester": 7, "skills": ["MLOps (MLflow, Docker, Model Deployment via FastAPI)"] },
+        { "semester": 8, "skills": ["Vector Databases", "RAG Systems", "AI System Evaluation"] }
+      ]
+    },
+    {
+      "role": "Cloud & DevOps / SRE Engineer",
+      "track": "Infrastructure & Cloud",
+      "semesters": [
+        { "semester": 1, "skills": ["Linux Shell Scripting", "Computer Hardware Architecture"] },
+        { "semester": 2, "skills": ["Networking Protocols (TCP/IP, DNS, HTTP/HTTPS)"] },
+        { "semester": 3, "skills": ["Python Automation", "Version Control (Advanced Git & Branching)"] },
+        { "semester": 4, "skills": ["Containerization (Docker)", "Container Registries"] },
+        { "semester": 5, "skills": ["Continuous Integration & Delivery (GitHub Actions, Jenkins)"] },
+        { "semester": 6, "skills": ["Kubernetes (Pods, Services, Ingress, Deployments)"] },
+        { "semester": 7, "skills": ["Infrastructure as Code (Terraform, CloudFormation)", "AWS/Azure Cloud"] },
+        { "semester": 8, "skills": ["Observability (Prometheus, Grafana)", "Site Reliability Engineering (SRE)"] }
+      ]
+    }
+  ]
+}

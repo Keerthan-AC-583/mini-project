@@ -1,0 +1,552 @@
+[
+  {
+    "sourceName": "Synthetic generator batch 01",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-18T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC001"
+  },
+  {
+    "sourceName": "Synthetic generator batch 02",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-19T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC002"
+  },
+  {
+    "sourceName": "Synthetic generator batch 03",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-20T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC003"
+  },
+  {
+    "sourceName": "Synthetic generator batch 04",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC004"
+  },
+  {
+    "sourceName": "Synthetic generator batch 05",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-22T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC005"
+  },
+  {
+    "sourceName": "Synthetic generator batch 06",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-23T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC006"
+  },
+  {
+    "sourceName": "Synthetic generator batch 07",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-24T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC007"
+  },
+  {
+    "sourceName": "Synthetic generator batch 08",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-25T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC008"
+  },
+  {
+    "sourceName": "Synthetic generator batch 09",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-26T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC009"
+  },
+  {
+    "sourceName": "Synthetic generator batch 10",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-27T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC010"
+  },
+  {
+    "sourceName": "Synthetic generator batch 11",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC011"
+  },
+  {
+    "sourceName": "Synthetic generator batch 12",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-29T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC012"
+  },
+  {
+    "sourceName": "Synthetic generator batch 13",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-09-30T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC013"
+  },
+  {
+    "sourceName": "Synthetic generator batch 14",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-01T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC014"
+  },
+  {
+    "sourceName": "Synthetic generator batch 15",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC015"
+  },
+  {
+    "sourceName": "Synthetic generator batch 16",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-03T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC016"
+  },
+  {
+    "sourceName": "Synthetic generator batch 17",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-04T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC017"
+  },
+  {
+    "sourceName": "Synthetic generator batch 18",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC018"
+  },
+  {
+    "sourceName": "Synthetic generator batch 19",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-06T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC019"
+  },
+  {
+    "sourceName": "Synthetic generator batch 20",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-07T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC020"
+  },
+  {
+    "sourceName": "Synthetic generator batch 21",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC021"
+  },
+  {
+    "sourceName": "Synthetic generator batch 22",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-09T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC022"
+  },
+  {
+    "sourceName": "Synthetic generator batch 23",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-10T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC023"
+  },
+  {
+    "sourceName": "Synthetic generator batch 24",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC024"
+  },
+  {
+    "sourceName": "Synthetic generator batch 25",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-12T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC025"
+  },
+  {
+    "sourceName": "Synthetic generator batch 26",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-13T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC026"
+  },
+  {
+    "sourceName": "Synthetic generator batch 27",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-14T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC027"
+  },
+  {
+    "sourceName": "Synthetic generator batch 28",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-15T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC028"
+  },
+  {
+    "sourceName": "Synthetic generator batch 29",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-16T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC029"
+  },
+  {
+    "sourceName": "Synthetic generator batch 30",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-17T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC030"
+  },
+  {
+    "sourceName": "Synthetic generator batch 31",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-18T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC031"
+  },
+  {
+    "sourceName": "Synthetic generator batch 32",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-19T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC032"
+  },
+  {
+    "sourceName": "Synthetic generator batch 33",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC033"
+  },
+  {
+    "sourceName": "Synthetic generator batch 34",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-21T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC034"
+  },
+  {
+    "sourceName": "Synthetic generator batch 35",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC035"
+  },
+  {
+    "sourceName": "Synthetic generator batch 36",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-23T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC036"
+  },
+  {
+    "sourceName": "Synthetic generator batch 37",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-24T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC037"
+  },
+  {
+    "sourceName": "Synthetic generator batch 38",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-25T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC038"
+  },
+  {
+    "sourceName": "Synthetic generator batch 39",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC039"
+  },
+  {
+    "sourceName": "Synthetic generator batch 40",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-27T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC040"
+  },
+  {
+    "sourceName": "Synthetic generator batch 41",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC041"
+  },
+  {
+    "sourceName": "Synthetic generator batch 42",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-29T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC042"
+  },
+  {
+    "sourceName": "Synthetic generator batch 43",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC043"
+  },
+  {
+    "sourceName": "Synthetic generator batch 44",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-10-31T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC044"
+  },
+  {
+    "sourceName": "Synthetic generator batch 45",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-01T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC045"
+  },
+  {
+    "sourceName": "Synthetic generator batch 46",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC046"
+  },
+  {
+    "sourceName": "Synthetic generator batch 47",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-03T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC047"
+  },
+  {
+    "sourceName": "Synthetic generator batch 48",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-04T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC048"
+  },
+  {
+    "sourceName": "Synthetic generator batch 49",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC049"
+  },
+  {
+    "sourceName": "Synthetic generator batch 50",
+    "sourceType": "SYNTHETIC",
+    "description": "Synthetic sample generated for application testing. Not real college data.",
+    "uploadedBy": null,
+    "uploadedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "isDemo": true,
+    "_id": "SRC050"
+  }
+]

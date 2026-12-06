@@ -1,0 +1,51 @@
+﻿key,value,description
+college_name,"BMS College of Engineering (BMSCE), Bengaluru",Single-college configuration
+allowed_email_domains,bmsce-demo.example,DEMO domain. REPLACE with the administrator-configured BMSCE email domain allowlist
+demo_mode_enabled,true,Allows demo data exploration; demo records never count as verified
+demo_banner_text,Verified placement data has not been added yet. The sample records shown in this section are for demonstration purposes only.,Message shown when no verified records exist
+demo_badge_text,DEMO DATA,Badge shown next to sample placement information
+hide_demo_for_students_by_default,true,Students see only verified records unless demo mode is toggled on
+email_verification_required,true,Require verified college email
+registration_open,true,Allow new sign-ups
+password_min_length,10,Minimum password length
+password_hash_algorithm,argon2id,bcrypt or argon2id
+jwt_cookie_name,cc_session,"HTTP-only cookie name (secret comes from env, not here)"
+jwt_expiry_hours,12,Session lifetime
+cookie_secure,true,Secure cookie flag
+cookie_same_site,lax,SameSite policy
+auth_rate_limit_per_15min,20,Auth endpoint rate limit
+api_rate_limit_per_minute,120,General API rate limit
+cors_allowed_origins,http://localhost:5173,Replace in production
+max_upload_mb,5,Image upload limit
+allowed_image_types,image/jpeg|image/png|image/webp,Upload allowlist
+default_page_size,20,Pagination default
+max_page_size,100,Pagination cap
+posts_require_moderation,false,Pre-moderation off by default
+placement_post_default_label,UNVERIFIED_USER_SUBMITTED,Never auto-verified
+verification_roles,ADMIN|PLACEMENT_COORDINATOR,Roles allowed to verify records
+import_formats,csv|json,Admin import formats
+import_max_rows,5000,Rows per import
+import_default_status,PENDING_VERIFICATION,Imported rows never start as VERIFIED
+import_duplicate_key,company_id|role_id|recruitment_year|employment_type,Duplicate detection key
+audit_log_retention_days,730,Audit retention
+analytics_min_records_for_department_stats,5,Minimum verified records before department stats show
+analytics_include_demo,false,Demo data excluded from analytics
+default_currency,INR,Compensation currency
+default_compensation_period,ANNUAL,Compensation period
+timezone,Asia/Kolkata,Display timezone
+default_language,en,UI language
+theme_primary,#0B1F44,Dark navy
+theme_accent,#2563EB,Blue accent
+feature_global_search,true,Global search
+feature_notifications,true,In-app notifications
+feature_connections,true,Connections/follow
+feature_roadmaps,true,Semester roadmaps
+feature_resources,true,Learning resources
+report_reasons,SPAM|IMPERSONATION|MISLEADING_PLACEMENT_CLAIM|INAPPROPRIATE|OTHER,Allowed report reasons
+max_post_length,3000,Characters per post
+max_comment_length,1000,Characters per comment
+max_skills_per_profile,20,Skill tags
+semesters_total,8,Semesters in programme
+current_academic_year,2026-27,Academic year label
+data_export_enabled,true,Admins may export placement data
+support_contact_email,support@bmsce-demo.example,Placeholder contact

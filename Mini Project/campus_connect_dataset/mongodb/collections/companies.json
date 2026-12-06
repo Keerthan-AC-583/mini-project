@@ -1,0 +1,2834 @@
+[
+  {
+    "name": "BluePeak Systems",
+    "primaryCategoryId": "CC01",
+    "industry": "Enterprise Software",
+    "website": null,
+    "description": "[FICTIONAL] BluePeak Systems is a made-up enterprise software company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Node.js",
+      "React",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C001",
+    "categoryIds": [
+      "CC01"
+    ],
+    "jobRoleIds": [
+      "JR05",
+      "JR01",
+      "JR07"
+    ]
+  },
+  {
+    "name": "NovaStack Labs",
+    "primaryCategoryId": "CC01",
+    "industry": "Developer Platforms",
+    "website": null,
+    "description": "[FICTIONAL] NovaStack Labs is a made-up developer platforms company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C002",
+    "categoryIds": [
+      "CC01",
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR04",
+      "JR07",
+      "JR05",
+      "JR03"
+    ]
+  },
+  {
+    "name": "CobaltForge Software",
+    "primaryCategoryId": "CC01",
+    "industry": "Productivity Software",
+    "website": null,
+    "description": "[FICTIONAL] CobaltForge Software is a made-up productivity software company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C003",
+    "categoryIds": [
+      "CC01"
+    ],
+    "jobRoleIds": [
+      "JR01",
+      "JR05",
+      "JR04"
+    ]
+  },
+  {
+    "name": "Helix Orchard Labs",
+    "primaryCategoryId": "CC01",
+    "industry": "E-commerce Technology",
+    "website": null,
+    "description": "[FICTIONAL] Helix Orchard Labs is a made-up e-commerce technology company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C004",
+    "categoryIds": [
+      "CC01"
+    ],
+    "jobRoleIds": [
+      "JR05",
+      "JR03",
+      "JR07",
+      "JR04"
+    ]
+  },
+  {
+    "name": "SilverArc Infotech",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Services",
+    "website": null,
+    "description": "[FICTIONAL] SilverArc Infotech is a made-up it services company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C005",
+    "categoryIds": [
+      "CC02"
+    ],
+    "jobRoleIds": [
+      "JR18",
+      "JR19",
+      "JR02",
+      "JR20"
+    ]
+  },
+  {
+    "name": "AlphaGrid Services",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Consulting",
+    "website": null,
+    "description": "[FICTIONAL] AlphaGrid Services is a made-up it consulting company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C006",
+    "categoryIds": [
+      "CC02"
+    ],
+    "jobRoleIds": [
+      "JR02",
+      "JR18",
+      "JR19",
+      "JR20"
+    ]
+  },
+  {
+    "name": "TerraByte Consulting",
+    "primaryCategoryId": "CC02",
+    "industry": "Digital Transformation",
+    "website": null,
+    "description": "[FICTIONAL] TerraByte Consulting is a made-up digital transformation company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C007",
+    "categoryIds": [
+      "CC02"
+    ],
+    "jobRoleIds": [
+      "JR02",
+      "JR18",
+      "JR20",
+      "JR19"
+    ]
+  },
+  {
+    "name": "Brightmoor Systems",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Services",
+    "website": null,
+    "description": "[FICTIONAL] Brightmoor Systems is a made-up it services company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C008",
+    "categoryIds": [
+      "CC02"
+    ],
+    "jobRoleIds": [
+      "JR19",
+      "JR18",
+      "JR02",
+      "JR20"
+    ]
+  },
+  {
+    "name": "PixelNest Studio",
+    "primaryCategoryId": "CC03",
+    "industry": "Consumer Apps",
+    "website": null,
+    "description": "[FICTIONAL] PixelNest Studio is a made-up consumer apps company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Flutter",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C009",
+    "categoryIds": [
+      "CC03"
+    ],
+    "jobRoleIds": [
+      "JR06",
+      "JR01",
+      "JR04",
+      "JR05"
+    ]
+  },
+  {
+    "name": "KiteLoop Technologies",
+    "primaryCategoryId": "CC03",
+    "industry": "Lending Tech",
+    "website": null,
+    "description": "[FICTIONAL] KiteLoop Technologies is a made-up lending tech company used only for application testing.",
+    "headquarters": "Gurugram, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C010",
+    "categoryIds": [
+      "CC03",
+      "CC04"
+    ],
+    "jobRoleIds": [
+      "JR05",
+      "JR01",
+      "JR04"
+    ]
+  },
+  {
+    "name": "OakTree Digital",
+    "primaryCategoryId": "CC03",
+    "industry": "EdTech",
+    "website": null,
+    "description": "[FICTIONAL] OakTree Digital is a made-up edtech company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Flutter",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C011",
+    "categoryIds": [
+      "CC03"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR06",
+      "JR05",
+      "JR04"
+    ]
+  },
+  {
+    "name": "StackBloom Labs",
+    "primaryCategoryId": "CC03",
+    "industry": "SaaS",
+    "website": null,
+    "description": "[FICTIONAL] StackBloom Labs is a made-up saas company used only for application testing.",
+    "headquarters": "Kochi, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Flutter",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C012",
+    "categoryIds": [
+      "CC03"
+    ],
+    "jobRoleIds": [
+      "JR06",
+      "JR04",
+      "JR01",
+      "JR03"
+    ]
+  },
+  {
+    "name": "OrbitPay Technologies",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments",
+    "website": null,
+    "description": "[FICTIONAL] OrbitPay Technologies is a made-up payments company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Excel",
+      "Java",
+      "Linux",
+      "Networking",
+      "Python",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C013",
+    "categoryIds": [
+      "CC04",
+      "CC03"
+    ],
+    "jobRoleIds": [
+      "JR17",
+      "JR07",
+      "JR01",
+      "JR08"
+    ]
+  },
+  {
+    "name": "MintLedger Finance",
+    "primaryCategoryId": "CC04",
+    "industry": "Banking Technology",
+    "website": null,
+    "description": "[FICTIONAL] MintLedger Finance is a made-up banking technology company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Node.js",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C014",
+    "categoryIds": [
+      "CC04"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR17",
+      "JR07",
+      "JR01"
+    ]
+  },
+  {
+    "name": "RapidPulse Payments",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments Infrastructure",
+    "website": null,
+    "description": "[FICTIONAL] RapidPulse Payments is a made-up payments infrastructure company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Excel",
+      "Java",
+      "Linux",
+      "Networking",
+      "Python",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C015",
+    "categoryIds": [
+      "CC04"
+    ],
+    "jobRoleIds": [
+      "JR08",
+      "JR01",
+      "JR07",
+      "JR17"
+    ]
+  },
+  {
+    "name": "VertexAI Works",
+    "primaryCategoryId": "CC05",
+    "industry": "Applied AI",
+    "website": null,
+    "description": "[FICTIONAL] VertexAI Works is a made-up applied ai company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C016",
+    "categoryIds": [
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR13",
+      "JR11",
+      "JR12"
+    ]
+  },
+  {
+    "name": "NeuralMeadow AI",
+    "primaryCategoryId": "CC05",
+    "industry": "Computer Vision",
+    "website": null,
+    "description": "[FICTIONAL] NeuralMeadow AI is a made-up computer vision company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C017",
+    "categoryIds": [
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR13",
+      "JR12"
+    ]
+  },
+  {
+    "name": "QuantaLeaf Solutions",
+    "primaryCategoryId": "CC05",
+    "industry": "Predictive Analytics",
+    "website": null,
+    "description": "[FICTIONAL] QuantaLeaf Solutions is a made-up predictive analytics company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C018",
+    "categoryIds": [
+      "CC05",
+      "CC06"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR13",
+      "JR12"
+    ]
+  },
+  {
+    "name": "GreenByte Analytics",
+    "primaryCategoryId": "CC06",
+    "industry": "Business Analytics",
+    "website": null,
+    "description": "[FICTIONAL] GreenByte Analytics is a made-up business analytics company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Machine Learning",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Statistics",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C019",
+    "categoryIds": [
+      "CC06"
+    ],
+    "jobRoleIds": [
+      "JR13",
+      "JR09",
+      "JR08",
+      "JR10"
+    ]
+  },
+  {
+    "name": "IndigoStream Data",
+    "primaryCategoryId": "CC06",
+    "industry": "Data Engineering",
+    "website": null,
+    "description": "[FICTIONAL] IndigoStream Data is a made-up data engineering company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Machine Learning",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Statistics",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C020",
+    "categoryIds": [
+      "CC06"
+    ],
+    "jobRoleIds": [
+      "JR09",
+      "JR13",
+      "JR08",
+      "JR10"
+    ]
+  },
+  {
+    "name": "CrestWave Analytics",
+    "primaryCategoryId": "CC06",
+    "industry": "Marketing Analytics",
+    "website": null,
+    "description": "[FICTIONAL] CrestWave Analytics is a made-up marketing analytics company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C021",
+    "categoryIds": [
+      "CC06"
+    ],
+    "jobRoleIds": [
+      "JR09",
+      "JR08",
+      "JR10"
+    ]
+  },
+  {
+    "name": "Zephyrix Cloud",
+    "primaryCategoryId": "CC07",
+    "industry": "Cloud Hosting",
+    "website": null,
+    "description": "[FICTIONAL] Zephyrix Cloud is a made-up cloud hosting company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C022",
+    "categoryIds": [
+      "CC07"
+    ],
+    "jobRoleIds": [
+      "JR16",
+      "JR14",
+      "JR17",
+      "JR15"
+    ]
+  },
+  {
+    "name": "SkyAnvil Cloud",
+    "primaryCategoryId": "CC07",
+    "industry": "Managed Cloud Services",
+    "website": null,
+    "description": "[FICTIONAL] SkyAnvil Cloud is a made-up managed cloud services company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C023",
+    "categoryIds": [
+      "CC07"
+    ],
+    "jobRoleIds": [
+      "JR15",
+      "JR16",
+      "JR14",
+      "JR17"
+    ]
+  },
+  {
+    "name": "Ironvale Infra",
+    "primaryCategoryId": "CC07",
+    "industry": "Infrastructure Automation",
+    "website": null,
+    "description": "[FICTIONAL] Ironvale Infra is a made-up infrastructure automation company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C024",
+    "categoryIds": [
+      "CC07"
+    ],
+    "jobRoleIds": [
+      "JR14",
+      "JR15",
+      "JR17",
+      "JR16"
+    ]
+  },
+  {
+    "name": "Lumen Harbor Tech",
+    "primaryCategoryId": "CC07",
+    "industry": "Observability Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Lumen Harbor Tech is a made-up observability platforms company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C025",
+    "categoryIds": [
+      "CC07",
+      "CC01"
+    ],
+    "jobRoleIds": [
+      "JR17",
+      "JR15",
+      "JR14",
+      "JR16"
+    ]
+  },
+  {
+    "name": "Vantora Systems",
+    "primaryCategoryId": "CC01",
+    "industry": "Developer Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Vantora Systems is a made-up developer platforms company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "React",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C026",
+    "categoryIds": [
+      "CC01",
+      "CC32",
+      "CC20"
+    ],
+    "jobRoleIds": [
+      "JR07",
+      "JR01",
+      "JR04"
+    ]
+  },
+  {
+    "name": "Quillby Infotech",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Consulting",
+    "website": null,
+    "description": "[FICTIONAL] Quillby Infotech is a made-up it consulting company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C027",
+    "categoryIds": [
+      "CC02",
+      "CC16"
+    ],
+    "jobRoleIds": [
+      "JR19",
+      "JR07",
+      "JR02",
+      "JR20"
+    ]
+  },
+  {
+    "name": "Brevix Labs",
+    "primaryCategoryId": "CC03",
+    "industry": "Lending Tech",
+    "website": null,
+    "description": "[FICTIONAL] Brevix Labs is a made-up lending tech company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "Flutter",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C028",
+    "categoryIds": [
+      "CC03"
+    ],
+    "jobRoleIds": [
+      "JR06",
+      "JR04",
+      "JR05",
+      "JR03"
+    ]
+  },
+  {
+    "name": "Lorvane Pay",
+    "primaryCategoryId": "CC04",
+    "industry": "Banking Technology",
+    "website": null,
+    "description": "[FICTIONAL] Lorvane Pay is a made-up banking technology company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C029",
+    "categoryIds": [
+      "CC04",
+      "CC47",
+      "CC45"
+    ],
+    "jobRoleIds": [
+      "JR01",
+      "JR17",
+      "JR07"
+    ]
+  },
+  {
+    "name": "Tessaro Intelligence",
+    "primaryCategoryId": "CC05",
+    "industry": "Predictive Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Tessaro Intelligence is a made-up predictive analytics company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C030",
+    "categoryIds": [
+      "CC05",
+      "CC17"
+    ],
+    "jobRoleIds": [
+      "JR12",
+      "JR13",
+      "JR11",
+      "JR03"
+    ]
+  },
+  {
+    "name": "Mirabyte Insights",
+    "primaryCategoryId": "CC06",
+    "industry": "Marketing Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Mirabyte Insights is a made-up marketing analytics company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Machine Learning",
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C031",
+    "categoryIds": [
+      "CC06",
+      "CC13"
+    ],
+    "jobRoleIds": [
+      "JR08",
+      "JR10",
+      "JR13"
+    ]
+  },
+  {
+    "name": "Calvora Cloud",
+    "primaryCategoryId": "CC07",
+    "industry": "Infrastructure Automation",
+    "website": null,
+    "description": "[FICTIONAL] Calvora Cloud is a made-up infrastructure automation company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "AWS",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C032",
+    "categoryIds": [
+      "CC07",
+      "CC28",
+      "CC33"
+    ],
+    "jobRoleIds": [
+      "JR17",
+      "JR16",
+      "JR14"
+    ]
+  },
+  {
+    "name": "Drevia Systems",
+    "primaryCategoryId": "CC01",
+    "industry": "Enterprise Software",
+    "website": null,
+    "description": "[FICTIONAL] Drevia Systems is a made-up enterprise software company used only for application testing.",
+    "headquarters": "Kochi, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C033",
+    "categoryIds": [
+      "CC01",
+      "CC21",
+      "CC31"
+    ],
+    "jobRoleIds": [
+      "JR04",
+      "JR03",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Fennick Services",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Services",
+    "website": null,
+    "description": "[FICTIONAL] Fennick Services is a made-up it services company used only for application testing.",
+    "headquarters": "Gurugram, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C034",
+    "categoryIds": [
+      "CC02",
+      "CC46"
+    ],
+    "jobRoleIds": [
+      "JR18",
+      "JR02",
+      "JR20"
+    ]
+  },
+  {
+    "name": "Galvane Labs",
+    "primaryCategoryId": "CC03",
+    "industry": "SaaS",
+    "website": null,
+    "description": "[FICTIONAL] Galvane Labs is a made-up saas company used only for application testing.",
+    "headquarters": "Kochi, India",
+    "requiredSkills": [
+      "Flutter",
+      "HTML",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C035",
+    "categoryIds": [
+      "CC03",
+      "CC21"
+    ],
+    "jobRoleIds": [
+      "JR06",
+      "JR04",
+      "JR05"
+    ]
+  },
+  {
+    "name": "Hexora Capital Tech",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments",
+    "website": null,
+    "description": "[FICTIONAL] Hexora Capital Tech is a made-up payments company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Excel",
+      "Java",
+      "Linux",
+      "Networking",
+      "Python",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C036",
+    "categoryIds": [
+      "CC04",
+      "CC40"
+    ],
+    "jobRoleIds": [
+      "JR07",
+      "JR17",
+      "JR01",
+      "JR08"
+    ]
+  },
+  {
+    "name": "Ivoryn AI",
+    "primaryCategoryId": "CC05",
+    "industry": "Applied AI",
+    "website": null,
+    "description": "[FICTIONAL] Ivoryn AI is a made-up applied ai company used only for application testing.",
+    "headquarters": "Kochi, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C037",
+    "categoryIds": [
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR12",
+      "JR11",
+      "JR13"
+    ]
+  },
+  {
+    "name": "Junova Insights",
+    "primaryCategoryId": "CC06",
+    "industry": "Business Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Junova Insights is a made-up business analytics company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C038",
+    "categoryIds": [
+      "CC06",
+      "CC13",
+      "CC35"
+    ],
+    "jobRoleIds": [
+      "JR09",
+      "JR08",
+      "JR10"
+    ]
+  },
+  {
+    "name": "Kelvora Cloud",
+    "primaryCategoryId": "CC07",
+    "industry": "Observability Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Kelvora Cloud is a made-up observability platforms company used only for application testing.",
+    "headquarters": "Gurugram, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C039",
+    "categoryIds": [
+      "CC07",
+      "CC47"
+    ],
+    "jobRoleIds": [
+      "JR17",
+      "JR16",
+      "JR14",
+      "JR15"
+    ]
+  },
+  {
+    "name": "Lunaris Labs",
+    "primaryCategoryId": "CC01",
+    "industry": "Developer Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Lunaris Labs is a made-up developer platforms company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C040",
+    "categoryIds": [
+      "CC01",
+      "CC41"
+    ],
+    "jobRoleIds": [
+      "JR05",
+      "JR03",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Meridix Services",
+    "primaryCategoryId": "CC02",
+    "industry": "Digital Transformation",
+    "website": null,
+    "description": "[FICTIONAL] Meridix Services is a made-up digital transformation company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Programming Fundamentals",
+      "Python",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C041",
+    "categoryIds": [
+      "CC02",
+      "CC36"
+    ],
+    "jobRoleIds": [
+      "JR07",
+      "JR20",
+      "JR02",
+      "JR18"
+    ]
+  },
+  {
+    "name": "Nexora Labs",
+    "primaryCategoryId": "CC03",
+    "industry": "Lending Tech",
+    "website": null,
+    "description": "[FICTIONAL] Nexora Labs is a made-up lending tech company used only for application testing.",
+    "headquarters": "Bengaluru, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C042",
+    "categoryIds": [
+      "CC03",
+      "CC30"
+    ],
+    "jobRoleIds": [
+      "JR05",
+      "JR04",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Ombrix Capital Tech",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments",
+    "website": null,
+    "description": "[FICTIONAL] Ombrix Capital Tech is a made-up payments company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Node.js",
+      "SQL",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C043",
+    "categoryIds": [
+      "CC04",
+      "CC46"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR17",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Pelora AI",
+    "primaryCategoryId": "CC05",
+    "industry": "Applied AI",
+    "website": null,
+    "description": "[FICTIONAL] Pelora AI is a made-up applied ai company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "LLM APIs",
+      "Machine Learning",
+      "Python",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C044",
+    "categoryIds": [
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR11",
+      "JR13",
+      "JR12"
+    ]
+  },
+  {
+    "name": "Quantix Analytics",
+    "primaryCategoryId": "CC06",
+    "industry": "Data Engineering",
+    "website": null,
+    "description": "[FICTIONAL] Quantix Analytics is a made-up data engineering company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C045",
+    "categoryIds": [
+      "CC06",
+      "CC19"
+    ],
+    "jobRoleIds": [
+      "JR10",
+      "JR09",
+      "JR08"
+    ]
+  },
+  {
+    "name": "Rivora Infra",
+    "primaryCategoryId": "CC07",
+    "industry": "Observability Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Rivora Infra is a made-up observability platforms company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C046",
+    "categoryIds": [
+      "CC07",
+      "CC43"
+    ],
+    "jobRoleIds": [
+      "JR14",
+      "JR15",
+      "JR16"
+    ]
+  },
+  {
+    "name": "Sylvane Labs",
+    "primaryCategoryId": "CC01",
+    "industry": "Developer Platforms",
+    "website": null,
+    "description": "[FICTIONAL] Sylvane Labs is a made-up developer platforms company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "React",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C047",
+    "categoryIds": [
+      "CC01",
+      "CC15"
+    ],
+    "jobRoleIds": [
+      "JR01",
+      "JR04",
+      "JR07"
+    ]
+  },
+  {
+    "name": "Tarvix Consulting",
+    "primaryCategoryId": "CC02",
+    "industry": "IT Services",
+    "website": null,
+    "description": "[FICTIONAL] Tarvix Consulting is a made-up it services company used only for application testing.",
+    "headquarters": "Gurugram, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Data Structures and Algorithms",
+      "Java",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "Python",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C048",
+    "categoryIds": [
+      "CC02",
+      "CC08"
+    ],
+    "jobRoleIds": [
+      "JR19",
+      "JR02",
+      "JR20"
+    ]
+  },
+  {
+    "name": "Ulvane Digital",
+    "primaryCategoryId": "CC03",
+    "industry": "EdTech",
+    "website": null,
+    "description": "[FICTIONAL] Ulvane Digital is a made-up edtech company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Flutter",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "Mobile UI Design",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C049",
+    "categoryIds": [
+      "CC03",
+      "CC32"
+    ],
+    "jobRoleIds": [
+      "JR06",
+      "JR04",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Vexora Capital Tech",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments",
+    "website": null,
+    "description": "[FICTIONAL] Vexora Capital Tech is a made-up payments company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Excel",
+      "Java",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C050",
+    "categoryIds": [
+      "CC04",
+      "CC34",
+      "CC31"
+    ],
+    "jobRoleIds": [
+      "JR07",
+      "JR03",
+      "JR08",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Wynvale Intelligence",
+    "primaryCategoryId": "CC05",
+    "industry": "Predictive Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Wynvale Intelligence is a made-up predictive analytics company used only for application testing.",
+    "headquarters": "Noida, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "Java",
+      "LLM APIs",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "SQL",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C051",
+    "categoryIds": [
+      "CC05"
+    ],
+    "jobRoleIds": [
+      "JR03",
+      "JR12",
+      "JR13",
+      "JR11"
+    ]
+  },
+  {
+    "name": "Xenora Insights",
+    "primaryCategoryId": "CC06",
+    "industry": "Business Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Xenora Insights is a made-up business analytics company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Machine Learning",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Statistics",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C052",
+    "categoryIds": [
+      "CC06",
+      "CC22",
+      "CC27"
+    ],
+    "jobRoleIds": [
+      "JR08",
+      "JR09",
+      "JR10",
+      "JR13"
+    ]
+  },
+  {
+    "name": "Zentora Networks",
+    "primaryCategoryId": "CC07",
+    "industry": "Infrastructure Automation",
+    "website": null,
+    "description": "[FICTIONAL] Zentora Networks is a made-up infrastructure automation company used only for application testing.",
+    "headquarters": "Chennai, India",
+    "requiredSkills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C053",
+    "categoryIds": [
+      "CC07"
+    ],
+    "jobRoleIds": [
+      "JR16",
+      "JR15",
+      "JR17"
+    ]
+  },
+  {
+    "name": "Altaris Labs",
+    "primaryCategoryId": "CC01",
+    "industry": "E-commerce Technology",
+    "website": null,
+    "description": "[FICTIONAL] Altaris Labs is a made-up e-commerce technology company used only for application testing.",
+    "headquarters": "Hyderabad, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C054",
+    "categoryIds": [
+      "CC01",
+      "CC32"
+    ],
+    "jobRoleIds": [
+      "JR04",
+      "JR05",
+      "JR01"
+    ]
+  },
+  {
+    "name": "Bexora Infotech",
+    "primaryCategoryId": "CC02",
+    "industry": "Digital Transformation",
+    "website": null,
+    "description": "[FICTIONAL] Bexora Infotech is a made-up digital transformation company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "Aptitude",
+      "Communication",
+      "Java",
+      "Linux",
+      "Networking",
+      "Object-Oriented Programming",
+      "Programming Fundamentals",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C055",
+    "categoryIds": [
+      "CC02",
+      "CC34",
+      "CC24"
+    ],
+    "jobRoleIds": [
+      "JR20",
+      "JR19",
+      "JR18"
+    ]
+  },
+  {
+    "name": "Corvane Labs",
+    "primaryCategoryId": "CC03",
+    "industry": "SaaS",
+    "website": null,
+    "description": "[FICTIONAL] Corvane Labs is a made-up saas company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Coding Assignment",
+      "Technical Interview",
+      "Founder/Culture Round"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C056",
+    "categoryIds": [
+      "CC03",
+      "CC38"
+    ],
+    "jobRoleIds": [
+      "JR01",
+      "JR04",
+      "JR05",
+      "JR03"
+    ]
+  },
+  {
+    "name": "Dunmora Capital Tech",
+    "primaryCategoryId": "CC04",
+    "industry": "Payments Infrastructure",
+    "website": null,
+    "description": "[FICTIONAL] Dunmora Capital Tech is a made-up payments infrastructure company used only for application testing.",
+    "headquarters": "Pune, India",
+    "requiredSkills": [
+      "Data Structures and Algorithms",
+      "Java",
+      "Linux",
+      "Networking",
+      "Node.js",
+      "SQL",
+      "Security Fundamentals",
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C057",
+    "categoryIds": [
+      "CC04",
+      "CC26",
+      "CC34"
+    ],
+    "jobRoleIds": [
+      "JR07",
+      "JR17",
+      "JR01",
+      "JR03"
+    ]
+  },
+  {
+    "name": "Elvara Neural Works",
+    "primaryCategoryId": "CC05",
+    "industry": "Predictive Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Elvara Neural Works is a made-up predictive analytics company used only for application testing.",
+    "headquarters": "Kochi, India",
+    "requiredSkills": [
+      "Deep Learning",
+      "LLM APIs",
+      "Machine Learning",
+      "Python",
+      "Statistics",
+      "scikit-learn"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "ML/Coding Interview",
+      "Case Discussion",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C058",
+    "categoryIds": [
+      "CC05",
+      "CC32"
+    ],
+    "jobRoleIds": [
+      "JR12",
+      "JR11",
+      "JR13"
+    ]
+  },
+  {
+    "name": "Fyrnet Data",
+    "primaryCategoryId": "CC06",
+    "industry": "Business Analytics",
+    "website": null,
+    "description": "[FICTIONAL] Fyrnet Data is a made-up business analytics company used only for application testing.",
+    "headquarters": "Gurugram, India",
+    "requiredSkills": [
+      "ETL",
+      "Excel",
+      "Machine Learning",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Statistics",
+      "Tableau"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "SQL/Aptitude Test",
+      "Technical Interview",
+      "Case Study",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": true,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C059",
+    "categoryIds": [
+      "CC06",
+      "CC32"
+    ],
+    "jobRoleIds": [
+      "JR10",
+      "JR08",
+      "JR13",
+      "JR09"
+    ]
+  },
+  {
+    "name": "Gridora Networks",
+    "primaryCategoryId": "CC07",
+    "industry": "Infrastructure Automation",
+    "website": null,
+    "description": "[FICTIONAL] Gridora Networks is a made-up infrastructure automation company used only for application testing.",
+    "headquarters": "Mumbai, India",
+    "requiredSkills": [
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Python",
+      "Security Fundamentals"
+    ],
+    "preferredQualifications": "B.E./B.Tech in a relevant discipline; strong fundamentals",
+    "interviewStages": [
+      "Online Assessment",
+      "Technical Interview",
+      "Systems/Scenario Round",
+      "HR Discussion"
+    ],
+    "interviewStagesConfirmed": false,
+    "preparationNotes": "Generic preparation advice only; the process is NOT confirmed for this company.",
+    "offersInternships": false,
+    "offersFullTime": true,
+    "bmsceRecruitmentVerified": false,
+    "isDemo": true,
+    "createdAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T09:00:00Z"
+    },
+    "_id": "C060",
+    "categoryIds": [
+      "CC07"
+    ],
+    "jobRoleIds": [
+      "JR17",
+      "JR15",
+      "JR16",
+      "JR14"
+    ]
+  }
+]
